@@ -19,55 +19,31 @@ export const sections: SectionBlueprint[] = [
         "vocab": [
           {
             "target": "casa",
-            "en": "house"
+            "en": "home"
           },
           {
             "target": "uno",
             "en": "one"
           },
           {
-            "target": "dove",
-            "en": "where"
-          },
-          {
-            "target": "vero",
-            "en": "true"
-          },
-          {
             "target": "noi",
             "en": "we"
           },
           {
-            "target": "due",
-            "en": "two"
-          },
-          {
             "target": "quindi",
-            "en": "afterwards"
+            "en": "hence"
           },
           {
             "target": "dire",
-            "en": "say"
+            "en": "think"
           },
           {
             "target": "sempre",
             "en": "always"
           },
           {
-            "target": "andare",
-            "en": "go"
-          },
-          {
-            "target": "forse",
-            "en": "about"
-          },
-          {
             "target": "proprio",
             "en": "really"
-          },
-          {
-            "target": "certo",
-            "en": "certain"
           },
           {
             "target": "tempo",
@@ -83,15 +59,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "quanto",
-            "en": "quantum"
+            "en": "how"
           },
           {
             "target": "parte",
             "en": "part"
-          },
-          {
-            "target": "visto",
-            "en": "approval"
           },
           {
             "target": "lavoro",
@@ -116,6 +88,34 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "adesso",
             "en": "now"
+          },
+          {
+            "target": "uomo",
+            "en": "man"
+          },
+          {
+            "target": "padre",
+            "en": "father"
+          },
+          {
+            "target": "bisogno",
+            "en": "need"
+          },
+          {
+            "target": "Signore",
+            "en": "Lord"
+          },
+          {
+            "target": "meglio",
+            "en": "better"
+          },
+          {
+            "target": "giorno",
+            "en": "day"
+          },
+          {
+            "target": "ogni",
+            "en": "every"
           }
         ]
       },
@@ -128,60 +128,8 @@ export const sections: SectionBlueprint[] = [
         "icon": "🗣️",
         "vocab": [
           {
-            "target": "uomo",
-            "en": "man"
-          },
-          {
-            "target": "padre",
-            "en": "father"
-          },
-          {
-            "target": "bisogno",
-            "en": "craving"
-          },
-          {
-            "target": "amico",
-            "en": "friend"
-          },
-          {
-            "target": "posto",
-            "en": "place"
-          },
-          {
-            "target": "nessuno",
-            "en": "no one"
-          },
-          {
-            "target": "via",
-            "en": "away"
-          },
-          {
-            "target": "Signore",
-            "en": "Lord"
-          },
-          {
-            "target": "meglio",
-            "en": "better"
-          },
-          {
-            "target": "cazzo",
-            "en": "fuck"
-          },
-          {
-            "target": "giorno",
-            "en": "day"
-          },
-          {
-            "target": "ogni",
-            "en": "every"
-          },
-          {
             "target": "modo",
-            "en": "mood"
-          },
-          {
-            "target": "vedere",
-            "en": "sight"
+            "en": "way"
           },
           {
             "target": "qualche",
@@ -200,16 +148,8 @@ export const sections: SectionBlueprint[] = [
             "en": "new"
           },
           {
-            "target": "male",
-            "en": "evil"
-          },
-          {
             "target": "madre",
             "en": "mother"
-          },
-          {
-            "target": "tanto",
-            "en": "much"
           },
           {
             "target": "favore",
@@ -220,38 +160,16 @@ export const sections: SectionBlueprint[] = [
             "en": "success"
           },
           {
-            "target": "giusto",
-            "en": "due"
-          },
-          {
             "target": "avere",
             "en": "have"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u3",
-        "title": "Common words 51–75",
-        "subtitle": "The 51–75 most frequent words",
-        "cefr": "A1",
-        "color": "#CE82FF",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "momento",
             "en": "moment"
           },
           {
-            "target": "nostro",
-            "en": "our"
-          },
-          {
             "target": "tipo",
-            "en": "type"
-          },
-          {
-            "target": "appena",
-            "en": "just"
+            "en": "typical"
           },
           {
             "target": "sapere",
@@ -260,10 +178,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "tre",
             "en": "three"
-          },
-          {
-            "target": "oggi",
-            "en": "today"
           },
           {
             "target": "figlio",
@@ -276,10 +190,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "gente",
             "en": "people"
-          },
-          {
-            "target": "sicuro",
-            "en": "experienced"
           },
           {
             "target": "dentro",
@@ -306,10 +216,6 @@ export const sections: SectionBlueprint[] = [
             "en": "problem"
           },
           {
-            "target": "mondo",
-            "en": "world"
-          },
-          {
             "target": "preso",
             "en": "occupied"
           },
@@ -320,11 +226,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "stare",
             "en": "stay"
-          },
-          {
-            "target": "insieme",
-            "en": "communally"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u3",
+        "title": "Common words 51–75",
+        "subtitle": "The 51–75 most frequent words",
+        "cefr": "A1",
+        "color": "#CE82FF",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "faccia",
             "en": "face"
@@ -335,18 +247,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "subito",
-            "en": "immediately after"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u4",
-        "title": "Common words 76–100",
-        "subtitle": "The 76–100 most frequent words",
-        "cefr": "A2",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+            "en": "at once"
+          },
           {
             "target": "famiglia",
             "en": "family"
@@ -381,23 +283,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sotto",
-            "en": "under"
-          },
-          {
-            "target": "scusa",
-            "en": "excuse"
+            "en": "below"
           },
           {
             "target": "prendere",
-            "en": "take"
-          },
-          {
-            "target": "porta",
-            "en": "door"
-          },
-          {
-            "target": "bello",
-            "en": "beautiful"
+            "en": "get"
           },
           {
             "target": "moglie",
@@ -408,10 +298,6 @@ export const sections: SectionBlueprint[] = [
             "en": "history"
           },
           {
-            "target": "morto",
-            "en": "dead"
-          },
-          {
             "target": "persona",
             "en": "person"
           },
@@ -420,12 +306,8 @@ export const sections: SectionBlueprint[] = [
             "en": "less"
           },
           {
-            "target": "avanti",
-            "en": "ahead"
-          },
-          {
-            "target": "secondo",
-            "en": "other"
+            "target": "dovuto",
+            "en": "due"
           },
           {
             "target": "venire",
@@ -438,28 +320,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "mentre",
             "en": "while"
-          },
-          {
-            "target": "letto",
-            "en": "bed"
-          },
-          {
-            "target": "fino",
-            "en": "exquisite"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u5",
-        "title": "Common words 101–125",
-        "subtitle": "The 101–125 most frequent words",
-        "cefr": "A2",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
-          {
-            "target": "fine",
-            "en": "end"
           },
           {
             "target": "aiuto",
@@ -476,14 +336,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "abbastanza",
             "en": "enough"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u4",
+        "title": "Common words 76–100",
+        "subtitle": "The 76–100 most frequent words",
+        "cefr": "A2",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "amore",
             "en": "love"
-          },
-          {
-            "target": "piano",
-            "en": "even"
           },
           {
             "target": "macchina",
@@ -494,10 +360,6 @@ export const sections: SectionBlueprint[] = [
             "en": "find"
           },
           {
-            "target": "comunque",
-            "en": "however"
-          },
-          {
             "target": "nemmeno",
             "en": "not even"
           },
@@ -506,16 +368,8 @@ export const sections: SectionBlueprint[] = [
             "en": "hand"
           },
           {
-            "target": "presto",
-            "en": "soon"
-          },
-          {
-            "target": "merda",
-            "en": "shit"
-          },
-          {
             "target": "bambino",
-            "en": "immature"
+            "en": "childish"
           },
           {
             "target": "andato",
@@ -524,14 +378,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "tornare",
             "en": "return"
-          },
-          {
-            "target": "primo",
-            "en": "first"
-          },
-          {
-            "target": "vostro",
-            "en": "your"
           },
           {
             "target": "sera",
@@ -543,11 +389,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "morte",
-            "en": "death"
-          },
-          {
-            "target": "qua",
-            "en": "here"
+            "en": "Death"
           },
           {
             "target": "pensato",
@@ -556,20 +398,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "anno",
             "en": "year"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u6",
-        "title": "Common words 126–150",
-        "subtitle": "The 126–150 most frequent words",
-        "cefr": "A2",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "diavolo",
             "en": "devil"
+          },
+          {
+            "target": "quasi",
+            "en": "about"
           },
           {
             "target": "piacere",
@@ -581,15 +417,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "colpa",
-            "en": "crime"
-          },
-          {
-            "target": "punto",
-            "en": "point"
-          },
-          {
-            "target": "andata",
-            "en": "first leg"
+            "en": "guilt"
           },
           {
             "target": "quale",
@@ -604,16 +432,12 @@ export const sections: SectionBlueprint[] = [
             "en": "at least"
           },
           {
-            "target": "passato",
-            "en": "finished"
+            "target": "magari",
+            "en": "maybe"
           },
           {
             "target": "Terra",
             "en": "Earth"
-          },
-          {
-            "target": "strada",
-            "en": "way"
           },
           {
             "target": "sola",
@@ -622,7 +446,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "importante",
             "en": "important"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u5",
+        "title": "Common words 101–125",
+        "subtitle": "The 101–125 most frequent words",
+        "cefr": "A2",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "salve",
             "en": "greetings"
@@ -640,10 +474,6 @@ export const sections: SectionBlueprint[] = [
             "en": "exit"
           },
           {
-            "target": "parlato",
-            "en": "speech"
-          },
-          {
             "target": "papà",
             "en": "dad"
           },
@@ -656,34 +486,16 @@ export const sections: SectionBlueprint[] = [
             "en": "hands"
           },
           {
-            "target": "possibile",
-            "en": "possible"
-          },
-          {
             "target": "scuola",
             "en": "school"
           },
           {
             "target": "indietro",
             "en": "back"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u7",
-        "title": "Common words 151–175",
-        "subtitle": "The 151–175 most frequent words",
-        "cefr": "B1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "sangue",
             "en": "blood"
-          },
-          {
-            "target": "piccolo",
-            "en": "small"
           },
           {
             "target": "traduzione",
@@ -714,12 +526,8 @@ export const sections: SectionBlueprint[] = [
             "en": "that"
           },
           {
-            "target": "pensare",
-            "en": "think"
-          },
-          {
             "target": "fantastico",
-            "en": "fantastic"
+            "en": "wonderful"
           },
           {
             "target": "fatta",
@@ -728,10 +536,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "numero",
             "en": "number"
-          },
-          {
-            "target": "serio",
-            "en": "serious"
           },
           {
             "target": "entrare",
@@ -746,24 +550,26 @@ export const sections: SectionBlueprint[] = [
             "en": "water"
           },
           {
-            "target": "portato",
-            "en": "gifted"
-          },
-          {
             "target": "stanza",
             "en": "room"
           },
           {
-            "target": "forte",
-            "en": "strong"
-          },
-          {
             "target": "amo",
             "en": "fishhook"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u6",
+        "title": "Common words 126–150",
+        "subtitle": "The 126–150 most frequent words",
+        "cefr": "A2",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "roba",
-            "en": "dope"
+            "en": "stuff"
           },
           {
             "target": "agente",
@@ -776,17 +582,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "sentire",
             "en": "feel"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u8",
-        "title": "Common words 176–200",
-        "subtitle": "The 176–200 most frequent words",
-        "cefr": "B1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "foto",
             "en": "photo"
@@ -805,23 +601,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sacco",
-            "en": "loads"
+            "en": "sack"
           },
           {
             "target": "stia",
             "en": "chicken-coop"
-          },
-          {
-            "target": "capire",
-            "en": "understand"
-          },
-          {
-            "target": "cinque",
-            "en": "five"
-          },
-          {
-            "target": "strano",
-            "en": "peculiar"
           },
           {
             "target": "festa",
@@ -829,15 +613,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "senso",
-            "en": "sense"
+            "en": "feeling"
           },
           {
             "target": "genere",
             "en": "gender"
-          },
-          {
-            "target": "quattro",
-            "en": "four"
           },
           {
             "target": "dare",
@@ -848,16 +628,20 @@ export const sections: SectionBlueprint[] = [
             "en": "sister"
           },
           {
+            "target": "pure",
+            "en": "even"
+          },
+          {
             "target": "probabilmente",
-            "en": "likely"
+            "en": "probably"
+          },
+          {
+            "target": "film",
+            "en": "movie"
           },
           {
             "target": "ufficio",
             "en": "office"
-          },
-          {
-            "target": "verso",
-            "en": "cry"
           },
           {
             "target": "morire",
@@ -882,24 +666,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "vivere",
             "en": "live"
-          },
-          {
-            "target": "vista",
-            "en": "view"
           }
         ]
       },
       {
-        "id": "it-gen-u9",
-        "title": "Common words 201–225",
-        "subtitle": "The 201–225 most frequent words",
+        "id": "it-gen-u7",
+        "title": "Common words 151–175",
+        "subtitle": "The 151–175 most frequent words",
         "cefr": "B1",
-        "color": "#58CC02",
-        "icon": "🎓",
+        "color": "#FFC800",
+        "icon": "🧭",
         "vocab": [
           {
+            "target": "vista",
+            "en": "view"
+          },
+          {
             "target": "prova",
-            "en": "experiment"
+            "en": "test"
           },
           {
             "target": "ricordo",
@@ -938,24 +722,12 @@ export const sections: SectionBlueprint[] = [
             "en": "team"
           },
           {
-            "target": "esatto",
-            "en": "correct"
-          },
-          {
             "target": "faro",
             "en": "beacon"
           },
           {
             "target": "parola",
             "en": "word"
-          },
-          {
-            "target": "motivo",
-            "en": "reason"
-          },
-          {
-            "target": "cavolo",
-            "en": "cabbage"
           },
           {
             "target": "capitano",
@@ -966,16 +738,8 @@ export const sections: SectionBlueprint[] = [
             "en": "game"
           },
           {
-            "target": "perfetto",
-            "en": "perfect"
-          },
-          {
             "target": "mente",
-            "en": "intellect"
-          },
-          {
-            "target": "mangiare",
-            "en": "eat"
+            "en": "mind"
           },
           {
             "target": "resto",
@@ -990,23 +754,17 @@ export const sections: SectionBlueprint[] = [
             "en": "luck"
           },
           {
+            "target": "tratta",
+            "en": "traffic"
+          },
+          {
             "target": "entrambi",
             "en": "both"
           },
           {
             "target": "passare",
             "en": "pass"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u10",
-        "title": "Common words 226–250",
-        "subtitle": "The 226–250 most frequent words",
-        "cefr": "B2",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "cena",
             "en": "dinner"
@@ -1018,6 +776,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "facile",
             "en": "easy"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u8",
+        "title": "Common words 176–200",
+        "subtitle": "The 176–200 most frequent words",
+        "cefr": "B1",
+        "color": "#00CD9C",
+        "icon": "💬",
+        "vocab": [
+          {
+            "target": "buongiorno",
+            "en": "good morning"
           },
           {
             "target": "tizio",
@@ -1033,11 +805,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "culo",
-            "en": "backside"
-          },
-          {
-            "target": "fuoco",
-            "en": "fire"
+            "en": "faggot"
           },
           {
             "target": "cercare",
@@ -1045,15 +813,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pistola",
-            "en": "pistol"
-          },
-          {
-            "target": "mandato",
-            "en": "mandate"
+            "en": "dope"
           },
           {
             "target": "puttana",
-            "en": "whore"
+            "en": "bastard"
           },
           {
             "target": "inizio",
@@ -1061,7 +825,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "causa",
-            "en": "cause"
+            "en": "case"
           },
           {
             "target": "voglia",
@@ -1084,10 +848,6 @@ export const sections: SectionBlueprint[] = [
             "en": "sex"
           },
           {
-            "target": "vivo",
-            "en": "alive"
-          },
-          {
             "target": "presidente",
             "en": "president"
           },
@@ -1106,44 +866,40 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "situazione",
             "en": "situation"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u11",
-        "title": "Common words 251–275",
-        "subtitle": "The 251–275 most frequent words",
-        "cefr": "B2",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "omicidio",
             "en": "homicide"
           },
           {
             "target": "revisione",
-            "en": "overhaul"
+            "en": "review"
           },
           {
             "target": "ottimo",
             "en": "excellent"
           },
           {
-            "target": "durante",
-            "en": "during"
+            "target": "cura",
+            "en": "care"
           },
           {
             "target": "provato",
-            "en": "demonstrated"
-          },
+            "en": "exhausted"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u9",
+        "title": "Common words 201–225",
+        "subtitle": "The 201–225 most frequent words",
+        "cefr": "B1",
+        "color": "#58CC02",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "lasciare",
             "en": "let"
-          },
-          {
-            "target": "arrivato",
-            "en": "parvenu"
           },
           {
             "target": "paese",
@@ -1151,7 +907,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "chiunque",
-            "en": "anybody"
+            "en": "anyone"
           },
           {
             "target": "pace",
@@ -1171,7 +927,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sbagliato",
-            "en": "false"
+            "en": "wrong"
           },
           {
             "target": "venuta",
@@ -1194,6 +950,10 @@ export const sections: SectionBlueprint[] = [
             "en": "prison"
           },
           {
+            "target": "piuttosto",
+            "en": "rather"
+          },
+          {
             "target": "buono",
             "en": "good"
           },
@@ -1207,37 +967,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "avvocato",
-            "en": "attorney"
+            "en": "lawyer"
           },
           {
             "target": "deciso",
-            "en": "clean"
+            "en": "ready"
           },
           {
             "target": "messaggio",
             "en": "message"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u12",
-        "title": "Common words 276–300",
-        "subtitle": "The 276–300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "dormire",
             "en": "sleep"
-          },
-          {
-            "target": "dieci",
-            "en": "ten"
-          },
-          {
-            "target": "stupido",
-            "en": "stupid"
           },
           {
             "target": "usare",
@@ -1254,11 +996,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "bagno",
             "en": "bath"
-          },
-          {
-            "target": "aria",
-            "en": "air"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u10",
+        "title": "Common words 226–250",
+        "subtitle": "The 226–250 most frequent words",
+        "cefr": "B2",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "voce",
             "en": "voice"
@@ -1281,27 +1029,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "campo",
-            "en": "field"
+            "en": "ground"
           },
           {
             "target": "luce",
             "en": "light"
           },
           {
-            "target": "fra",
-            "en": "among"
+            "target": "qualunque",
+            "en": "whatever"
           },
           {
             "target": "provare",
             "en": "try"
-          },
-          {
-            "target": "minuto",
-            "en": "fine"
-          },
-          {
-            "target": "lontano",
-            "en": "distant"
           },
           {
             "target": "gruppo",
@@ -1312,31 +1052,9 @@ export const sections: SectionBlueprint[] = [
             "en": "finish"
           },
           {
-            "target": "cerca",
-            "en": "quest"
-          },
-          {
-            "target": "passo",
-            "en": "step"
-          },
-          {
-            "target": "insomma",
-            "en": "in short"
-          },
-          {
             "target": "onore",
             "en": "honour"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u13",
-        "title": "Common words 301–325",
-        "subtitle": "The 301–325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "verità",
             "en": "truth"
@@ -1344,10 +1062,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "alto",
             "en": "high"
-          },
-          {
-            "target": "idiota",
-            "en": "cretin"
           },
           {
             "target": "cibo",
@@ -1363,23 +1077,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "odio",
-            "en": "hate"
-          },
-          {
-            "target": "solito",
-            "en": "usual"
-          },
-          {
-            "target": "incidente",
-            "en": "accident"
+            "en": "hatred"
           },
           {
             "target": "intenzione",
             "en": "intention"
-          },
-          {
-            "target": "speciale",
-            "en": "special"
           },
           {
             "target": "vera",
@@ -1387,11 +1089,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "oltre",
-            "en": "above"
+            "en": "farther"
           },
           {
             "target": "semplice",
-            "en": "simple"
+            "en": "simpleton"
           },
           {
             "target": "riguardo",
@@ -1404,7 +1106,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "viaggio",
             "en": "voyage"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u11",
+        "title": "Common words 251–275",
+        "subtitle": "The 251–275 most frequent words",
+        "cefr": "B2",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "bocca",
             "en": "mouth"
@@ -1415,7 +1127,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "giocare",
-            "en": "play"
+            "en": "matter"
           },
           {
             "target": "ordine",
@@ -1436,20 +1148,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Natale",
             "en": "Christmas"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u14",
-        "title": "Common words 326–350",
-        "subtitle": "The 326–350 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "occhio",
-            "en": "eye"
+            "en": "itis"
           },
           {
             "target": "mattina",
@@ -1460,20 +1162,8 @@ export const sections: SectionBlueprint[] = [
             "en": "system"
           },
           {
-            "target": "fondo",
-            "en": "bottom"
-          },
-          {
             "target": "resta",
             "en": "rest"
-          },
-          {
-            "target": "prossimo",
-            "en": "next"
-          },
-          {
-            "target": "fermo",
-            "en": "catch"
           },
           {
             "target": "mese",
@@ -1484,16 +1174,12 @@ export const sections: SectionBlueprint[] = [
             "en": "ask"
           },
           {
-            "target": "torno",
-            "en": "around"
-          },
-          {
             "target": "controllare",
             "en": "check"
           },
           {
             "target": "appuntamento",
-            "en": "appointment"
+            "en": "meeting"
           },
           {
             "target": "pero",
@@ -1508,20 +1194,8 @@ export const sections: SectionBlueprint[] = [
             "en": "ship"
           },
           {
-            "target": "iniziato",
-            "en": "begun"
-          },
-          {
-            "target": "libero",
-            "en": "free"
-          },
-          {
             "target": "pezzo",
             "en": "piece"
-          },
-          {
-            "target": "segreto",
-            "en": "confidential"
           },
           {
             "target": "colpo",
@@ -1542,40 +1216,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "lista",
             "en": "list"
-          },
-          {
-            "target": "veloce",
-            "en": "fast"
           }
         ]
       },
       {
-        "id": "it-gen-u15",
-        "title": "Common words 351–375",
-        "subtitle": "The 351–375 most frequent words",
+        "id": "it-gen-u12",
+        "title": "Common words 276–300",
+        "subtitle": "The 276–300 most frequent words",
         "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
+        "color": "#FF9600",
+        "icon": "🗣️",
         "vocab": [
           {
             "target": "assassino",
-            "en": "assassin"
+            "en": "killer"
           },
           {
             "target": "ormai",
-            "en": "almost"
-          },
-          {
-            "target": "generale",
-            "en": "general"
-          },
-          {
-            "target": "tenere",
-            "en": "hold"
-          },
-          {
-            "target": "pazzo",
-            "en": "crazy"
+            "en": "by now"
           },
           {
             "target": "vittima",
@@ -1595,11 +1253,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "centro",
-            "en": "to score"
-          },
-          {
-            "target": "mille",
-            "en": "thousand"
+            "en": "score"
           },
           {
             "target": "brutto",
@@ -1607,7 +1261,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "incredibile",
-            "en": "extraordinary"
+            "en": "incredible"
           },
           {
             "target": "Sole",
@@ -1618,28 +1272,16 @@ export const sections: SectionBlueprint[] = [
             "en": "law"
           },
           {
-            "target": "spesso",
-            "en": "often"
-          },
-          {
             "target": "cambiato",
             "en": "changed"
           },
           {
             "target": "scena",
-            "en": "action"
-          },
-          {
-            "target": "gentile",
-            "en": "caring"
-          },
-          {
-            "target": "rispetto",
-            "en": "deference"
+            "en": "scene"
           },
           {
             "target": "incontro",
-            "en": "meeting"
+            "en": "toward"
           },
           {
             "target": "rapporto",
@@ -1647,7 +1289,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "errore",
-            "en": "bug"
+            "en": "mistake"
           },
           {
             "target": "pagare",
@@ -1655,18 +1297,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sorpresa",
-            "en": "gift"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u16",
-        "title": "Common words 376–400",
-        "subtitle": "The 376–400 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
-        "vocab": [
+            "en": "surprise"
+          },
           {
             "target": "occhiata",
             "en": "gaze"
@@ -1680,60 +1312,38 @@ export const sections: SectionBlueprint[] = [
             "en": "service"
           },
           {
-            "target": "usato",
-            "en": "second-hand"
-          },
-          {
-            "target": "caro",
-            "en": "dear"
-          },
-          {
             "target": "schifo",
             "en": "disgust"
           },
           {
             "target": "dolore",
-            "en": "pain"
-          },
-          {
-            "target": "personale",
-            "en": "personal"
-          },
-          {
-            "target": "peggio",
-            "en": "worse"
-          },
-          {
-            "target": "addio",
-            "en": "farewell"
+            "en": "grief"
           },
           {
             "target": "addosso",
             "en": "on"
           },
           {
-            "target": "pieno",
-            "en": "plain"
-          },
-          {
-            "target": "diverso",
-            "en": "different"
-          },
-          {
             "target": "realtà",
             "en": "fact"
-          },
-          {
-            "target": "normale",
-            "en": "average"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u13",
+        "title": "Common words 301–325",
+        "subtitle": "The 301–325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "fame",
             "en": "hunger"
           },
           {
             "target": "programma",
-            "en": "program"
+            "en": "plan"
           },
           {
             "target": "nonna",
@@ -1741,7 +1351,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "posizione",
-            "en": "arrangement"
+            "en": "position"
           },
           {
             "target": "compagnia",
@@ -1749,7 +1359,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "proposito",
-            "en": "design"
+            "en": "purpose"
           },
           {
             "target": "terribile",
@@ -1765,21 +1375,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fallo",
-            "en": "error"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u17",
-        "title": "Common words 401–425",
-        "subtitle": "The 401–425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
-          {
-            "target": "impossibile",
-            "en": "absurd"
+            "en": "fault"
           },
           {
             "target": "cioè",
@@ -1794,16 +1390,12 @@ export const sections: SectionBlueprint[] = [
             "en": "weapon"
           },
           {
-            "target": "dolce",
-            "en": "sweet"
-          },
-          {
             "target": "cervello",
             "en": "brain"
           },
           {
             "target": "coraggio",
-            "en": "bravery"
+            "en": "courage"
           },
           {
             "target": "interessante",
@@ -1815,19 +1407,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "aereo",
-            "en": "aerial"
+            "en": "airplane"
           },
           {
-            "target": "rubato",
-            "en": "appropriated"
+            "target": "sala",
+            "en": "hall"
           },
           {
             "target": "base",
             "en": "basement"
-          },
-          {
-            "target": "sette",
-            "en": "seven"
           },
           {
             "target": "compleanno",
@@ -1835,16 +1423,30 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "cliente",
-            "en": "client"
+            "en": "patient"
+          },
+          {
+            "target": "sicuramente",
+            "en": "certainly"
           },
           {
             "target": "appartamento",
-            "en": "flat"
+            "en": "apartment"
           },
           {
             "target": "pranzo",
             "en": "lunch"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u14",
+        "title": "Common words 326–350",
+        "subtitle": "The 326–350 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "denaro",
             "en": "money"
@@ -1858,38 +1460,12 @@ export const sections: SectionBlueprint[] = [
             "en": "carry on"
           },
           {
-            "target": "nero",
-            "en": "black"
-          },
-          {
-            "target": "vestito",
-            "en": "suit"
-          },
-          {
             "target": "carta",
             "en": "paper"
           },
           {
             "target": "iniziare",
             "en": "begin"
-          },
-          {
-            "target": "otto",
-            "en": "eight"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u18",
-        "title": "Common words 426–450",
-        "subtitle": "The 426–450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
-          {
-            "target": "conosciuto",
-            "en": "known"
           },
           {
             "target": "zona",
@@ -1901,7 +1477,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "partita",
-            "en": "asleep"
+            "en": "lot"
           },
           {
             "target": "spazio",
@@ -1924,14 +1500,6 @@ export const sections: SectionBlueprint[] = [
             "en": "escape"
           },
           {
-            "target": "fronte",
-            "en": "alliance"
-          },
-          {
-            "target": "vinto",
-            "en": "beaten"
-          },
-          {
             "target": "tranquillo",
             "en": "calm"
           },
@@ -1941,19 +1509,23 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "simile",
-            "en": "equal"
-          },
-          {
-            "target": "santo",
-            "en": "holy"
+            "en": "such"
           },
           {
             "target": "ricerca",
             "en": "research"
           },
           {
+            "target": "pena",
+            "en": "pain"
+          },
+          {
             "target": "scoprire",
             "en": "discover"
+          },
+          {
+            "target": "luogo",
+            "en": "place"
           },
           {
             "target": "lettera",
@@ -1961,7 +1533,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "salvare",
-            "en": "defend"
+            "en": "rescue"
           },
           {
             "target": "canzone",
@@ -1972,31 +1544,23 @@ export const sections: SectionBlueprint[] = [
             "en": "public"
           },
           {
-            "target": "corso",
-            "en": "course"
-          },
-          {
             "target": "stamattina",
             "en": "this morning"
-          },
-          {
-            "target": "missione",
-            "en": "mission"
-          },
-          {
-            "target": "salute",
-            "en": "health"
           }
         ]
       },
       {
-        "id": "it-gen-u19",
-        "title": "Common words 451–475",
-        "subtitle": "The 451–475 most frequent words",
+        "id": "it-gen-u15",
+        "title": "Common words 351–375",
+        "subtitle": "The 351–375 most frequent words",
         "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
+        "color": "#FFC800",
+        "icon": "🍽️",
         "vocab": [
+          {
+            "target": "missione",
+            "en": "mission"
+          },
           {
             "target": "scelto",
             "en": "chosen"
@@ -2010,28 +1574,12 @@ export const sections: SectionBlueprint[] = [
             "en": "danger"
           },
           {
-            "target": "entro",
-            "en": "by"
-          },
-          {
-            "target": "freddo",
-            "en": "cold"
-          },
-          {
             "target": "triste",
             "en": "sad"
           },
           {
-            "target": "promesso",
-            "en": "offered"
-          },
-          {
             "target": "esercito",
             "en": "army"
-          },
-          {
-            "target": "dunque",
-            "en": "so"
           },
           {
             "target": "guardia",
@@ -2050,10 +1598,6 @@ export const sections: SectionBlueprint[] = [
             "en": "shoot"
           },
           {
-            "target": "certamente",
-            "en": "certainly"
-          },
-          {
             "target": "ballo",
             "en": "dance"
           },
@@ -2062,16 +1606,8 @@ export const sections: SectionBlueprint[] = [
             "en": "beer"
           },
           {
-            "target": "ovunque",
-            "en": "everywhere"
-          },
-          {
             "target": "governo",
             "en": "government"
-          },
-          {
-            "target": "oro",
-            "en": "gold"
           },
           {
             "target": "duro",
@@ -2079,7 +1615,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "cucina",
-            "en": "kitchen"
+            "en": "cooking"
           },
           {
             "target": "anima",
@@ -2090,30 +1626,24 @@ export const sections: SectionBlueprint[] = [
             "en": "form"
           },
           {
+            "target": "tornata",
+            "en": "round"
+          },
+          {
             "target": "esempio",
             "en": "example"
           },
           {
             "target": "droga",
             "en": "drug"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u20",
-        "title": "Common words 476–500",
-        "subtitle": "The 476–500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "possibilità",
-            "en": "possibility"
           },
           {
-            "target": "necessario",
-            "en": "necessary"
+            "target": "possibilità",
+            "en": "means"
+          },
+          {
+            "target": "ferma",
+            "en": "fixed"
           },
           {
             "target": "borsa",
@@ -2126,14 +1656,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "piena",
             "en": "crowd"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u16",
+        "title": "Common words 376–400",
+        "subtitle": "The 376–400 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "attacco",
             "en": "attack"
-          },
-          {
-            "target": "reale",
-            "en": "reality"
           },
           {
             "target": "comprare",
@@ -2148,24 +1684,20 @@ export const sections: SectionBlueprint[] = [
             "en": "queen"
           },
           {
-            "target": "braccio",
-            "en": "side"
+            "target": "aperto",
+            "en": "open"
+          },
+          {
+            "target": "crimine",
+            "en": "crime"
           },
           {
             "target": "chiesa",
-            "en": "church"
-          },
-          {
-            "target": "tenente",
-            "en": "lieutenant"
+            "en": "Church"
           },
           {
             "target": "scrivere",
             "en": "write"
-          },
-          {
-            "target": "paziente",
-            "en": "patient"
           },
           {
             "target": "livello",
@@ -2180,10 +1712,6 @@ export const sections: SectionBlueprint[] = [
             "en": "long live"
           },
           {
-            "target": "spettacolo",
-            "en": "scene"
-          },
-          {
             "target": "visita",
             "en": "visit"
           },
@@ -2192,34 +1720,16 @@ export const sections: SectionBlueprint[] = [
             "en": "left"
           },
           {
+            "target": "processo",
+            "en": "trial"
+          },
+          {
             "target": "mare",
             "en": "sea"
           },
           {
-            "target": "direttore",
-            "en": "editor"
-          },
-          {
             "target": "intelligente",
             "en": "intelligent"
-          },
-          {
-            "target": "classe",
-            "en": "class"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u21",
-        "title": "Common words 501–525",
-        "subtitle": "The 501–525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "bianco",
-            "en": "white"
           },
           {
             "target": "tavolo",
@@ -2256,18 +1766,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "rispondere",
             "en": "answer"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u17",
+        "title": "Common words 401–425",
+        "subtitle": "The 401–425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "contento",
             "en": "pleased"
-          },
-          {
-            "target": "conoscere",
-            "en": "experience"
-          },
-          {
-            "target": "inglese",
-            "en": "English"
           },
           {
             "target": "volo",
@@ -2282,28 +1794,28 @@ export const sections: SectionBlueprint[] = [
             "en": "code"
           },
           {
+            "target": "lato",
+            "en": "broad"
+          },
+          {
             "target": "trovata",
             "en": "brainwave"
           },
           {
+            "target": "carne",
+            "en": "meat"
+          },
+          {
             "target": "lavorato",
-            "en": "carved"
+            "en": "worked"
           },
           {
             "target": "umano",
-            "en": "compassionate"
+            "en": "human"
           },
           {
-            "target": "caldo",
-            "en": "warm"
-          },
-          {
-            "target": "pelle",
-            "en": "skin"
-          },
-          {
-            "target": "leggere",
-            "en": "read"
+            "target": "comandante",
+            "en": "commander"
           },
           {
             "target": "pomeriggio",
@@ -2316,20 +1828,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "mostro",
             "en": "monster"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u22",
-        "title": "Common words 526–550",
-        "subtitle": "The 526–550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
-          {
-            "target": "destra",
-            "en": "dexter"
           },
           {
             "target": "Luna",
@@ -2348,10 +1846,6 @@ export const sections: SectionBlueprint[] = [
             "en": "wine"
           },
           {
-            "target": "presente",
-            "en": "present"
-          },
-          {
             "target": "arrivederci",
             "en": "goodbye"
           },
@@ -2365,11 +1859,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "maledizione",
-            "en": "damn"
+            "en": "curse"
           },
           {
-            "target": "intero",
-            "en": "complete"
+            "target": "lezione",
+            "en": "class"
           },
           {
             "target": "partire",
@@ -2382,15 +1876,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "perciò",
             "en": "therefore"
-          },
-          {
-            "target": "data",
-            "en": "date"
-          },
-          {
-            "target": "sposato",
-            "en": "married"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u18",
+        "title": "Common words 426–450",
+        "subtitle": "The 426–450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "sembrare",
             "en": "seem"
@@ -2398,10 +1894,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "treno",
             "en": "train"
-          },
-          {
-            "target": "radio",
-            "en": "radius"
           },
           {
             "target": "comune",
@@ -2413,7 +1905,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "responsabile",
-            "en": "accountable"
+            "en": "liable"
           },
           {
             "target": "farcela",
@@ -2426,40 +1918,26 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "periodo",
             "en": "period"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u23",
-        "title": "Common words 551–575",
-        "subtitle": "The 551–575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "energia",
             "en": "energy"
           },
           {
             "target": "segno",
-            "en": "scratch"
+            "en": "sign"
           },
           {
             "target": "mangiato",
             "en": "eaten"
           },
           {
-            "target": "accidenti",
-            "en": "curse"
-          },
-          {
             "target": "speranza",
             "en": "hope"
           },
           {
-            "target": "rosso",
-            "en": "gules"
+            "target": "rischio",
+            "en": "risk"
           },
           {
             "target": "soprattutto",
@@ -2482,10 +1960,6 @@ export const sections: SectionBlueprint[] = [
             "en": "ticket"
           },
           {
-            "target": "ufficiale",
-            "en": "authorized"
-          },
-          {
             "target": "vincere",
             "en": "win"
           },
@@ -2494,20 +1968,8 @@ export const sections: SectionBlueprint[] = [
             "en": "pressure"
           },
           {
-            "target": "seguito",
-            "en": "consequence"
-          },
-          {
             "target": "nascosto",
-            "en": "concealed"
-          },
-          {
-            "target": "maestro",
-            "en": "teacher"
-          },
-          {
-            "target": "benvenuto",
-            "en": "greeting"
+            "en": "hidden"
           },
           {
             "target": "offerta",
@@ -2523,8 +1985,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "finta",
-            "en": "dummy"
-          },
+            "en": "pretence"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u19",
+        "title": "Common words 451–475",
+        "subtitle": "The 451–475 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "testimone",
             "en": "witness"
@@ -2534,20 +2006,6 @@ export const sections: SectionBlueprint[] = [
             "en": "bank"
           },
           {
-            "target": "aprire",
-            "en": "open"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u24",
-        "title": "Common words 576–600",
-        "subtitle": "The 576–600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
-          {
             "target": "indirizzo",
             "en": "address"
           },
@@ -2556,16 +2014,16 @@ export const sections: SectionBlueprint[] = [
             "en": "someone"
           },
           {
-            "target": "ottenere",
-            "en": "draw"
-          },
-          {
-            "target": "portata",
-            "en": "capacity"
+            "target": "esperienza",
+            "en": "experience"
           },
           {
             "target": "messa",
             "en": "Mass"
+          },
+          {
+            "target": "piangere",
+            "en": "cry"
           },
           {
             "target": "scorso",
@@ -2576,12 +2034,12 @@ export const sections: SectionBlueprint[] = [
             "en": "south"
           },
           {
-            "target": "pianeta",
-            "en": "planet"
-          },
-          {
             "target": "inoltre",
             "en": "also"
+          },
+          {
+            "target": "serie",
+            "en": "series"
           },
           {
             "target": "prezzo",
@@ -2597,7 +2055,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "enorme",
-            "en": "enormous"
+            "en": "great"
           },
           {
             "target": "imparare",
@@ -2612,12 +2070,8 @@ export const sections: SectionBlueprint[] = [
             "en": "naturally"
           },
           {
-            "target": "colpevole",
-            "en": "guilty"
-          },
-          {
             "target": "mossa",
-            "en": "gesture"
+            "en": "move"
           },
           {
             "target": "finestra",
@@ -2625,7 +2079,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "destino",
-            "en": "consignee"
+            "en": "fate"
           },
           {
             "target": "saltare",
@@ -2642,44 +2096,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "colazione",
             "en": "breakfast"
-          },
-          {
-            "target": "collo",
-            "en": "neck"
           }
         ]
       },
       {
-        "id": "it-gen-u25",
-        "title": "Common words 601–625",
-        "subtitle": "The 601–625 most frequent words",
+        "id": "it-gen-u20",
+        "title": "Common words 476–500",
+        "subtitle": "The 476–500 most frequent words",
         "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
+        "color": "#FF9600",
+        "icon": "⭐",
         "vocab": [
           {
             "target": "difesa",
-            "en": "defence"
+            "en": "protected"
           },
           {
             "target": "fiducia",
             "en": "confidence"
           },
           {
-            "target": "ristorante",
-            "en": "restaurant"
-          },
-          {
             "target": "laboratorio",
-            "en": "lab"
+            "en": "laboratory"
           },
           {
             "target": "scegliere",
             "en": "choose"
-          },
-          {
-            "target": "comando",
-            "en": "command"
           },
           {
             "target": "arte",
@@ -2687,19 +2129,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "discorso",
-            "en": "debate"
-          },
-          {
-            "target": "nove",
-            "en": "nine"
-          },
-          {
-            "target": "segnale",
-            "en": "sign"
+            "en": "speech"
           },
           {
             "target": "fortunato",
-            "en": "fortunate"
+            "en": "lucky"
           },
           {
             "target": "carriera",
@@ -2722,16 +2156,12 @@ export const sections: SectionBlueprint[] = [
             "en": "protect"
           },
           {
-            "target": "dubbio",
-            "en": "doubt"
-          },
-          {
             "target": "stazione",
             "en": "station"
           },
           {
             "target": "emergenza",
-            "en": "act"
+            "en": "emergency"
           },
           {
             "target": "giustizia",
@@ -2743,30 +2173,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "odore",
-            "en": "odour"
-          },
-          {
-            "target": "contrario",
-            "en": "opposite"
-          },
-          {
-            "target": "terzo",
-            "en": "third"
+            "en": "smell"
           },
           {
             "target": "preoccupare",
-            "en": "concern"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u26",
-        "title": "Common words 626–650",
-        "subtitle": "The 626–650 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
-        "vocab": [
+            "en": "worry"
+          },
           {
             "target": "battaglia",
             "en": "battle"
@@ -2785,7 +2197,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "bianca",
-            "en": "immaculate"
+            "en": "white"
           },
           {
             "target": "lingua",
@@ -2794,7 +2206,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "dipartimento",
             "en": "department"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u21",
+        "title": "Common words 501–525",
+        "subtitle": "The 501–525 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "controllato",
             "en": "controlled"
@@ -2804,8 +2226,8 @@ export const sections: SectionBlueprint[] = [
             "en": "best"
           },
           {
-            "target": "riunione",
-            "en": "assembly"
+            "target": "praticamente",
+            "en": "practically"
           },
           {
             "target": "rumore",
@@ -2813,11 +2235,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "torta",
-            "en": "gateau"
+            "en": "hurt"
           },
           {
             "target": "accanto",
-            "en": "near"
+            "en": "nearby"
           },
           {
             "target": "eroe",
@@ -2825,7 +2247,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "turno",
-            "en": "duty"
+            "en": "shift"
           },
           {
             "target": "Londra",
@@ -2833,7 +2255,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ovvio",
-            "en": "natural"
+            "en": "obvious"
           },
           {
             "target": "coppia",
@@ -2852,10 +2274,6 @@ export const sections: SectionBlueprint[] = [
             "en": "nose"
           },
           {
-            "target": "nemico",
-            "en": "enemy"
-          },
-          {
             "target": "colonnello",
             "en": "colonel"
           },
@@ -2866,17 +2284,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "costa",
             "en": "coast"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u27",
-        "title": "Common words 651–675",
-        "subtitle": "The 651–675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "laggiù",
             "en": "over there"
@@ -2903,16 +2311,22 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ferita",
-            "en": "grief"
-          },
-          {
-            "target": "ferito",
-            "en": "bruised"
+            "en": "wound"
           },
           {
             "target": "preoccupato",
-            "en": "anxious"
-          },
+            "en": "preoccupied"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u22",
+        "title": "Common words 526–550",
+        "subtitle": "The 526–550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "arresto",
             "en": "detention"
@@ -2938,22 +2352,6 @@ export const sections: SectionBlueprint[] = [
             "en": "colour"
           },
           {
-            "target": "basso",
-            "en": "low"
-          },
-          {
-            "target": "anzi",
-            "en": "before"
-          },
-          {
-            "target": "preferito",
-            "en": "bookmark"
-          },
-          {
-            "target": "utile",
-            "en": "useful"
-          },
-          {
             "target": "Parigi",
             "en": "Paris"
           },
@@ -2967,26 +2365,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "professore",
-            "en": "know-it-all"
+            "en": "teacher"
           },
           {
-            "target": "fidanzato",
-            "en": "boyfriend"
+            "target": "legale",
+            "en": "legal"
           },
-          {
-            "target": "sensazione",
-            "en": "sensation"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u28",
-        "title": "Common words 676–700",
-        "subtitle": "The 676–700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
           {
             "target": "corte",
             "en": "court"
@@ -2994,10 +2378,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pesce",
             "en": "fish"
-          },
-          {
-            "target": "obiettivo",
-            "en": "target"
           },
           {
             "target": "incontrare",
@@ -3017,7 +2397,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "risolvere",
-            "en": "annul"
+            "en": "settle"
           },
           {
             "target": "isola",
@@ -3029,19 +2409,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "bordo",
-            "en": "board"
-          },
-          {
-            "target": "sbaglio",
-            "en": "mistake"
-          },
-          {
-            "target": "verde",
-            "en": "green"
-          },
-          {
-            "target": "improvviso",
-            "en": "impromptu"
+            "en": "side"
           },
           {
             "target": "accettare",
@@ -3056,66 +2424,46 @@ export const sections: SectionBlueprint[] = [
             "en": "continuous"
           },
           {
-            "target": "peso",
-            "en": "weight"
-          },
-          {
             "target": "stile",
-            "en": "lifestyle"
-          },
+            "en": "style"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u23",
+        "title": "Common words 551–575",
+        "subtitle": "The 551–575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "entrata",
             "en": "entrance"
+          },
+          {
+            "target": "soluzione",
+            "en": "decision"
           },
           {
             "target": "Maria",
             "en": "Mary"
           },
           {
-            "target": "contratto",
-            "en": "contracted"
-          },
-          {
             "target": "fermare",
-            "en": "fix"
-          },
-          {
-            "target": "meraviglioso",
-            "en": "wonderful"
+            "en": "stop"
           },
           {
             "target": "guidare",
             "en": "drive"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u29",
-        "title": "Common words 701–725",
-        "subtitle": "The 701–725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "mandare",
             "en": "send"
           },
           {
-            "target": "sveglia",
-            "en": "reveille"
-          },
-          {
             "target": "ultimamente",
             "en": "lately"
-          },
-          {
-            "target": "creato",
-            "en": "creation"
-          },
-          {
-            "target": "innocente",
-            "en": "harmless"
           },
           {
             "target": "scopo",
@@ -3150,20 +2498,12 @@ export const sections: SectionBlueprint[] = [
             "en": "central"
           },
           {
-            "target": "azione",
-            "en": "share"
-          },
-          {
-            "target": "principe",
-            "en": "prince"
-          },
-          {
             "target": "cadavere",
             "en": "corpse"
           },
           {
             "target": "fede",
-            "en": "handshake"
+            "en": "faith"
           },
           {
             "target": "nipote",
@@ -3174,16 +2514,8 @@ export const sections: SectionBlueprint[] = [
             "en": "press"
           },
           {
-            "target": "assistente",
-            "en": "assistant"
-          },
-          {
             "target": "debole",
             "en": "weak"
-          },
-          {
-            "target": "ridicolo",
-            "en": "ridiculous"
           },
           {
             "target": "grandioso",
@@ -3194,38 +2526,30 @@ export const sections: SectionBlueprint[] = [
             "en": "American"
           },
           {
-            "target": "francese",
-            "en": "French"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u30",
-        "title": "Common words 726–750",
-        "subtitle": "The 726–750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "taxi",
-            "en": "cab"
-          },
-          {
             "target": "creare",
             "en": "create"
           },
           {
             "target": "peggiore",
-            "en": "inferior"
+            "en": "worse"
           },
+          {
+            "target": "angolo",
+            "en": "corner"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u24",
+        "title": "Common words 576–600",
+        "subtitle": "The 576–600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "latte",
             "en": "milk"
-          },
-          {
-            "target": "buio",
-            "en": "dark"
           },
           {
             "target": "malattia",
@@ -3241,23 +2565,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "scomparsa",
-            "en": "demise"
-          },
-          {
-            "target": "fiume",
-            "en": "river"
+            "en": "passing"
           },
           {
             "target": "sindaco",
             "en": "mayor"
-          },
-          {
-            "target": "nonostante",
-            "en": "although"
-          },
-          {
-            "target": "reso",
-            "en": "rhesus"
           },
           {
             "target": "campagna",
@@ -3269,7 +2581,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "coglione",
-            "en": "fool"
+            "en": "wanker"
           },
           {
             "target": "chiaramente",
@@ -3293,11 +2605,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "mantenere",
-            "en": "keep"
+            "en": "maintain"
           },
           {
             "target": "richiesta",
-            "en": "request"
+            "en": "necessary"
           },
           {
             "target": "parecchio",
@@ -3306,20 +2618,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "principale",
             "en": "boss"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u31",
-        "title": "Common words 751–775",
-        "subtitle": "The 751–775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "faccenda",
-            "en": "affair"
           },
           {
             "target": "vento",
@@ -3348,7 +2646,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "campione",
             "en": "champion"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u25",
+        "title": "Common words 601–625",
+        "subtitle": "The 601–625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "buonasera",
             "en": "good evening"
@@ -3360,6 +2668,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "valore",
             "en": "worth"
+          },
+          {
+            "target": "salire",
+            "en": "grow"
+          },
+          {
+            "target": "riuscire",
+            "en": "manage"
           },
           {
             "target": "spiegare",
@@ -3375,15 +2691,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "buco",
-            "en": "hole"
+            "en": "fix"
           },
           {
             "target": "conversazione",
             "en": "conversation"
-          },
-          {
-            "target": "attesa",
-            "en": "expectation"
           },
           {
             "target": "pensiero",
@@ -3392,10 +2704,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "conoscenza",
             "en": "knowledge"
-          },
-          {
-            "target": "ponte",
-            "en": "bridge"
           },
           {
             "target": "malato",
@@ -3416,17 +2724,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "succedere",
             "en": "happen"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u32",
-        "title": "Common words 776–800",
-        "subtitle": "The 776–800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "ghiaccio",
             "en": "ice"
@@ -3440,8 +2738,16 @@ export const sections: SectionBlueprint[] = [
             "en": "bloody"
           },
           {
+            "target": "tiro",
+            "en": "fire"
+          },
+          {
             "target": "cadere",
             "en": "fall"
+          },
+          {
+            "target": "sguardo",
+            "en": "look"
           },
           {
             "target": "perdita",
@@ -3450,10 +2756,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "milione",
             "en": "million"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u26",
+        "title": "Common words 626–650",
+        "subtitle": "The 626–650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "camminare",
-            "en": "walk"
+            "en": "go"
           },
           {
             "target": "villaggio",
@@ -3465,7 +2781,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ispettore",
-            "en": "assessor"
+            "en": "inspector"
           },
           {
             "target": "teoria",
@@ -3480,24 +2796,16 @@ export const sections: SectionBlueprint[] = [
             "en": "truck"
           },
           {
-            "target": "parco",
-            "en": "careful"
-          },
-          {
-            "target": "palazzo",
-            "en": "palace"
+            "target": "privato",
+            "en": "privacy"
           },
           {
             "target": "troia",
-            "en": "sow"
+            "en": "whore"
           },
           {
             "target": "purtroppo",
             "en": "unfortunately"
-          },
-          {
-            "target": "area",
-            "en": "ground"
           },
           {
             "target": "accusa",
@@ -3505,7 +2813,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "direttamente",
-            "en": "direct"
+            "en": "directly"
           },
           {
             "target": "cento",
@@ -3521,22 +2829,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "terza",
-            "en": "three bars"
+            "en": "tierce"
           },
           {
             "target": "angelo",
             "en": "angel"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u33",
-        "title": "Common words 801–825",
-        "subtitle": "The 801–825 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "tradurre",
             "en": "translate"
@@ -3546,12 +2844,12 @@ export const sections: SectionBlueprint[] = [
             "en": "Highness"
           },
           {
-            "target": "età",
-            "en": "age"
+            "target": "minaccia",
+            "en": "threat"
           },
           {
-            "target": "nazionale",
-            "en": "national"
+            "target": "età",
+            "en": "age"
           },
           {
             "target": "genio",
@@ -3568,7 +2866,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "politica",
             "en": "politics"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u27",
+        "title": "Common words 651–675",
+        "subtitle": "The 651–675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "suono",
             "en": "sound"
@@ -3576,6 +2884,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "copertura",
             "en": "cover"
+          },
+          {
+            "target": "vissuto",
+            "en": "experiences"
           },
           {
             "target": "Cancro",
@@ -3618,14 +2930,6 @@ export const sections: SectionBlueprint[] = [
             "en": "bus"
           },
           {
-            "target": "vuoto",
-            "en": "empty"
-          },
-          {
-            "target": "animale",
-            "en": "animal"
-          },
-          {
             "target": "sabato",
             "en": "Saturday"
           },
@@ -3636,48 +2940,26 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "spiaggia",
             "en": "beach"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u34",
-        "title": "Common words 826–850",
-        "subtitle": "The 826–850 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "ordinato",
-            "en": "methodical"
+            "en": "orderly"
+          },
+          {
+            "target": "rotta",
+            "en": "course"
           },
           {
             "target": "telefonata",
-            "en": "phone call"
-          },
-          {
-            "target": "completo",
-            "en": "dress"
+            "en": "telephone call"
           },
           {
             "target": "liceo",
             "en": "high school"
           },
           {
-            "target": "rosa",
-            "en": "rose"
-          },
-          {
             "target": "doccia",
             "en": "shower"
-          },
-          {
-            "target": "stanca",
-            "en": "exhausted"
-          },
-          {
-            "target": "arrestato",
-            "en": "statant"
           },
           {
             "target": "venduto",
@@ -3692,16 +2974,26 @@ export const sections: SectionBlueprint[] = [
             "en": "grass"
           },
           {
+            "target": "distanza",
+            "en": "distance"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u28",
+        "title": "Common words 676–700",
+        "subtitle": "The 676–700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
+          {
             "target": "alice",
             "en": "anchovy"
           },
           {
-            "target": "maledetto",
-            "en": "horrific"
-          },
-          {
             "target": "magnifico",
-            "en": "generous"
+            "en": "gorgeous"
           },
           {
             "target": "universo",
@@ -3710,10 +3002,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "esame",
             "en": "examination"
-          },
-          {
-            "target": "quartiere",
-            "en": "apartment"
           },
           {
             "target": "sposa",
@@ -3746,17 +3034,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "potente",
             "en": "powerful"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u35",
-        "title": "Common words 851–875",
-        "subtitle": "The 851–875 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "rabbia",
             "en": "anger"
@@ -3764,6 +3042,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "toccare",
             "en": "touch"
+          },
+          {
+            "target": "termine",
+            "en": "end"
           },
           {
             "target": "collega",
@@ -3791,7 +3073,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "girare",
-            "en": "film"
+            "en": "turn"
           },
           {
             "target": "libertà",
@@ -3802,13 +3084,19 @@ export const sections: SectionBlueprint[] = [
             "en": "steal"
           },
           {
-            "target": "doppio",
-            "en": "double"
-          },
-          {
             "target": "immagine",
             "en": "image"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u29",
+        "title": "Common words 701–725",
+        "subtitle": "The 701–725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "allarme",
             "en": "alarm"
@@ -3824,10 +3112,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "sveglio",
             "en": "awake"
-          },
-          {
-            "target": "preparato",
-            "en": "competent"
           },
           {
             "target": "direzione",
@@ -3847,7 +3131,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "distruggere",
-            "en": "demolish"
+            "en": "destroy"
           },
           {
             "target": "funzionare",
@@ -3856,24 +3140,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "invitato",
             "en": "guest"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u36",
-        "title": "Common words 876–900",
-        "subtitle": "The 876–900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "regola",
             "en": "rule"
-          },
-          {
-            "target": "ruolo",
-            "en": "position"
           },
           {
             "target": "mattino",
@@ -3882,6 +3152,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "funerale",
             "en": "funeral"
+          },
+          {
+            "target": "ministro",
+            "en": "Board"
           },
           {
             "target": "venti",
@@ -3894,10 +3168,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "spia",
             "en": "clue"
-          },
-          {
-            "target": "dritto",
-            "en": "crafty"
           },
           {
             "target": "presenza",
@@ -3924,13 +3194,19 @@ export const sections: SectionBlueprint[] = [
             "en": "information"
           },
           {
-            "target": "est",
-            "en": "east"
-          },
-          {
             "target": "accaduto",
-            "en": "event"
-          },
+            "en": "incident"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u30",
+        "title": "Common words 726–750",
+        "subtitle": "The 726–750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "violenza",
             "en": "violence"
@@ -3940,8 +3216,8 @@ export const sections: SectionBlueprint[] = [
             "en": "article"
           },
           {
-            "target": "crescere",
-            "en": "grow"
+            "target": "suonare",
+            "en": "play"
           },
           {
             "target": "cugino",
@@ -3950,10 +3226,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "trappola",
             "en": "trap"
-          },
-          {
-            "target": "criminale",
-            "en": "criminal"
           },
           {
             "target": "giacca",
@@ -3966,24 +3238,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pugno",
             "en": "fist"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u37",
-        "title": "Common words 901–925",
-        "subtitle": "The 901–925 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "opinione",
             "en": "opinion"
           },
           {
             "target": "interesse",
-            "en": "interest"
+            "en": "business"
           },
           {
             "target": "Francia",
@@ -3992,10 +3254,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Roma",
             "en": "Rome"
-          },
-          {
-            "target": "carico",
-            "en": "burdened"
           },
           {
             "target": "fastidio",
@@ -4011,7 +3269,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "battuta",
-            "en": "move"
+            "en": "joke"
+          },
+          {
+            "target": "dappertutto",
+            "en": "everywhere"
           },
           {
             "target": "profondo",
@@ -4031,23 +3293,33 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "lotta",
-            "en": "fight"
-          },
-          {
-            "target": "moto",
-            "en": "motorbike"
+            "en": "struggle"
           },
           {
             "target": "amicizia",
             "en": "friendship"
           },
           {
-            "target": "protezione",
-            "en": "protection"
+            "target": "pulito",
+            "en": "clean"
           },
           {
+            "target": "protezione",
+            "en": "protection"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u31",
+        "title": "Common words 751–775",
+        "subtitle": "The 751–775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
+          {
             "target": "disturbo",
-            "en": "ailment"
+            "en": "inconvenience"
           },
           {
             "target": "pane",
@@ -4063,7 +3335,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "gloria",
-            "en": "fame"
+            "en": "glory"
           },
           {
             "target": "terapia",
@@ -4071,29 +3343,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "disastro",
-            "en": "calamity"
+            "en": "disaster"
           },
           {
             "target": "tirato",
-            "en": "affected"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u38",
-        "title": "Common words 926–950",
-        "subtitle": "The 926–950 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "💬",
-        "vocab": [
-          {
-            "target": "sedere",
-            "en": "sit"
+            "en": "tight"
           },
           {
-            "target": "preparare",
-            "en": "prepare"
+            "target": "versione",
+            "en": "version"
           },
           {
             "target": "costruire",
@@ -4101,7 +3359,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "rete",
-            "en": "internet"
+            "en": "net"
           },
           {
             "target": "puzza",
@@ -4112,10 +3370,6 @@ export const sections: SectionBlueprint[] = [
             "en": "throat"
           },
           {
-            "target": "fumo",
-            "en": "smoke"
-          },
-          {
             "target": "crisi",
             "en": "crisis"
           },
@@ -4124,20 +3378,16 @@ export const sections: SectionBlueprint[] = [
             "en": "reach"
           },
           {
-            "target": "nervoso",
-            "en": "excitable"
-          },
-          {
-            "target": "traccia",
-            "en": "evidence"
-          },
-          {
             "target": "Inghilterra",
             "en": "England"
           },
           {
             "target": "albergo",
             "en": "hotel"
+          },
+          {
+            "target": "falso",
+            "en": "false"
           },
           {
             "target": "polvere",
@@ -4160,17 +3410,23 @@ export const sections: SectionBlueprint[] = [
             "en": "effort"
           },
           {
-            "target": "totale",
-            "en": "absolute"
-          },
-          {
             "target": "trucco",
-            "en": "makeup"
+            "en": "trick"
           },
           {
             "target": "nascondere",
             "en": "hide"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u32",
+        "title": "Common words 776–800",
+        "subtitle": "The 776–800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "rendere",
             "en": "make"
@@ -4180,26 +3436,12 @@ export const sections: SectionBlueprint[] = [
             "en": "ambulance"
           },
           {
-            "target": "volare",
-            "en": "fly"
-          },
-          {
             "target": "mancato",
             "en": "failed"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u39",
-        "title": "Common words 951–975",
-        "subtitle": "The 951–975 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "perdono",
-            "en": "absolution"
+            "en": "forgiveness"
           },
           {
             "target": "credito",
@@ -4222,44 +3464,24 @@ export const sections: SectionBlueprint[] = [
             "en": "stomach"
           },
           {
-            "target": "licenziato",
-            "en": "discharged"
-          },
-          {
-            "target": "tirare",
-            "en": "pull"
-          },
-          {
-            "target": "analisi",
-            "en": "test"
-          },
-          {
             "target": "promessa",
-            "en": "pledge"
-          },
-          {
-            "target": "dannato",
-            "en": "damnable"
+            "en": "promise"
           },
           {
             "target": "abbandonato",
-            "en": "abandoned"
+            "en": "lonely"
           },
           {
-            "target": "facilmente",
-            "en": "probably"
+            "target": "attorno",
+            "en": "around"
           },
           {
             "target": "sospettato",
             "en": "suspect"
           },
           {
-            "target": "cinese",
-            "en": "Chinese"
-          },
-          {
             "target": "imbarazzante",
-            "en": "awkward"
+            "en": "embarrassing"
           },
           {
             "target": "fonte",
@@ -4268,10 +3490,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "divano",
             "en": "couch"
-          },
-          {
-            "target": "amante",
-            "en": "fond"
           },
           {
             "target": "risultato",
@@ -4286,6 +3504,10 @@ export const sections: SectionBlueprint[] = [
             "en": "desk"
           },
           {
+            "target": "complicato",
+            "en": "complex"
+          },
+          {
             "target": "pavimento",
             "en": "floor"
           },
@@ -4293,20 +3515,6 @@ export const sections: SectionBlueprint[] = [
             "target": "famoso",
             "en": "famous"
           },
-          {
-            "target": "traffico",
-            "en": "traffic"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u40",
-        "title": "Common words 976–1000",
-        "subtitle": "The 976–1000 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "⭐",
-        "vocab": [
           {
             "target": "prestito",
             "en": "loan"
@@ -4318,42 +3526,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "proiettile",
             "en": "bullet"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u33",
+        "title": "Common words 801–825",
+        "subtitle": "The 801–825 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "motore",
-            "en": "driving"
+            "en": "motor"
           },
           {
-            "target": "ingresso",
-            "en": "input"
-          },
-          {
-            "target": "fido",
-            "en": "faithful"
-          },
-          {
-            "target": "folle",
-            "en": "demented"
-          },
-          {
-            "target": "proposta",
-            "en": "bid"
+            "target": "posta",
+            "en": "post"
           },
           {
             "target": "affascinante",
-            "en": "attractive"
-          },
-          {
-            "target": "banda",
-            "en": "band"
+            "en": "charming"
           },
           {
             "target": "esplosione",
             "en": "blast"
-          },
-          {
-            "target": "calcio",
-            "en": "kick"
           },
           {
             "target": "lago",
@@ -4376,20 +3574,12 @@ export const sections: SectionBlueprint[] = [
             "en": "rain"
           },
           {
-            "target": "debito",
-            "en": "debt"
-          },
-          {
             "target": "pietra",
             "en": "stone"
           },
           {
             "target": "uccello",
             "en": "bird"
-          },
-          {
-            "target": "sito",
-            "en": "site"
           },
           {
             "target": "maiale",
@@ -4406,17 +3596,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "comportamento",
             "en": "attitude"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u41",
-        "title": "Common words 1001–1025",
-        "subtitle": "The 1001–1025 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "montagna",
             "en": "mountain"
@@ -4438,10 +3618,6 @@ export const sections: SectionBlueprint[] = [
             "en": "shot"
           },
           {
-            "target": "assunto",
-            "en": "assumption"
-          },
-          {
             "target": "diretta",
             "en": "aimed"
           },
@@ -4454,17 +3630,23 @@ export const sections: SectionBlueprint[] = [
             "en": "divorce"
           },
           {
-            "target": "tagliato",
-            "en": "blended"
-          },
-          {
             "target": "tazza",
             "en": "cup"
           },
           {
             "target": "agenzia",
             "en": "agency"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u34",
+        "title": "Common words 826–850",
+        "subtitle": "The 826–850 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "mucchio",
             "en": "heap"
@@ -4474,20 +3656,12 @@ export const sections: SectionBlueprint[] = [
             "en": "allow"
           },
           {
-            "target": "soccorso",
-            "en": "aid"
-          },
-          {
             "target": "giuria",
             "en": "jury"
           },
           {
             "target": "modello",
             "en": "model"
-          },
-          {
-            "target": "panico",
-            "en": "Panic"
           },
           {
             "target": "ombra",
@@ -4511,29 +3685,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pilota",
-            "en": "pilot"
+            "en": "driver"
           },
           {
             "target": "sorveglianza",
-            "en": "supervision"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u42",
-        "title": "Common words 1026–1050",
-        "subtitle": "The 1026–1050 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🗣️",
-        "vocab": [
+            "en": "surveillance"
+          },
           {
             "target": "dichiarazione",
-            "en": "affidavit"
+            "en": "declaration"
           },
           {
             "target": "costretto",
-            "en": "compelled"
+            "en": "packed"
           },
           {
             "target": "limite",
@@ -4541,15 +3705,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "affitto",
-            "en": "lease"
+            "en": "rent"
           },
           {
             "target": "evento",
-            "en": "case"
+            "en": "event"
           },
           {
-            "target": "bugiardo",
-            "en": "liar"
+            "target": "dono",
+            "en": "gift"
           },
           {
             "target": "moda",
@@ -4561,19 +3725,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "impressione",
-            "en": "feeling"
+            "en": "impression"
           },
           {
             "target": "strega",
-            "en": "hag"
+            "en": "witch"
           },
           {
             "target": "Coso",
             "en": "whatchamacallit"
-          },
-          {
-            "target": "terreno",
-            "en": "Boden"
           },
           {
             "target": "neve",
@@ -4584,13 +3744,19 @@ export const sections: SectionBlueprint[] = [
             "en": "busy"
           },
           {
-            "target": "gelato",
-            "en": "frozen"
-          },
-          {
             "target": "lentamente",
             "en": "slowly"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u35",
+        "title": "Common words 851–875",
+        "subtitle": "The 851–875 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "vergogna",
             "en": "shame"
@@ -4605,19 +3771,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pazienza",
-            "en": "fortitude"
+            "en": "patience"
           },
           {
-            "target": "organizzato",
-            "en": "established"
+            "target": "toccato",
+            "en": "bruised"
           },
           {
             "target": "malapena",
             "en": "hardly"
           },
           {
-            "target": "maschio",
-            "en": "male"
+            "target": "nota",
+            "en": "known"
           },
           {
             "target": "festeggiare",
@@ -4626,17 +3792,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "indovinare",
             "en": "guess"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u43",
-        "title": "Common words 1051–1075",
-        "subtitle": "The 1051–1075 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "attaccato",
             "en": "attached"
@@ -4646,20 +3802,16 @@ export const sections: SectionBlueprint[] = [
             "en": "remove"
           },
           {
-            "target": "sporco",
-            "en": "dirty"
-          },
-          {
             "target": "miracolo",
             "en": "miracle"
           },
           {
-            "target": "divertimento",
-            "en": "amusement"
+            "target": "vicenda",
+            "en": "story"
           },
           {
-            "target": "volere",
-            "en": "will"
+            "target": "divertimento",
+            "en": "amusement"
           },
           {
             "target": "anticipo",
@@ -4667,11 +3819,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "rapina",
-            "en": "mugging"
+            "en": "raid"
           },
           {
             "target": "nazione",
             "en": "nation"
+          },
+          {
+            "target": "argomento",
+            "en": "excuse"
           },
           {
             "target": "artista",
@@ -4690,36 +3846,42 @@ export const sections: SectionBlueprint[] = [
             "en": "phase"
           },
           {
+            "target": "abito",
+            "en": "clothes"
+          },
+          {
             "target": "suicidio",
             "en": "suicide"
           },
           {
             "target": "ginocchio",
             "en": "knee"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u36",
+        "title": "Common words 876–900",
+        "subtitle": "The 876–900 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "galera",
             "en": "galley"
-          },
-          {
-            "target": "familiare",
-            "en": "familiar"
           },
           {
             "target": "interessato",
             "en": "interested"
           },
           {
+            "target": "positivo",
+            "en": "positive"
+          },
+          {
             "target": "sparire",
             "en": "disappear"
-          },
-          {
-            "target": "invito",
-            "en": "invitation"
-          },
-          {
-            "target": "onesto",
-            "en": "honest"
           },
           {
             "target": "università",
@@ -4730,54 +3892,40 @@ export const sections: SectionBlueprint[] = [
             "en": "wood"
           },
           {
+            "target": "patto",
+            "en": "understanding"
+          },
+          {
             "target": "sale",
             "en": "salt"
           },
           {
             "target": "ovest",
             "en": "west"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u44",
-        "title": "Common words 1076–1100",
-        "subtitle": "The 1076–1100 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+          },
+          {
+            "target": "bestia",
+            "en": "animal"
+          },
           {
             "target": "personalmente",
             "en": "personally"
           },
           {
             "target": "magazzino",
-            "en": "department store"
+            "en": "stock"
           },
           {
             "target": "commissione",
-            "en": "assignment"
+            "en": "commission"
           },
           {
             "target": "vantaggio",
             "en": "advantage"
           },
           {
-            "target": "mezzanotte",
-            "en": "midnight"
-          },
-          {
             "target": "morale",
-            "en": "moral"
-          },
-          {
-            "target": "fallito",
-            "en": "bankrupt"
-          },
-          {
-            "target": "esperto",
-            "en": "expert"
+            "en": "ethical"
           },
           {
             "target": "onda",
@@ -4786,10 +3934,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "preciso",
             "en": "accurate"
-          },
-          {
-            "target": "totalmente",
-            "en": "altogether"
           },
           {
             "target": "incubo",
@@ -4816,13 +3960,23 @@ export const sections: SectionBlueprint[] = [
             "en": "corridor"
           },
           {
-            "target": "superare",
-            "en": "cross"
+            "target": "bersaglio",
+            "en": "target"
           },
           {
-            "target": "eccellente",
-            "en": "delicious"
-          },
+            "target": "superare",
+            "en": "exceed"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u37",
+        "title": "Common words 901–925",
+        "subtitle": "The 901–925 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "sopportare",
             "en": "support"
@@ -4832,12 +3986,12 @@ export const sections: SectionBlueprint[] = [
             "en": "disappeared"
           },
           {
-            "target": "riposo",
-            "en": "repose"
+            "target": "probabile",
+            "en": "likely"
           },
           {
-            "target": "esterno",
-            "en": "outside"
+            "target": "riposo",
+            "en": "repose"
           },
           {
             "target": "concerto",
@@ -4846,17 +4000,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "clinica",
             "en": "clinicial"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u45",
-        "title": "Common words 1101–1125",
-        "subtitle": "The 1101–1125 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "maestà",
             "en": "majesty"
@@ -4875,7 +4019,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "vendita",
-            "en": "sale"
+            "en": "trade"
           },
           {
             "target": "carcere",
@@ -4903,11 +4047,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "superato",
-            "en": "obsolete"
+            "en": "outdated"
           },
           {
             "target": "passeggiata",
-            "en": "stroll"
+            "en": "walk"
           },
           {
             "target": "impazzire",
@@ -4915,11 +4059,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "opportunità",
-            "en": "convenience"
+            "en": "opportunity"
           },
           {
             "target": "follia",
-            "en": "folly"
+            "en": "madness"
           },
           {
             "target": "attività",
@@ -4927,19 +4071,25 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "unità",
-            "en": "communion"
-          },
-          {
-            "target": "supporto",
-            "en": "backing"
+            "en": "unity"
           },
           {
             "target": "giornalista",
             "en": "journalist"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u38",
+        "title": "Common words 926–950",
+        "subtitle": "The 926–950 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "scala",
-            "en": "scale"
+            "en": "stairs"
           },
           {
             "target": "scienza",
@@ -4956,20 +4106,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "discussione",
             "en": "argument"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u46",
-        "title": "Common words 1126–1150",
-        "subtitle": "The 1126–1150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "profilo",
-            "en": "description"
+            "en": "profile"
           },
           {
             "target": "prete",
@@ -4977,7 +4117,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sinceramente",
-            "en": "candidly"
+            "en": "sincerely"
           },
           {
             "target": "Elena",
@@ -5009,15 +4149,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "palco",
-            "en": "platform"
+            "en": "stage"
           },
           {
             "target": "lieto",
-            "en": "delighted"
-          },
-          {
-            "target": "confuso",
-            "en": "hidden"
+            "en": "glad"
           },
           {
             "target": "filo",
@@ -5032,10 +4168,6 @@ export const sections: SectionBlueprint[] = [
             "en": "federal"
           },
           {
-            "target": "cieco",
-            "en": "blind"
-          },
-          {
             "target": "responsabilità",
             "en": "responsibility"
           },
@@ -5048,6 +4180,24 @@ export const sections: SectionBlueprint[] = [
             "en": "drop"
           },
           {
+            "target": "titolo",
+            "en": "share"
+          },
+          {
+            "target": "assegno",
+            "en": "cheque"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u39",
+        "title": "Common words 951–975",
+        "subtitle": "The 951–975 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🎓",
+        "vocab": [
+          {
             "target": "Grazia",
             "en": "Grace"
           },
@@ -5056,30 +4206,24 @@ export const sections: SectionBlueprint[] = [
             "en": "he"
           },
           {
-            "target": "istante",
-            "en": "instant"
-          },
-          {
             "target": "pene",
             "en": "penis"
           },
           {
+            "target": "sorta",
+            "en": "sort"
+          },
+          {
             "target": "sincero",
-            "en": "frank"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u47",
-        "title": "Common words 1151–1175",
-        "subtitle": "The 1151–1175 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+            "en": "sincere"
+          },
           {
             "target": "ammettere",
             "en": "acknowledge"
+          },
+          {
+            "target": "retta",
+            "en": "straight"
           },
           {
             "target": "tempesta",
@@ -5088,6 +4232,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "maschera",
             "en": "mask"
+          },
+          {
+            "target": "visione",
+            "en": "sight"
           },
           {
             "target": "reazione",
@@ -5099,7 +4247,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "onestamente",
-            "en": "decently"
+            "en": "honestly"
           },
           {
             "target": "segreta",
@@ -5107,11 +4255,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ascensore",
-            "en": "elevator"
+            "en": "lift"
           },
           {
             "target": "rifugio",
-            "en": "asylum"
+            "en": "refuge"
           },
           {
             "target": "fiero",
@@ -5122,24 +4270,16 @@ export const sections: SectionBlueprint[] = [
             "en": "shoulder"
           },
           {
-            "target": "rischiare",
-            "en": "risk"
-          },
-          {
             "target": "profumo",
             "en": "perfume"
           },
           {
             "target": "coincidenza",
-            "en": "coincidence"
+            "en": "connection"
           },
           {
             "target": "ricevere",
             "en": "receive"
-          },
-          {
-            "target": "inventato",
-            "en": "fabricated"
           },
           {
             "target": "impegno",
@@ -5150,24 +4290,38 @@ export const sections: SectionBlueprint[] = [
             "en": "sugar"
           },
           {
-            "target": "giudizio",
-            "en": "decision"
-          },
-          {
             "target": "personaggio",
             "en": "character"
           },
+          {
+            "target": "pazzesco",
+            "en": "crazy"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u40",
+        "title": "Common words 976–1000",
+        "subtitle": "The 976–1000 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "corda",
             "en": "string"
           },
           {
             "target": "benzina",
-            "en": "petrol"
+            "en": "gasoline"
           },
           {
             "target": "creatura",
-            "en": "baby"
+            "en": "being"
+          },
+          {
+            "target": "fumare",
+            "en": "smoke"
           },
           {
             "target": "ambiente",
@@ -5175,18 +4329,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "spiegazione",
-            "en": "account"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u48",
-        "title": "Common words 1176–1200",
-        "subtitle": "The 1176–1200 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+            "en": "reason"
+          },
           {
             "target": "disposto",
             "en": "willing"
@@ -5212,24 +4356,16 @@ export const sections: SectionBlueprint[] = [
             "en": "television"
           },
           {
-            "target": "sociale",
-            "en": "social"
-          },
-          {
             "target": "struttura",
-            "en": "structure"
-          },
-          {
-            "target": "accusato",
-            "en": "accused"
+            "en": "construction"
           },
           {
             "target": "disgustoso",
-            "en": "loathsome"
+            "en": "disgusting"
           },
           {
-            "target": "specchio",
-            "en": "mirror"
+            "target": "reputazione",
+            "en": "reputation"
           },
           {
             "target": "partenza",
@@ -5248,16 +4384,8 @@ export const sections: SectionBlueprint[] = [
             "en": "birds"
           },
           {
-            "target": "fico",
-            "en": "cool"
-          },
-          {
             "target": "influenza",
             "en": "influence"
-          },
-          {
-            "target": "tedesco",
-            "en": "German"
           },
           {
             "target": "dodici",
@@ -5268,10 +4396,6 @@ export const sections: SectionBlueprint[] = [
             "en": "birth"
           },
           {
-            "target": "scambio",
-            "en": "bargain trafing"
-          },
-          {
             "target": "distretto",
             "en": "district"
           },
@@ -5280,46 +4404,42 @@ export const sections: SectionBlueprint[] = [
             "en": "fair"
           },
           {
-            "target": "inviato",
-            "en": "correspondent"
-          },
-          {
-            "target": "piacevole",
-            "en": "enjoyable"
+            "target": "illegale",
+            "en": "illegal"
           }
         ]
       },
       {
-        "id": "it-gen-u49",
-        "title": "Common words 1201–1225",
-        "subtitle": "The 1201–1225 most frequent words",
+        "id": "it-gen-u41",
+        "title": "Common words 1001–1025",
+        "subtitle": "The 1001–1025 most frequent words",
         "cefr": "C1",
         "color": "#58CC02",
-        "icon": "🎓",
+        "icon": "📚",
         "vocab": [
+          {
+            "target": "piacevole",
+            "en": "enjoyable"
+          },
           {
             "target": "oceano",
             "en": "ocean"
           },
           {
-            "target": "servire",
-            "en": "need"
-          },
-          {
-            "target": "cioccolato",
-            "en": "chocolate"
-          },
-          {
             "target": "rovinare",
-            "en": "crash"
+            "en": "collapse"
           },
           {
             "target": "previsto",
             "en": "anticipated"
           },
           {
+            "target": "talmente",
+            "en": "so"
+          },
+          {
             "target": "urlare",
-            "en": "shout"
+            "en": "scream"
           },
           {
             "target": "dolcezza",
@@ -5355,23 +4475,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "proprietà",
-            "en": "dominion"
-          },
-          {
-            "target": "salvo",
-            "en": "save"
-          },
-          {
-            "target": "offesa",
-            "en": "hurt"
-          },
-          {
-            "target": "legato",
-            "en": "secured"
+            "en": "possession"
           },
           {
             "target": "ricominciare",
-            "en": "recommence"
+            "en": "restart"
           },
           {
             "target": "inverno",
@@ -5379,7 +4487,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "agio",
-            "en": "ease"
+            "en": "comfort"
           },
           {
             "target": "maglietta",
@@ -5391,25 +4499,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "organizzazione",
-            "en": "organisation"
+            "en": "organization"
           },
           {
             "target": "frase",
             "en": "sentence"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u50",
-        "title": "Common words 1226–1250",
-        "subtitle": "The 1226–1250 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "esplodere",
-            "en": "blow up"
           },
           {
             "target": "civile",
@@ -5422,34 +4516,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "attore",
             "en": "actor"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u42",
+        "title": "Common words 1026–1050",
+        "subtitle": "The 1026–1050 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "sigaretta",
             "en": "cigarette"
           },
           {
-            "target": "grasso",
-            "en": "fat"
-          },
-          {
-            "target": "rapito",
-            "en": "captivated"
+            "target": "umore",
+            "en": "mood"
           },
           {
             "target": "convincere",
             "en": "convince"
-          },
-          {
-            "target": "riso",
-            "en": "laughter"
-          },
-          {
-            "target": "russo",
-            "en": "Russian"
-          },
-          {
-            "target": "consegna",
-            "en": "care"
           },
           {
             "target": "colpire",
@@ -5481,19 +4569,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "estremamente",
-            "en": "exceedingly"
+            "en": "extremely"
           },
           {
             "target": "richiamo",
             "en": "recall"
           },
           {
-            "target": "cerimonia",
-            "en": "ceremony"
+            "target": "agire",
+            "en": "act"
           },
           {
-            "target": "fegato",
-            "en": "courage"
+            "target": "cerimonia",
+            "en": "ceremony"
           },
           {
             "target": "torre",
@@ -5501,25 +4589,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "imbarazzo",
-            "en": "difficulty"
+            "en": "embarrassment"
           },
           {
             "target": "sfida",
             "en": "challenge"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u51",
-        "title": "Common words 1251–1275",
-        "subtitle": "The 1251–1275 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "porno",
-            "en": "porn"
           },
           {
             "target": "professionale",
@@ -5527,11 +4601,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "adatto",
-            "en": "adapted"
+            "en": "suitable"
           },
           {
             "target": "brillante",
-            "en": "brilliant"
+            "en": "diamond"
           },
           {
             "target": "grida",
@@ -5550,24 +4624,42 @@ export const sections: SectionBlueprint[] = [
             "en": "Eve"
           },
           {
-            "target": "deserto",
-            "en": "desert"
-          },
+            "target": "figura",
+            "en": "shape"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u43",
+        "title": "Common words 1051–1075",
+        "subtitle": "The 1051–1075 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "Ringraziamento",
             "en": "thanks"
           },
           {
-            "target": "blocco",
-            "en": "block"
+            "target": "considerato",
+            "en": "careful"
           },
           {
             "target": "metro",
             "en": "meter"
           },
           {
+            "target": "splendida",
+            "en": "beautiful"
+          },
+          {
             "target": "intanto",
             "en": "meanwhile"
+          },
+          {
+            "target": "prodotto",
+            "en": "product"
           },
           {
             "target": "fingere",
@@ -5590,10 +4682,6 @@ export const sections: SectionBlueprint[] = [
             "en": "beak"
           },
           {
-            "target": "delitto",
-            "en": "murder"
-          },
-          {
             "target": "febbre",
             "en": "fever"
           },
@@ -5614,30 +4702,12 @@ export const sections: SectionBlueprint[] = [
             "en": "underpants"
           },
           {
-            "target": "professionista",
-            "en": "practitioner"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u52",
-        "title": "Common words 1276–1300",
-        "subtitle": "The 1276–1300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
-          {
             "target": "Cina",
             "en": "China"
           },
           {
             "target": "aggressione",
             "en": "aggression"
-          },
-          {
-            "target": "stupendo",
-            "en": "marvellous"
           },
           {
             "target": "elicottero",
@@ -5657,7 +4727,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "resistere",
-            "en": "endure"
+            "en": "resist"
           },
           {
             "target": "Chiara",
@@ -5666,7 +4736,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "penna",
             "en": "pen"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u44",
+        "title": "Common words 1076–1100",
+        "subtitle": "The 1076–1100 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "condizione",
             "en": "condition"
@@ -5681,7 +4761,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "urgente",
-            "en": "compelling"
+            "en": "urgent"
+          },
+          {
+            "target": "corretto",
+            "en": "correct"
           },
           {
             "target": "improvvisamente",
@@ -5690,10 +4774,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "litigare",
             "en": "argue"
-          },
-          {
-            "target": "percorso",
-            "en": "path"
           },
           {
             "target": "Germania",
@@ -5716,30 +4796,12 @@ export const sections: SectionBlueprint[] = [
             "en": "disappointed"
           },
           {
-            "target": "saggio",
-            "en": "wise"
-          },
-          {
             "target": "Antonio",
             "en": "Anthony"
           },
           {
             "target": "miele",
             "en": "honey"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u53",
-        "title": "Common words 1301–1325",
-        "subtitle": "The 1301–1325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
-          {
-            "target": "romantico",
-            "en": "Romantic"
           },
           {
             "target": "Marco",
@@ -5754,16 +4816,12 @@ export const sections: SectionBlueprint[] = [
             "en": "technically"
           },
           {
-            "target": "prigioniero",
-            "en": "imprisoned"
-          },
-          {
             "target": "noioso",
-            "en": "annoying"
+            "en": "boring"
           },
           {
             "target": "accetto",
-            "en": "accepted"
+            "en": "liked"
           },
           {
             "target": "trasferito",
@@ -5788,14 +4846,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "eroina",
             "en": "heroin"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u45",
+        "title": "Common words 1101–1125",
+        "subtitle": "The 1101–1125 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "oscuro",
-            "en": "obscure"
+            "en": "dark"
           },
           {
             "target": "scritta",
-            "en": "inscription"
+            "en": "written"
           },
           {
             "target": "salsa",
@@ -5810,8 +4878,8 @@ export const sections: SectionBlueprint[] = [
             "en": "confirmation"
           },
           {
-            "target": "extra",
-            "en": "best-quality"
+            "target": "studiato",
+            "en": "affected"
           },
           {
             "target": "orecchio",
@@ -5836,17 +4904,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "territorio",
             "en": "territory"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u54",
-        "title": "Common words 1326–1350",
-        "subtitle": "The 1326–1350 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "raccogliere",
             "en": "collect"
@@ -5854,10 +4912,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "combattimento",
             "en": "fighting"
-          },
-          {
-            "target": "bruciato",
-            "en": "barren"
           },
           {
             "target": "morso",
@@ -5876,12 +4930,8 @@ export const sections: SectionBlueprint[] = [
             "en": "bullshit"
           },
           {
-            "target": "simpatico",
-            "en": "sympathetic"
-          },
-          {
-            "target": "coraggioso",
-            "en": "bold"
+            "target": "delizioso",
+            "en": "delicious"
           },
           {
             "target": "costo",
@@ -5892,20 +4942,12 @@ export const sections: SectionBlueprint[] = [
             "en": "canal"
           },
           {
-            "target": "uniforme",
-            "en": "uniform"
-          },
-          {
             "target": "barba",
             "en": "beard"
           },
           {
             "target": "salutare",
-            "en": "greet"
-          },
-          {
-            "target": "sconosciuto",
-            "en": "outsider"
+            "en": "healthy"
           },
           {
             "target": "argento",
@@ -5914,14 +4956,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "geloso",
             "en": "jealous"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u46",
+        "title": "Common words 1126–1150",
+        "subtitle": "The 1126–1150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "incantesimo",
             "en": "charm"
           },
           {
             "target": "udienza",
-            "en": "audience"
+            "en": "hearing"
+          },
+          {
+            "target": "presentare",
+            "en": "present"
           },
           {
             "target": "fisica",
@@ -5932,31 +4988,13 @@ export const sections: SectionBlueprint[] = [
             "en": "carpet"
           },
           {
-            "target": "eccitante",
-            "en": "stimulant"
-          },
-          {
-            "target": "miseria",
-            "en": "distress"
-          },
-          {
             "target": "cognome",
             "en": "surname"
           },
           {
             "target": "corto",
             "en": "short"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u55",
-        "title": "Common words 1351–1375",
-        "subtitle": "The 1351–1375 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "commerciale",
             "en": "commercial"
@@ -5971,11 +5009,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "vampiro",
-            "en": "blood-sucker"
-          },
-          {
-            "target": "soggetto",
-            "en": "subject"
+            "en": "vampire"
           },
           {
             "target": "museo",
@@ -5984,6 +5018,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pessimo",
             "en": "awful"
+          },
+          {
+            "target": "mmm",
+            "en": "hmm"
+          },
+          {
+            "target": "equipaggio",
+            "en": "crew"
           },
           {
             "target": "minima",
@@ -6002,6 +5044,10 @@ export const sections: SectionBlueprint[] = [
             "en": "pride"
           },
           {
+            "target": "volontà",
+            "en": "will"
+          },
+          {
             "target": "succo",
             "en": "juice"
           },
@@ -6011,7 +5057,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "traditore",
-            "en": "treacherous"
+            "en": "traitor"
           },
           {
             "target": "Ebrei",
@@ -6019,19 +5065,21 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "mentale",
-            "en": "mental"
-          },
-          {
-            "target": "collegamento",
-            "en": "connection"
-          },
+            "en": "silent"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u47",
+        "title": "Common words 1151–1175",
+        "subtitle": "The 1151–1175 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "aggiungere",
             "en": "add"
-          },
-          {
-            "target": "quindici",
-            "en": "fifteen"
           },
           {
             "target": "annuncio",
@@ -6047,26 +5095,16 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "accorto",
-            "en": "cautious"
+            "en": "wary"
           },
           {
             "target": "cartello",
             "en": "cartel"
           },
           {
-            "target": "fisico",
-            "en": "physical"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u56",
-        "title": "Common words 1376–1400",
-        "subtitle": "The 1376–1400 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
-        "vocab": [
+            "target": "Mosca",
+            "en": "fly"
+          },
           {
             "target": "divisione",
             "en": "division"
@@ -6076,24 +5114,16 @@ export const sections: SectionBlueprint[] = [
             "en": "vehicle"
           },
           {
-            "target": "raccolto",
-            "en": "harvest"
-          },
-          {
             "target": "rinunciare",
             "en": "renounce"
           },
           {
             "target": "Vergine",
-            "en": "pure"
+            "en": "Virgo"
           },
           {
             "target": "dopotutto",
             "en": "after all"
-          },
-          {
-            "target": "meraviglia",
-            "en": "surprise"
           },
           {
             "target": "arrestare",
@@ -6144,13 +5174,19 @@ export const sections: SectionBlueprint[] = [
             "en": "breath"
           },
           {
-            "target": "sabbia",
-            "en": "sand"
-          },
-          {
             "target": "possesso",
-            "en": "estate"
-          },
+            "en": "property"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u48",
+        "title": "Common words 1176–1200",
+        "subtitle": "The 1176–1200 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "capitolo",
             "en": "chapter"
@@ -6165,33 +5201,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "notare",
-            "en": "note"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u57",
-        "title": "Common words 1401–1425",
-        "subtitle": "The 1401–1425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
-          {
-            "target": "giapponese",
-            "en": "Japanese"
-          },
-          {
-            "target": "spagnolo",
-            "en": "Spanish"
+            "en": "notice"
           },
           {
             "target": "apposta",
-            "en": "intentionally"
+            "en": "on purpose"
           },
           {
             "target": "superficie",
-            "en": "appearance"
+            "en": "surface"
           },
           {
             "target": "volentieri",
@@ -6199,7 +5217,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "curioso",
-            "en": "busybody"
+            "en": "curious"
           },
           {
             "target": "girato",
@@ -6207,7 +5225,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "felicità",
-            "en": "delight"
+            "en": "happiness"
           },
           {
             "target": "pasto",
@@ -6218,20 +5236,12 @@ export const sections: SectionBlueprint[] = [
             "en": "wedding"
           },
           {
-            "target": "giurato",
-            "en": "juror"
-          },
-          {
             "target": "denuncia",
             "en": "condemnation"
           },
           {
-            "target": "picchiato",
-            "en": "nuts"
-          },
-          {
             "target": "sospeso",
-            "en": "deferred"
+            "en": "raised"
           },
           {
             "target": "pacco",
@@ -6239,11 +5249,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "riserva",
-            "en": "preserve"
-          },
-          {
-            "target": "coperta",
-            "en": "covered"
+            "en": "reserve"
           },
           {
             "target": "registrazione",
@@ -6254,16 +5260,8 @@ export const sections: SectionBlueprint[] = [
             "en": "amazingly"
           },
           {
-            "target": "leggenda",
-            "en": "legend"
-          },
-          {
-            "target": "egoista",
-            "en": "egomaniac"
-          },
-          {
-            "target": "sano",
-            "en": "healthy"
+            "target": "eccezionale",
+            "en": "extraordinary"
           },
           {
             "target": "busta",
@@ -6275,18 +5273,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "femminile",
-            "en": "female"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u58",
-        "title": "Common words 1426–1450",
-        "subtitle": "The 1426–1450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
+            "en": "feminine"
+          },
           {
             "target": "alzare",
             "en": "raise"
@@ -6298,34 +5286,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "scopare",
             "en": "bang"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u49",
+        "title": "Common words 1201–1225",
+        "subtitle": "The 1201–1225 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "scorta",
-            "en": "reserve"
+            "en": "store"
           },
           {
             "target": "cancello",
             "en": "gate"
           },
           {
-            "target": "battuto",
-            "en": "defeated"
-          },
-          {
             "target": "Bibbia",
             "en": "Bible"
           },
           {
-            "target": "perdonare",
-            "en": "absolve"
-          },
-          {
             "target": "confessione",
             "en": "confession"
-          },
-          {
-            "target": "singolo",
-            "en": "individual"
           },
           {
             "target": "cavaliere",
@@ -6344,10 +5330,6 @@ export const sections: SectionBlueprint[] = [
             "en": "Friday"
           },
           {
-            "target": "italiano",
-            "en": "Italian"
-          },
-          {
             "target": "produzione",
             "en": "production"
           },
@@ -6356,8 +5338,8 @@ export const sections: SectionBlueprint[] = [
             "en": "abandon"
           },
           {
-            "target": "impresa",
-            "en": "business"
+            "target": "ringraziare",
+            "en": "thank"
           },
           {
             "target": "scrittore",
@@ -6366,6 +5348,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "poesia",
             "en": "poetry"
+          },
+          {
+            "target": "croce",
+            "en": "cross"
           },
           {
             "target": "calore",
@@ -6380,24 +5366,6 @@ export const sections: SectionBlueprint[] = [
             "en": "throw"
           },
           {
-            "target": "nobile",
-            "en": "noble"
-          },
-          {
-            "target": "impegnata",
-            "en": "booked"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u59",
-        "title": "Common words 1451–1475",
-        "subtitle": "The 1451–1475 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
-        "vocab": [
-          {
             "target": "confermato",
             "en": "confirmed"
           },
@@ -6406,16 +5374,12 @@ export const sections: SectionBlueprint[] = [
             "en": "fishing"
           },
           {
-            "target": "reverendo",
-            "en": "Reverend"
+            "target": "fresco",
+            "en": "cool"
           },
           {
             "target": "plastica",
             "en": "plastic"
-          },
-          {
-            "target": "dispositivo",
-            "en": "device"
           },
           {
             "target": "Giappone",
@@ -6432,26 +5396,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "disagio",
             "en": "discomfort"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u50",
+        "title": "Common words 1226–1250",
+        "subtitle": "The 1226–1250 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "inquietante",
-            "en": "alarming"
+            "en": "disturbing"
           },
           {
             "target": "atmosfera",
             "en": "atmosphere"
           },
           {
-            "target": "volante",
-            "en": "volant"
+            "target": "fatica",
+            "en": "difficulty"
           },
           {
             "target": "cancellato",
             "en": "fretty"
-          },
-          {
-            "target": "esagerato",
-            "en": "exaggerated"
           },
           {
             "target": "impero",
@@ -6491,22 +5461,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "spiegato",
-            "en": "displayed"
+            "en": "spread"
           },
           {
             "target": "rifiuto",
-            "en": "garbage"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u60",
-        "title": "Common words 1476–1500",
-        "subtitle": "The 1476–1500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
+            "en": "waste"
+          },
           {
             "target": "battito",
             "en": "beat"
@@ -6525,48 +5485,38 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "allenamento",
-            "en": "coaching"
-          },
-          {
-            "target": "sodo",
-            "en": "deeply"
+            "en": "training"
           },
           {
             "target": "infarto",
-            "en": "heart attack"
+            "en": "infarct"
           },
           {
             "target": "ossigeno",
             "en": "oxygen"
           },
           {
-            "target": "affetto",
-            "en": "affection"
-          },
-          {
             "target": "testimoniare",
             "en": "testify"
-          },
-          {
-            "target": "trauma",
-            "en": "injury"
           },
           {
             "target": "migliorare",
             "en": "heal"
           },
           {
-            "target": "condannato",
-            "en": "convicted"
-          },
-          {
-            "target": "pagano",
-            "en": "pagan"
-          },
-          {
             "target": "identità",
             "en": "identity"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u51",
+        "title": "Common words 1251–1275",
+        "subtitle": "The 1251–1275 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "tubo",
             "en": "pipe"
@@ -6577,15 +5527,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pietà",
-            "en": "compassion"
+            "en": "mercy"
           },
           {
             "target": "tempio",
             "en": "temple"
-          },
-          {
-            "target": "trenta",
-            "en": "thirty"
           },
           {
             "target": "mortale",
@@ -6593,7 +5539,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "mago",
-            "en": "conjurer"
+            "en": "magician"
           },
           {
             "target": "carro",
@@ -6601,22 +5547,16 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fiore",
-            "en": "cream"
+            "en": "flower"
+          },
+          {
+            "target": "esperimento",
+            "en": "experiment"
           },
           {
             "target": "gomma",
             "en": "rubber"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u61",
-        "title": "Common words 1501–1525",
-        "subtitle": "The 1501–1525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "tatuaggio",
             "en": "tattoo"
@@ -6634,16 +5574,12 @@ export const sections: SectionBlueprint[] = [
             "en": "alley"
           },
           {
-            "target": "patente",
-            "en": "paty"
+            "target": "capacità",
+            "en": "capacity"
           },
           {
             "target": "stupro",
             "en": "rape"
-          },
-          {
-            "target": "potenziale",
-            "en": "force"
           },
           {
             "target": "cuori",
@@ -6652,10 +5588,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "testimonianza",
             "en": "testimony"
-          },
-          {
-            "target": "nuotare",
-            "en": "swim"
           },
           {
             "target": "cultura",
@@ -6667,7 +5599,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "confusione",
-            "en": "confusion"
+            "en": "mess"
           },
           {
             "target": "obiezione",
@@ -6684,22 +5616,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "schermo",
             "en": "screen"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u52",
+        "title": "Common words 1276–1300",
+        "subtitle": "The 1276–1300 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "cameriere",
-            "en": "waiter"
+            "en": "servant"
+          },
+          {
+            "target": "fantasia",
+            "en": "design"
           },
           {
             "target": "bastone",
-            "en": "cane"
+            "en": "stick"
           },
           {
             "target": "polso",
             "en": "pulse"
-          },
-          {
-            "target": "armato",
-            "en": "armed"
           },
           {
             "target": "settembre",
@@ -6716,17 +5658,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "chirurgo",
             "en": "surgeon"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u62",
-        "title": "Common words 1526–1550",
-        "subtitle": "The 1526–1550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "istituto",
             "en": "college"
@@ -6748,12 +5680,16 @@ export const sections: SectionBlueprint[] = [
             "en": "repeat"
           },
           {
-            "target": "accetta",
-            "en": "welcome"
-          },
-          {
             "target": "spinta",
             "en": "push"
+          },
+          {
+            "target": "licenza",
+            "en": "leave"
+          },
+          {
+            "target": "profondamente",
+            "en": "deeply"
           },
           {
             "target": "cappotto",
@@ -6766,6 +5702,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "dichiarato",
             "en": "declared"
+          },
+          {
+            "target": "tono",
+            "en": "tone"
           },
           {
             "target": "spesa",
@@ -6781,19 +5721,29 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "rapimento",
-            "en": "abduction"
+            "en": "ecstasy"
           },
           {
             "target": "collezione",
             "en": "collection"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u53",
+        "title": "Common words 1301–1325",
+        "subtitle": "The 1301–1325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "trattamento",
             "en": "treatment"
           },
           {
             "target": "sopravvissuto",
-            "en": "survivor"
+            "en": "surviving"
           },
           {
             "target": "aumento",
@@ -6801,7 +5751,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "riavere",
-            "en": "reacquire"
+            "en": "regain"
           },
           {
             "target": "brindisi",
@@ -6813,49 +5763,27 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "considerazione",
-            "en": "comment"
-          },
-          {
-            "target": "ebreo",
-            "en": "Jewish"
+            "en": "regard"
           },
           {
             "target": "lana",
             "en": "wool"
           },
           {
-            "target": "violento",
-            "en": "aggressive"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u63",
-        "title": "Common words 1551–1575",
-        "subtitle": "The 1551–1575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
-          {
-            "target": "isolato",
-            "en": "isolated"
+            "target": "atteggiamento",
+            "en": "air"
           },
           {
             "target": "frigo",
-            "en": "fridge"
-          },
-          {
-            "target": "rovina",
-            "en": "destruction"
+            "en": "refrigerated"
           },
           {
             "target": "popolare",
-            "en": "popular"
+            "en": "inhabit"
           },
           {
             "target": "dispiaciuto",
-            "en": "annoyed"
+            "en": "sorry"
           },
           {
             "target": "Leone",
@@ -6866,24 +5794,12 @@ export const sections: SectionBlueprint[] = [
             "en": "crown"
           },
           {
-            "target": "comunicazione",
-            "en": "communication"
-          },
-          {
             "target": "insalata",
             "en": "salad"
           },
           {
             "target": "unione",
-            "en": "connecting"
-          },
-          {
-            "target": "spiacente",
-            "en": "sorry"
-          },
-          {
-            "target": "ideale",
-            "en": "abstract"
+            "en": "union"
           },
           {
             "target": "batteria",
@@ -6891,7 +5807,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "continuamente",
-            "en": "continually"
+            "en": "constantly"
           },
           {
             "target": "uovo",
@@ -6903,77 +5819,57 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "evidente",
-            "en": "apparent"
+            "en": "clear"
           },
           {
             "target": "impatto",
-            "en": "collision"
-          },
-          {
-            "target": "consulente",
-            "en": "consulting"
+            "en": "impact"
           },
           {
             "target": "accento",
             "en": "accent"
           },
           {
-            "target": "filmato",
-            "en": "clip"
+            "target": "condanna",
+            "en": "conviction"
           },
           {
             "target": "ricompensa",
             "en": "reward"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u54",
+        "title": "Common words 1326–1350",
+        "subtitle": "The 1326–1350 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "storto",
             "en": "crooked"
           },
           {
             "target": "fotografia",
-            "en": "photography"
+            "en": "photograph"
           },
           {
             "target": "stipendio",
-            "en": "earnings"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u64",
-        "title": "Common words 1576–1600",
-        "subtitle": "The 1576–1600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
+            "en": "salary"
+          },
           {
             "target": "spento",
-            "en": "dampened"
-          },
-          {
-            "target": "pazzia",
-            "en": "madness"
-          },
-          {
-            "target": "spaventoso",
-            "en": "huge"
-          },
-          {
-            "target": "addestramento",
-            "en": "dressage"
+            "en": "out"
           },
           {
             "target": "tecnica",
             "en": "technique"
           },
           {
-            "target": "nucleare",
-            "en": "nuclear"
-          },
-          {
             "target": "acceso",
-            "en": "lit"
+            "en": "bright"
           },
           {
             "target": "sparatoria",
@@ -6992,28 +5888,16 @@ export const sections: SectionBlueprint[] = [
             "en": "barrel"
           },
           {
-            "target": "politico",
-            "en": "political"
-          },
-          {
             "target": "attentamente",
             "en": "attentively"
           },
           {
             "target": "notevole",
-            "en": "considerable"
-          },
-          {
-            "target": "scherzare",
-            "en": "joke"
+            "en": "remarkable"
           },
           {
             "target": "tumore",
             "en": "lump"
-          },
-          {
-            "target": "complice",
-            "en": "knowing"
           },
           {
             "target": "assumere",
@@ -7033,7 +5917,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "stretta",
-            "en": "gorge"
+            "en": "grip"
           },
           {
             "target": "tenda",
@@ -7046,17 +5930,11 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pastore",
             "en": "shepherd"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u65",
-        "title": "Common words 1601–1625",
-        "subtitle": "The 1601–1625 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
-        "vocab": [
+          },
+          {
+            "target": "dimostrato",
+            "en": "demonstrated"
+          },
           {
             "target": "misura",
             "en": "size"
@@ -7068,14 +5946,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pregare",
             "en": "beg"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u55",
+        "title": "Common words 1351–1375",
+        "subtitle": "The 1351–1375 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "coniglio",
             "en": "coward"
           },
           {
             "target": "confronto",
-            "en": "competition"
+            "en": "debate"
           },
           {
             "target": "assistenza",
@@ -7086,12 +5974,16 @@ export const sections: SectionBlueprint[] = [
             "en": "rock"
           },
           {
+            "target": "stupide",
+            "en": "stupid"
+          },
+          {
             "target": "Spagna",
             "en": "Spain"
           },
           {
-            "target": "movente",
-            "en": "issuing"
+            "target": "difendere",
+            "en": "defend"
           },
           {
             "target": "speso",
@@ -7114,12 +6006,20 @@ export const sections: SectionBlueprint[] = [
             "en": "failure"
           },
           {
+            "target": "liberare",
+            "en": "free"
+          },
+          {
             "target": "interrogatorio",
-            "en": "interrogation"
+            "en": "interrogative"
+          },
+          {
+            "target": "carattere",
+            "en": "type"
           },
           {
             "target": "vincitore",
-            "en": "conquering"
+            "en": "winner"
           },
           {
             "target": "curare",
@@ -7127,7 +6027,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ragionevole",
-            "en": "balanced"
+            "en": "reasonable"
           },
           {
             "target": "altrove",
@@ -7160,11 +6060,11 @@ export const sections: SectionBlueprint[] = [
         ]
       },
       {
-        "id": "it-gen-u66",
-        "title": "Common words 1626–1650",
-        "subtitle": "The 1626–1650 most frequent words",
+        "id": "it-gen-u56",
+        "title": "Common words 1376–1400",
+        "subtitle": "The 1376–1400 most frequent words",
         "cefr": "C1",
-        "color": "#1CB0F6",
+        "color": "#00CD9C",
         "icon": "🏙️",
         "vocab": [
           {
@@ -7192,6 +6092,10 @@ export const sections: SectionBlueprint[] = [
             "en": "puke"
           },
           {
+            "target": "sebbene",
+            "en": "although"
+          },
+          {
             "target": "emorragia",
             "en": "haemorrhage"
           },
@@ -7200,20 +6104,16 @@ export const sections: SectionBlueprint[] = [
             "en": "log"
           },
           {
-            "target": "rintracciare",
-            "en": "ferret"
-          },
-          {
             "target": "imperatore",
             "en": "emperor"
           },
           {
             "target": "gentili",
-            "en": "courteous"
+            "en": "fine"
           },
           {
             "target": "feci",
-            "en": "faeces"
+            "en": "feces"
           },
           {
             "target": "sacrificio",
@@ -7248,10 +6148,6 @@ export const sections: SectionBlueprint[] = [
             "en": "investigate"
           },
           {
-            "target": "giallo",
-            "en": "yellow"
-          },
-          {
             "target": "internazionale",
             "en": "international"
           },
@@ -7264,34 +6160,26 @@ export const sections: SectionBlueprint[] = [
             "en": "generation"
           },
           {
-            "target": "onde",
-            "en": "hence"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u67",
-        "title": "Common words 1651–1675",
-        "subtitle": "The 1651–1675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
-          {
             "target": "alzato",
             "en": "enhanced"
           },
           {
-            "target": "piazza",
-            "en": "square"
-          },
+            "target": "distruzione",
+            "en": "destruction"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u57",
+        "title": "Common words 1401–1425",
+        "subtitle": "The 1401–1425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "autopsia",
             "en": "autopsy"
-          },
-          {
-            "target": "protetto",
-            "en": "protected"
           },
           {
             "target": "cotta",
@@ -7304,10 +6192,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "ansia",
             "en": "anxiety"
-          },
-          {
-            "target": "secco",
-            "en": "dry"
           },
           {
             "target": "bambola",
@@ -7323,7 +6207,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "portafoglio",
-            "en": "portfolio"
+            "en": "wallet"
           },
           {
             "target": "siccome",
@@ -7342,6 +6226,14 @@ export const sections: SectionBlueprint[] = [
             "en": "beneficence"
           },
           {
+            "target": "ordinare",
+            "en": "command"
+          },
+          {
+            "target": "complesso",
+            "en": "band"
+          },
+          {
             "target": "genitore",
             "en": "parent"
           },
@@ -7354,39 +6246,13 @@ export const sections: SectionBlueprint[] = [
             "en": "unhappy"
           },
           {
-            "target": "mezzogiorno",
-            "en": "midday"
-          },
-          {
-            "target": "romanzo",
-            "en": "Romance"
-          },
-          {
             "target": "ambasciatore",
             "en": "ambassador"
           },
           {
-            "target": "giunto",
-            "en": "arrived"
-          },
-          {
-            "target": "prezioso",
-            "en": "precious"
-          },
-          {
             "target": "religione",
             "en": "religion"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u68",
-        "title": "Common words 1676–1700",
-        "subtitle": "The 1676–1700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "promozione",
             "en": "promotion"
@@ -7410,7 +6276,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Serena",
             "en": "Serene"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u58",
+        "title": "Common words 1426–1450",
+        "subtitle": "The 1426–1450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "regalato",
             "en": "dirt-cheap"
@@ -7452,16 +6328,20 @@ export const sections: SectionBlueprint[] = [
             "en": "adviser"
           },
           {
+            "target": "sacro",
+            "en": "holy"
+          },
+          {
             "target": "fascicolo",
-            "en": "dossier"
+            "en": "folder"
+          },
+          {
+            "target": "cinesi",
+            "en": "Chinese"
           },
           {
             "target": "bandiera",
             "en": "flag"
-          },
-          {
-            "target": "stabile",
-            "en": "firm"
           },
           {
             "target": "autorizzazione",
@@ -7469,11 +6349,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pubblicità",
-            "en": "ad"
+            "en": "publicity"
           },
           {
             "target": "eccellenza",
-            "en": "excellence"
+            "en": "Excellence"
           },
           {
             "target": "trasmissione",
@@ -7486,20 +6366,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "sfortuna",
             "en": "misfortune"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u69",
-        "title": "Common words 1701–1725",
-        "subtitle": "The 1701–1725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
-          {
-            "target": "tentare",
-            "en": "attempt"
           },
           {
             "target": "ammesso",
@@ -7520,7 +6386,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "impronta",
             "en": "imprint"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u59",
+        "title": "Common words 1451–1475",
+        "subtitle": "The 1451–1475 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "congresso",
             "en": "congress"
@@ -7543,11 +6419,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pelo",
-            "en": "fur"
+            "en": "hair"
           },
           {
             "target": "scommettere",
             "en": "bet"
+          },
+          {
+            "target": "opzione",
+            "en": "option"
           },
           {
             "target": "trasporto",
@@ -7582,31 +6462,13 @@ export const sections: SectionBlueprint[] = [
             "en": "pup"
           },
           {
-            "target": "capitale",
-            "en": "capital"
-          },
-          {
             "target": "perduto",
             "en": "extint"
           },
           {
-            "target": "produttore",
-            "en": "maker"
-          },
-          {
             "target": "luglio",
             "en": "July"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u70",
-        "title": "Common words 1726–1750",
-        "subtitle": "The 1726–1750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "candidato",
             "en": "candidate"
@@ -7625,20 +6487,26 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "appello",
-            "en": "attendance"
+            "en": "roll call"
           },
           {
             "target": "dozzina",
             "en": "dozen"
           },
           {
-            "target": "tipico",
-            "en": "characteristic"
-          },
-          {
-            "target": "lama",
-            "en": "blade"
-          },
+            "target": "origine",
+            "en": "cause"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u60",
+        "title": "Common words 1476–1500",
+        "subtitle": "The 1476–1500 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "isolamento",
             "en": "insulation"
@@ -7661,15 +6529,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "schifoso",
-            "en": "appalling"
+            "en": "dirty"
           },
           {
             "target": "tramonto",
             "en": "sunset"
-          },
-          {
-            "target": "tecnico",
-            "en": "technical"
           },
           {
             "target": "miniera",
@@ -7680,16 +6544,16 @@ export const sections: SectionBlueprint[] = [
             "en": "betrothal"
           },
           {
-            "target": "stadio",
-            "en": "stage"
+            "target": "lega",
+            "en": "gang"
           },
           {
             "target": "baciare",
-            "en": "caress"
+            "en": "kiss"
           },
           {
             "target": "sensibile",
-            "en": "appreciable"
+            "en": "soft"
           },
           {
             "target": "chiacchierata",
@@ -7704,20 +6568,6 @@ export const sections: SectionBlueprint[] = [
             "en": "dough"
           },
           {
-            "target": "sede",
-            "en": "branch"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u71",
-        "title": "Common words 1751–1775",
-        "subtitle": "The 1751–1775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
-          {
             "target": "dipendenti",
             "en": "depending"
           },
@@ -7728,14 +6578,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "invisibile",
             "en": "invisible"
-          },
-          {
-            "target": "schema",
-            "en": "draft"
-          },
-          {
-            "target": "estero",
-            "en": "foreigners"
           },
           {
             "target": "collina",
@@ -7758,36 +6600,30 @@ export const sections: SectionBlueprint[] = [
             "en": "cop"
           },
           {
-            "target": "quinto",
-            "en": "fifth"
-          },
-          {
             "target": "tigre",
             "en": "tiger"
           },
           {
             "target": "cronaca",
             "en": "news"
-          },
-          {
-            "target": "servo",
-            "en": "servant"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u61",
+        "title": "Common words 1501–1525",
+        "subtitle": "The 1501–1525 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "preghiera",
             "en": "prayer"
           },
           {
-            "target": "manuale",
-            "en": "manual"
-          },
-          {
-            "target": "allenatore",
-            "en": "coach"
-          },
-          {
-            "target": "materia",
-            "en": "matter"
+            "target": "tuta",
+            "en": "suit"
           },
           {
             "target": "scavare",
@@ -7803,7 +6639,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "terribilmente",
-            "en": "enormously"
+            "en": "terribly"
           },
           {
             "target": "Berlino",
@@ -7816,17 +6652,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "valle",
             "en": "valley"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u72",
-        "title": "Common words 1776–1800",
-        "subtitle": "The 1776–1800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "stufo",
             "en": "fed up"
@@ -7837,19 +6663,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "avvertimento",
-            "en": "caution"
+            "en": "warning"
           },
           {
             "target": "identificare",
-            "en": "associate"
+            "en": "identify"
           },
           {
             "target": "sviluppo",
             "en": "development"
-          },
-          {
-            "target": "bara",
-            "en": "coffin"
           },
           {
             "target": "tristezza",
@@ -7868,20 +6690,12 @@ export const sections: SectionBlueprint[] = [
             "en": "piss off"
           },
           {
-            "target": "ricetta",
-            "en": "recipe"
-          },
-          {
             "target": "lento",
             "en": "slow"
           },
           {
             "target": "umanità",
             "en": "humanity"
-          },
-          {
-            "target": "maggio",
-            "en": "May"
           },
           {
             "target": "Mario",
@@ -7896,28 +6710,30 @@ export const sections: SectionBlueprint[] = [
             "en": "allure"
           },
           {
-            "target": "recitare",
-            "en": "recite"
-          },
-          {
-            "target": "tessuto",
-            "en": "cloth"
-          },
-          {
             "target": "francamente",
-            "en": "bluntly"
+            "en": "frankly"
           },
           {
             "target": "accademia",
             "en": "academy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u62",
+        "title": "Common words 1526–1550",
+        "subtitle": "The 1526–1550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "antico",
             "en": "ancient"
           },
           {
             "target": "sconvolto",
-            "en": "beside oneself"
+            "en": "upset"
           },
           {
             "target": "gravidanza",
@@ -7925,21 +6741,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "portatile",
-            "en": "laptop"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u73",
-        "title": "Common words 1801–1825",
-        "subtitle": "The 1801–1825 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "✍️",
-        "vocab": [
-          {
-            "target": "guerriero",
-            "en": "bellicose"
+            "en": "portable"
           },
           {
             "target": "investigatore",
@@ -7951,7 +6753,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "somma",
-            "en": "amount"
+            "en": "greatest"
           },
           {
             "target": "pagamento",
@@ -7962,20 +6764,8 @@ export const sections: SectionBlueprint[] = [
             "en": "involve"
           },
           {
-            "target": "indipendente",
-            "en": "independent"
-          },
-          {
             "target": "esecuzione",
-            "en": "execution"
-          },
-          {
-            "target": "guadagno",
-            "en": "gain"
-          },
-          {
-            "target": "irruzione",
-            "en": "break-in"
+            "en": "performance"
           },
           {
             "target": "ambasciata",
@@ -8014,10 +6804,6 @@ export const sections: SectionBlueprint[] = [
             "en": "camcorder"
           },
           {
-            "target": "cardiaco",
-            "en": "cardiac"
-          },
-          {
             "target": "bicicletta",
             "en": "bicycle"
           },
@@ -8025,28 +6811,6 @@ export const sections: SectionBlueprint[] = [
             "target": "confessare",
             "en": "confess"
           },
-          {
-            "target": "spostato",
-            "en": "postponed"
-          },
-          {
-            "target": "perdente",
-            "en": "losing"
-          },
-          {
-            "target": "drogato",
-            "en": "laced"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u74",
-        "title": "Common words 1826–1850",
-        "subtitle": "The 1826–1850 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🌍",
-        "vocab": [
           {
             "target": "intelligenza",
             "en": "intelligence"
@@ -8062,18 +6826,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "impressionante",
             "en": "amazing"
-          },
-          {
-            "target": "solare",
-            "en": "clear"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u63",
+        "title": "Common words 1551–1575",
+        "subtitle": "The 1551–1575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "norma",
-            "en": "regulation"
+            "en": "norm"
           },
           {
             "target": "Marte",
             "en": "Mars"
+          },
+          {
+            "target": "scontro",
+            "en": "crash"
           },
           {
             "target": "sedile",
@@ -8089,7 +6863,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "presentazione",
-            "en": "debut"
+            "en": "presentation"
           },
           {
             "target": "descrizione",
@@ -8100,8 +6874,8 @@ export const sections: SectionBlueprint[] = [
             "en": "excursion"
           },
           {
-            "target": "indiano",
-            "en": "Indian"
+            "target": "riservato",
+            "en": "confidential"
           },
           {
             "target": "cuscino",
@@ -8109,7 +6883,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "passera",
-            "en": "beaver"
+            "en": "cunt"
           },
           {
             "target": "laurea",
@@ -8132,12 +6906,12 @@ export const sections: SectionBlueprint[] = [
             "en": "lower"
           },
           {
-            "target": "tregua",
-            "en": "truce"
+            "target": "cerebrale",
+            "en": "cerebral"
           },
           {
-            "target": "salvatore",
-            "en": "saving"
+            "target": "tregua",
+            "en": "truce"
           },
           {
             "target": "ottobre",
@@ -8146,20 +6920,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "nascere",
             "en": "bud"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u75",
-        "title": "Common words 1851–1875",
-        "subtitle": "The 1851–1875 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "lesbica",
-            "en": "dyke"
+            "en": "lesbian"
+          },
+          {
+            "target": "giuramento",
+            "en": "oat"
           },
           {
             "target": "barista",
@@ -8168,7 +6936,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "scordato",
             "en": "forgotten"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u64",
+        "title": "Common words 1576–1600",
+        "subtitle": "The 1576–1600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "Insetti",
             "en": "Insekten"
@@ -8178,24 +6956,8 @@ export const sections: SectionBlueprint[] = [
             "en": "circus"
           },
           {
-            "target": "spedito",
-            "en": "quick"
-          },
-          {
-            "target": "sepolto",
-            "en": "buried"
-          },
-          {
-            "target": "testamento",
-            "en": "testament"
-          },
-          {
             "target": "moneta",
             "en": "coin"
-          },
-          {
-            "target": "stabilire",
-            "en": "agree"
           },
           {
             "target": "preda",
@@ -8216,14 +6978,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "rivolta",
             "en": "revolt"
-          },
-          {
-            "target": "fondamentale",
-            "en": "essential"
-          },
-          {
-            "target": "stabilito",
-            "en": "agreed"
           },
           {
             "target": "conclusione",
@@ -8247,7 +7001,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "generoso",
-            "en": "liberal"
+            "en": "generous"
           },
           {
             "target": "galleria",
@@ -8256,17 +7010,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "interrotto",
             "en": "blocked"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u76",
-        "title": "Common words 1876–1900",
-        "subtitle": "The 1876–1900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "straniero",
             "en": "alien"
@@ -8289,23 +7033,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "occuparsi",
-            "en": "be"
+            "en": "handle"
           },
           {
             "target": "mazza",
             "en": "club"
-          },
-          {
-            "target": "viola",
-            "en": "violet"
-          },
-          {
-            "target": "custode",
-            "en": "custodian"
-          },
-          {
-            "target": "sostanza",
-            "en": "stuff"
           },
           {
             "target": "lutto",
@@ -8314,10 +7046,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pillola",
             "en": "tablet"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u65",
+        "title": "Common words 1601–1625",
+        "subtitle": "The 1601–1625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "riflettere",
-            "en": "ponder"
+            "en": "reflect"
           },
           {
             "target": "confermare",
@@ -8329,31 +7071,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "scontato",
-            "en": "deducted"
+            "en": "paid"
           },
           {
             "target": "cassetto",
             "en": "drawer"
           },
           {
-            "target": "concetto",
-            "en": "concept"
-          },
-          {
-            "target": "psicopatico",
-            "en": "insane"
-          },
-          {
             "target": "sostenere",
-            "en": "adminiculare"
+            "en": "take"
           },
           {
             "target": "cenare",
             "en": "have dinner"
-          },
-          {
-            "target": "leva",
-            "en": "lever"
           },
           {
             "target": "equilibrio",
@@ -8366,24 +7096,22 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "tacchino",
             "en": "turkey"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u77",
-        "title": "Common words 1901–1925",
-        "subtitle": "The 1901–1925 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "aumentare",
             "en": "augment"
           },
           {
+            "target": "svelto",
+            "en": "quick"
+          },
+          {
+            "target": "risparmiare",
+            "en": "save"
+          },
+          {
             "target": "umorismo",
-            "en": "humor"
+            "en": "humour"
           },
           {
             "target": "microfono",
@@ -8398,37 +7126,47 @@ export const sections: SectionBlueprint[] = [
             "en": "rigging"
           },
           {
-            "target": "sprecare",
-            "en": "waste"
+            "target": "spendere",
+            "en": "spend"
           },
           {
             "target": "chiusura",
             "en": "closing"
           },
           {
-            "target": "industria",
-            "en": "industry"
-          },
-          {
-            "target": "sorte",
-            "en": "fate"
+            "target": "incluso",
+            "en": "inclusive"
           },
           {
             "target": "eterno",
             "en": "eternal"
           },
           {
-            "target": "opposto",
-            "en": "contrary"
+            "target": "fottere",
+            "en": "fuck"
           },
           {
-            "target": "preoccupazione",
-            "en": "worry"
+            "target": "sentiero",
+            "en": "path"
+          },
+          {
+            "target": "ripresa",
+            "en": "filming"
           },
           {
             "target": "supermercato",
             "en": "supermarket"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u66",
+        "title": "Common words 1626–1650",
+        "subtitle": "The 1626–1650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "acido",
             "en": "acid"
@@ -8450,43 +7188,17 @@ export const sections: SectionBlueprint[] = [
             "en": "homeless"
           },
           {
-            "target": "adolescente",
-            "en": "adolescent"
-          },
-          {
-            "target": "copione",
-            "en": "screenplay"
-          },
-          {
             "target": "tortura",
             "en": "torture"
-          },
-          {
-            "target": "talpa",
-            "en": "mole"
           },
           {
             "target": "eccezione",
             "en": "exception"
           },
           {
-            "target": "maglia",
-            "en": "link"
-          },
-          {
             "target": "rivelato",
             "en": "revealed"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u78",
-        "title": "Common words 1926–1950",
-        "subtitle": "The 1926–1950 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "collaborazione",
             "en": "collaboration"
@@ -8497,7 +7209,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "soddisfatto",
-            "en": "fulfilled"
+            "en": "satisfied"
+          },
+          {
+            "target": "pozzo",
+            "en": "well"
           },
           {
             "target": "sindrome",
@@ -8505,11 +7221,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "costoso",
-            "en": "expensive"
-          },
-          {
-            "target": "dipendente",
-            "en": "employee"
+            "en": "costly"
           },
           {
             "target": "coro",
@@ -8544,10 +7256,6 @@ export const sections: SectionBlueprint[] = [
             "en": "fraud"
           },
           {
-            "target": "pervertito",
-            "en": "pervert"
-          },
-          {
             "target": "giunta",
             "en": "council"
           },
@@ -8558,11 +7266,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pianta",
             "en": "plant"
-          },
-          {
-            "target": "corrotto",
-            "en": "spoiled"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u67",
+        "title": "Common words 1651–1675",
+        "subtitle": "The 1651–1675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "noia",
             "en": "boredom"
@@ -8570,10 +7284,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "apparire",
             "en": "appear"
-          },
-          {
-            "target": "sfigato",
-            "en": "cursed"
           },
           {
             "target": "conflitto",
@@ -8586,17 +7296,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "ingegnere",
             "en": "engineer"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u79",
-        "title": "Common words 1951–1975",
-        "subtitle": "The 1951–1975 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "realizzare",
             "en": "realize"
@@ -8604,6 +7304,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "quinta",
             "en": "quinto-bendlets"
+          },
+          {
+            "target": "effettivamente",
+            "en": "actually"
           },
           {
             "target": "Carlo",
@@ -8614,16 +7318,12 @@ export const sections: SectionBlueprint[] = [
             "en": "jungle"
           },
           {
-            "target": "gridare",
-            "en": "scream"
-          },
-          {
             "target": "doloroso",
             "en": "painful"
           },
           {
             "target": "sopravvivenza",
-            "en": "outliving"
+            "en": "survival"
           },
           {
             "target": "canna",
@@ -8646,10 +7346,6 @@ export const sections: SectionBlueprint[] = [
             "en": "hunt"
           },
           {
-            "target": "specifico",
-            "en": "specific"
-          },
-          {
             "target": "ago",
             "en": "needle"
           },
@@ -8662,10 +7358,6 @@ export const sections: SectionBlueprint[] = [
             "en": "perspective"
           },
           {
-            "target": "riempire",
-            "en": "fill"
-          },
-          {
             "target": "recentemente",
             "en": "recently"
           },
@@ -8674,12 +7366,30 @@ export const sections: SectionBlueprint[] = [
             "en": "combination"
           },
           {
+            "target": "rischioso",
+            "en": "risky"
+          },
+          {
             "target": "sega",
             "en": "saw"
           },
           {
+            "target": "conseguenza",
+            "en": "consequence"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u68",
+        "title": "Common words 1676–1700",
+        "subtitle": "The 1676–1700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
+          {
             "target": "lettura",
-            "en": "lecture"
+            "en": "reading"
           },
           {
             "target": "condotta",
@@ -8696,20 +7406,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Cesare",
             "en": "Caesar"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u80",
-        "title": "Common words 1976–2000",
-        "subtitle": "The 1976–2000 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "anziano",
-            "en": "senior"
           },
           {
             "target": "assistere",
@@ -8730,10 +7426,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "verme",
             "en": "worm"
-          },
-          {
-            "target": "centesimo",
-            "en": "hundredth"
           },
           {
             "target": "autostrada",
@@ -8760,16 +7452,16 @@ export const sections: SectionBlueprint[] = [
             "en": "since"
           },
           {
+            "target": "elementare",
+            "en": "basic"
+          },
+          {
             "target": "addormentato",
             "en": "sleeping"
           },
           {
             "target": "statua",
             "en": "statue"
-          },
-          {
-            "target": "frequenza",
-            "en": "frequency"
           },
           {
             "target": "Andrea",
@@ -8794,7 +7486,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "mensa",
             "en": "cafeteria"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u69",
+        "title": "Common words 1701–1725",
+        "subtitle": "The 1701–1725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "ispirazione",
             "en": "inspiration"
@@ -8805,21 +7507,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "esaminare",
-            "en": "scrutinize"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u81",
-        "title": "Common words 2001–2025",
-        "subtitle": "The 2001–2025 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "sentenza",
-            "en": "saying"
+            "en": "examine"
           },
           {
             "target": "scopa",
@@ -8832,6 +7520,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "collaborare",
             "en": "collaborate"
+          },
+          {
+            "target": "annullare",
+            "en": "annul"
           },
           {
             "target": "rifiutare",
@@ -8847,11 +7539,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "continuazione",
-            "en": "continuance"
-          },
-          {
-            "target": "svolta",
-            "en": "developed"
+            "en": "continuation"
           },
           {
             "target": "fossa",
@@ -8860,6 +7548,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "evidentemente",
             "en": "evidently"
+          },
+          {
+            "target": "affidamento",
+            "en": "custody"
           },
           {
             "target": "sorprendente",
@@ -8874,20 +7566,16 @@ export const sections: SectionBlueprint[] = [
             "en": "condolences"
           },
           {
-            "target": "divorziato",
-            "en": "divorced"
-          },
-          {
             "target": "attraversato",
             "en": "debruised"
           },
           {
-            "target": "raro",
-            "en": "infrequent"
+            "target": "cioccolata",
+            "en": "chocolate"
           },
           {
             "target": "valutazione",
-            "en": "appraisal"
+            "en": "assessment"
           },
           {
             "target": "obitorio",
@@ -8908,7 +7596,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "carrozza",
             "en": "carriage"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u70",
+        "title": "Common words 1726–1750",
+        "subtitle": "The 1726–1750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "dente",
             "en": "tooth"
@@ -8916,17 +7614,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pulsante",
             "en": "button"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u82",
-        "title": "Common words 2026–2050",
-        "subtitle": "The 2026–2050 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "certificato",
             "en": "certificate"
@@ -8944,20 +7632,8 @@ export const sections: SectionBlueprint[] = [
             "en": "monk"
           },
           {
-            "target": "avversario",
-            "en": "opposing"
-          },
-          {
             "target": "psichiatra",
             "en": "psychiatrist"
-          },
-          {
-            "target": "attivo",
-            "en": "active"
-          },
-          {
-            "target": "agosto",
-            "en": "August"
           },
           {
             "target": "perimetro",
@@ -8972,12 +7648,8 @@ export const sections: SectionBlueprint[] = [
             "en": "fruit"
           },
           {
-            "target": "schiavo",
-            "en": "slave"
-          },
-          {
-            "target": "recita",
-            "en": "performance"
+            "target": "oscurità",
+            "en": "darkness"
           },
           {
             "target": "autunno",
@@ -8988,16 +7660,12 @@ export const sections: SectionBlueprint[] = [
             "en": "affrontant"
           },
           {
-            "target": "riparo",
-            "en": "refuge"
-          },
-          {
             "target": "depressione",
             "en": "depression"
           },
           {
             "target": "consenso",
-            "en": "consensus"
+            "en": "consent"
           },
           {
             "target": "nuovamente",
@@ -9013,49 +7681,45 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "divisa",
-            "en": "currency"
+            "en": "bar"
           },
           {
             "target": "discusso",
             "en": "debated"
           },
           {
-            "target": "regolare",
-            "en": "legitimate"
+            "target": "investimento",
+            "en": "accident"
           },
           {
             "target": "concorso",
             "en": "contest"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u83",
-        "title": "Common words 2051–2075",
-        "subtitle": "The 2051–2075 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "✍️",
-        "vocab": [
+          },
+          {
+            "target": "vitale",
+            "en": "active"
+          },
           {
             "target": "leggermente",
             "en": "lightly"
           },
           {
-            "target": "fermarsi",
-            "en": "stop"
-          },
-          {
             "target": "sconfiggere",
             "en": "defeat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u71",
+        "title": "Common words 1751–1775",
+        "subtitle": "The 1751–1775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "salvezza",
-            "en": "deliverance"
-          },
-          {
-            "target": "satellite",
-            "en": "follower"
+            "en": "salvation"
           },
           {
             "target": "marzo",
@@ -9066,16 +7730,8 @@ export const sections: SectionBlueprint[] = [
             "en": "Thursday"
           },
           {
-            "target": "rinchiuso",
-            "en": "incarcerated"
-          },
-          {
-            "target": "maestra",
-            "en": "schoolteacher"
-          },
-          {
             "target": "capra",
-            "en": "bitch"
+            "en": "stand"
           },
           {
             "target": "giocattolo",
@@ -9086,16 +7742,8 @@ export const sections: SectionBlueprint[] = [
             "en": "corruption"
           },
           {
-            "target": "fissare",
-            "en": "arrange"
-          },
-          {
             "target": "strappato",
             "en": "ripped"
-          },
-          {
-            "target": "sentimento",
-            "en": "emotions"
           },
           {
             "target": "atterraggio",
@@ -9104,10 +7752,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "suonato",
             "en": "punch drunk"
-          },
-          {
-            "target": "solitario",
-            "en": "solitary"
           },
           {
             "target": "fisicamente",
@@ -9122,54 +7766,24 @@ export const sections: SectionBlueprint[] = [
             "en": "harvesting"
           },
           {
-            "target": "diamante",
-            "en": "diamond"
-          },
-          {
             "target": "fiamma",
             "en": "flame"
           },
           {
-            "target": "contenuto",
-            "en": "content"
-          },
-          {
             "target": "comprendere",
             "en": "include"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u84",
-        "title": "Common words 2076–2100",
-        "subtitle": "The 2076–2100 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "martedì",
             "en": "Tuesday"
-          },
-          {
-            "target": "bruno",
-            "en": "brunet"
           },
           {
             "target": "vena",
             "en": "vein"
           },
           {
-            "target": "alfa",
-            "en": "alpha"
-          },
-          {
             "target": "foglie",
             "en": "leaves"
-          },
-          {
-            "target": "ciascuno",
-            "en": "each"
           },
           {
             "target": "lampada",
@@ -9177,7 +7791,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fama",
-            "en": "celebrity"
+            "en": "fame"
           },
           {
             "target": "durata",
@@ -9196,32 +7810,46 @@ export const sections: SectionBlueprint[] = [
             "en": "December"
           },
           {
-            "target": "selvaggio",
-            "en": "savage"
+            "target": "competizione",
+            "en": "competition"
           },
           {
             "target": "vernice",
             "en": "paint"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u72",
+        "title": "Common words 1776–1800",
+        "subtitle": "The 1776–1800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "freccia",
             "en": "arrow"
           },
           {
             "target": "gentilezza",
-            "en": "courtesy"
+            "en": "kindness"
           },
           {
             "target": "spreco",
             "en": "squandering"
           },
           {
-            "target": "modella",
-            "en": "mannequin"
-          },
-          {
             "target": "commercio",
             "en": "commerce"
+          },
+          {
+            "target": "puntare",
+            "en": "point"
+          },
+          {
+            "target": "osservare",
+            "en": "observe"
           },
           {
             "target": "assassinio",
@@ -9240,23 +7868,13 @@ export const sections: SectionBlueprint[] = [
             "en": "flow"
           },
           {
-            "target": "quantità",
-            "en": "quantity"
+            "target": "musicale",
+            "en": "musical"
           },
           {
             "target": "foglio",
             "en": "sheet"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u85",
-        "title": "Common words 2101–2125",
-        "subtitle": "The 2101–2125 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "votare",
             "en": "vote"
@@ -9274,10 +7892,6 @@ export const sections: SectionBlueprint[] = [
             "en": "forgive"
           },
           {
-            "target": "fornito",
-            "en": "equipped"
-          },
-          {
             "target": "Satana",
             "en": "satan"
           },
@@ -9286,16 +7900,12 @@ export const sections: SectionBlueprint[] = [
             "en": "starship"
           },
           {
-            "target": "verdetto",
-            "en": "verdict"
-          },
-          {
             "target": "saggezza",
             "en": "wisdom"
           },
           {
             "target": "ritratto",
-            "en": "portrait"
+            "en": "description"
           },
           {
             "target": "bistecca",
@@ -9310,16 +7920,34 @@ export const sections: SectionBlueprint[] = [
             "en": "dedicated"
           },
           {
+            "target": "leale",
+            "en": "loyal"
+          },
+          {
+            "target": "registrare",
+            "en": "record"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u73",
+        "title": "Common words 1801–1825",
+        "subtitle": "The 1801–1825 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "✍️",
+        "vocab": [
+          {
             "target": "riscontro",
             "en": "comparison"
           },
           {
-            "target": "cristallo",
-            "en": "crystal"
-          },
-          {
             "target": "applauso",
             "en": "applause"
+          },
+          {
+            "target": "toc",
+            "en": "knock"
           },
           {
             "target": "cicatrice",
@@ -9334,10 +7962,6 @@ export const sections: SectionBlueprint[] = [
             "en": "infirmary"
           },
           {
-            "target": "riconoscimento",
-            "en": "appreciation"
-          },
-          {
             "target": "molo",
             "en": "dock"
           },
@@ -9350,34 +7974,16 @@ export const sections: SectionBlueprint[] = [
             "en": "invite"
           },
           {
-            "target": "meccanico",
-            "en": "mechanic"
-          },
-          {
             "target": "letale",
             "en": "lethal"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u86",
-        "title": "Common words 2126–2150",
-        "subtitle": "The 2126–2150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
-          {
-            "target": "arrogante",
-            "en": "arrogant"
           },
           {
             "target": "unirsi",
-            "en": "get together"
+            "en": "merge"
           },
           {
-            "target": "costante",
-            "en": "constant"
+            "target": "sconfitto",
+            "en": "defeated"
           },
           {
             "target": "Scienze",
@@ -9388,12 +7994,8 @@ export const sections: SectionBlueprint[] = [
             "en": "divide"
           },
           {
-            "target": "sindacato",
-            "en": "consortium"
-          },
-          {
             "target": "spedizione",
-            "en": "dispatch"
+            "en": "expedition"
           },
           {
             "target": "multa",
@@ -9421,35 +8023,45 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "gentilmente",
-            "en": "courteously"
+            "en": "kindly"
           },
           {
             "target": "successivo",
-            "en": "consecutive"
+            "en": "next"
+          },
+          {
+            "target": "improbabile",
+            "en": "unlikely"
           },
           {
             "target": "professione",
-            "en": "profession"
-          },
+            "en": "occupation"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u74",
+        "title": "Common words 1826–1850",
+        "subtitle": "The 1826–1850 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "commedia",
             "en": "comedy"
           },
           {
-            "target": "costato",
-            "en": "ribs"
+            "target": "cava",
+            "en": "quarry"
           },
           {
             "target": "valido",
-            "en": "effective"
+            "en": "strong"
           },
           {
             "target": "ignorare",
             "en": "ignore"
-          },
-          {
-            "target": "volontario",
-            "en": "intentional"
           },
           {
             "target": "ginnastica",
@@ -9466,17 +8078,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pipì",
             "en": "wee"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u87",
-        "title": "Common words 2151–2175",
-        "subtitle": "The 2151–2175 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "pisciare",
             "en": "piss"
@@ -9487,15 +8089,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "conforto",
-            "en": "comfort"
+            "en": "solace"
           },
           {
             "target": "vicepresidente",
-            "en": "vice chairman"
+            "en": "vice president"
           },
           {
             "target": "emozionante",
-            "en": "exciting"
+            "en": "moving"
           },
           {
             "target": "caporale",
@@ -9503,7 +8105,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "bollente",
-            "en": "ardent"
+            "en": "boiling"
           },
           {
             "target": "Michele",
@@ -9511,27 +8113,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sgualdrina",
-            "en": "harlot"
+            "en": "slut"
           },
           {
             "target": "eliminato",
             "en": "eliminated"
           },
           {
-            "target": "amichevole",
-            "en": "cordial"
-          },
-          {
-            "target": "assistito",
-            "en": "beneficiary"
-          },
-          {
             "target": "delicato",
             "en": "delicate"
-          },
-          {
-            "target": "fisso",
-            "en": "engrossed"
           },
           {
             "target": "elemento",
@@ -9547,7 +8137,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "emozione",
-            "en": "emotion"
+            "en": "excitement"
           },
           {
             "target": "crescita",
@@ -9556,37 +8146,25 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "curva",
             "en": "curve"
-          },
-          {
-            "target": "trovarsi",
-            "en": "exist"
-          },
-          {
-            "target": "aggiustare",
-            "en": "adjust"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u75",
+        "title": "Common words 1851–1875",
+        "subtitle": "The 1851–1875 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "nebbia",
             "en": "fog"
           },
           {
-            "target": "maschile",
-            "en": "boys"
-          },
-          {
             "target": "metropolitana",
             "en": "subway"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u88",
-        "title": "Common words 2176–2200",
-        "subtitle": "The 2176–2200 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "rimandare",
             "en": "resend"
@@ -9597,7 +8175,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "entusiasmo",
-            "en": "ebullience"
+            "en": "enthusiasm"
           },
           {
             "target": "probabilità",
@@ -9632,10 +8210,6 @@ export const sections: SectionBlueprint[] = [
             "en": "archives"
           },
           {
-            "target": "scolastico",
-            "en": "formal"
-          },
-          {
             "target": "bagnato",
             "en": "wet"
           },
@@ -9648,12 +8222,12 @@ export const sections: SectionBlueprint[] = [
             "en": "colony"
           },
           {
-            "target": "sedici",
-            "en": "sixteen"
+            "target": "alleanza",
+            "en": "alliance"
           },
           {
-            "target": "colto",
-            "en": "cultured"
+            "target": "fenomeno",
+            "en": "phenomenon"
           },
           {
             "target": "fetta",
@@ -9661,11 +8235,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "obbligo",
-            "en": "commitment"
-          },
-          {
-            "target": "testo",
-            "en": "text"
+            "en": "duty"
           },
           {
             "target": "ehilà",
@@ -9677,41 +8247,33 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "eccitato",
-            "en": "aroused"
-          },
-          {
-            "target": "circuito",
-            "en": "circuit"
+            "en": "excited"
           },
           {
             "target": "pianoforte",
             "en": "piano"
+          },
+          {
+            "target": "orbita",
+            "en": "orbit"
           }
         ]
       },
       {
-        "id": "it-gen-u89",
-        "title": "Common words 2201–2225",
-        "subtitle": "The 2201–2225 most frequent words",
+        "id": "it-gen-u76",
+        "title": "Common words 1876–1900",
+        "subtitle": "The 1876–1900 most frequent words",
         "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🎓",
+        "color": "#FF9600",
+        "icon": "🏙️",
         "vocab": [
           {
-            "target": "orbita",
-            "en": "orbit"
-          },
-          {
-            "target": "costruzione",
-            "en": "construction"
-          },
-          {
-            "target": "biscotto",
-            "en": "biscuit"
+            "target": "scudo",
+            "en": "shield"
           },
           {
             "target": "scarica",
-            "en": "burst"
+            "en": "discharge"
           },
           {
             "target": "prato",
@@ -9722,8 +8284,16 @@ export const sections: SectionBlueprint[] = [
             "en": "assault"
           },
           {
+            "target": "tesi",
+            "en": "anxious"
+          },
+          {
             "target": "orrore",
             "en": "horror"
+          },
+          {
+            "target": "stranamente",
+            "en": "strangely"
           },
           {
             "target": "vulnerabile",
@@ -9731,15 +8301,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "incapace",
-            "en": "impotent"
+            "en": "unable"
           },
           {
             "target": "cecchino",
             "en": "sniper"
-          },
-          {
-            "target": "messicano",
-            "en": "Mexican"
           },
           {
             "target": "affidabile",
@@ -9754,10 +8320,6 @@ export const sections: SectionBlueprint[] = [
             "en": "baron"
           },
           {
-            "target": "ricercato",
-            "en": "polished"
-          },
-          {
             "target": "reggiseno",
             "en": "bra"
           },
@@ -9770,8 +8332,8 @@ export const sections: SectionBlueprint[] = [
             "en": "lottery"
           },
           {
-            "target": "sottile",
-            "en": "lean"
+            "target": "favoloso",
+            "en": "fabulous"
           },
           {
             "target": "disturbare",
@@ -9779,7 +8341,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ingannare",
-            "en": "betray"
+            "en": "deceive"
           },
           {
             "target": "serratura",
@@ -9790,26 +8352,8 @@ export const sections: SectionBlueprint[] = [
             "en": "candle"
           },
           {
-            "target": "concentrato",
-            "en": "concentrated"
-          },
-          {
             "target": "bancone",
             "en": "countertop"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u90",
-        "title": "Common words 2226–2250",
-        "subtitle": "The 2226–2250 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "verbale",
-            "en": "oral"
           },
           {
             "target": "innocenza",
@@ -9817,16 +8361,22 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ritirata",
-            "en": "lavatory"
+            "en": "retreat"
           },
           {
             "target": "analizzare",
             "en": "analyse"
-          },
-          {
-            "target": "sordo",
-            "en": "deaf"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u77",
+        "title": "Common words 1901–1925",
+        "subtitle": "The 1901–1925 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "destinazione",
             "en": "destination"
@@ -9836,28 +8386,20 @@ export const sections: SectionBlueprint[] = [
             "en": "reveal"
           },
           {
-            "target": "curato",
-            "en": "curate"
-          },
-          {
-            "target": "postale",
-            "en": "mail boat"
+            "target": "maniaco",
+            "en": "maniac"
           },
           {
             "target": "soffitto",
             "en": "ceiling"
           },
           {
-            "target": "statale",
-            "en": "trunk road"
-          },
-          {
-            "target": "rituale",
-            "en": "ritual"
-          },
-          {
             "target": "senato",
             "en": "senate"
+          },
+          {
+            "target": "dritti",
+            "en": "direct"
           },
           {
             "target": "venditore",
@@ -9866,10 +8408,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "valere",
             "en": "be worth"
-          },
-          {
-            "target": "trasportare",
-            "en": "carry"
           },
           {
             "target": "riscatto",
@@ -9884,46 +8422,16 @@ export const sections: SectionBlueprint[] = [
             "en": "lightning"
           },
           {
-            "target": "detenuto",
-            "en": "detainee"
-          },
-          {
-            "target": "decente",
-            "en": "decent"
-          },
-          {
-            "target": "aggiunto",
-            "en": "added"
-          },
-          {
             "target": "apparentemente",
             "en": "apparently"
           },
           {
             "target": "illusione",
-            "en": "delusion"
+            "en": "illusion"
           },
           {
             "target": "conquistare",
             "en": "conquer"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u91",
-        "title": "Common words 2251–2275",
-        "subtitle": "The 2251–2275 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "agitato",
-            "en": "excited"
-          },
-          {
-            "target": "grigio",
-            "en": "gloomy"
           },
           {
             "target": "asciugamano",
@@ -9931,7 +8439,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "risorsa",
-            "en": "ability"
+            "en": "resource"
           },
           {
             "target": "apprezzato",
@@ -9962,32 +8470,42 @@ export const sections: SectionBlueprint[] = [
             "en": "desire"
           },
           {
+            "target": "prepararsi",
+            "en": "prepare"
+          },
+          {
+            "target": "personalità",
+            "en": "personality"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u78",
+        "title": "Common words 1926–1950",
+        "subtitle": "The 1926–1950 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "💬",
+        "vocab": [
+          {
             "target": "dipendenza",
             "en": "addiction"
           },
           {
-            "target": "inevitabile",
-            "en": "inescapable"
+            "target": "ridurre",
+            "en": "reduce"
           },
           {
-            "target": "campana",
-            "en": "bell"
+            "target": "efficace",
+            "en": "effective"
           },
           {
             "target": "sollevato",
-            "en": "cheered"
+            "en": "relieved"
           },
           {
             "target": "sciopero",
             "en": "strike"
-          },
-          {
-            "target": "bussare",
-            "en": "knock"
-          },
-          {
-            "target": "negato",
-            "en": "hopeless"
           },
           {
             "target": "ingiusto",
@@ -10003,7 +8521,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "peggiorare",
-            "en": "make worse"
+            "en": "worsen"
           },
           {
             "target": "salita",
@@ -10016,28 +8534,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "femminuccia",
             "en": "sissy"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u92",
-        "title": "Common words 2276–2300",
-        "subtitle": "The 2276–2300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
-          {
-            "target": "precisione",
-            "en": "exactitude"
           },
           {
-            "target": "estratto",
-            "en": "drawn"
+            "target": "precisione",
+            "en": "precision"
           },
           {
             "target": "ossessione",
-            "en": "agony"
+            "en": "obsession"
           },
           {
             "target": "sirena",
@@ -10052,16 +8556,16 @@ export const sections: SectionBlueprint[] = [
             "en": "quiet"
           },
           {
+            "target": "affinché",
+            "en": "so that"
+          },
+          {
             "target": "impari",
             "en": "odd"
           },
           {
-            "target": "comprensione",
-            "en": "sympathy"
-          },
-          {
             "target": "sfruttare",
-            "en": "exploit"
+            "en": "tap"
           },
           {
             "target": "dimostrazione",
@@ -10072,21 +8576,27 @@ export const sections: SectionBlueprint[] = [
             "en": "rate"
           },
           {
-            "target": "ribelle",
-            "en": "rebel"
-          },
-          {
             "target": "tattica",
             "en": "tactics"
           },
           {
             "target": "fregare",
-            "en": "lift"
+            "en": "rub"
           },
           {
             "target": "ritirato",
             "en": "retracted"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u79",
+        "title": "Common words 1951–1975",
+        "subtitle": "The 1951–1975 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "convincente",
             "en": "convincing"
@@ -10098,10 +8608,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "fata",
             "en": "fairy"
-          },
-          {
-            "target": "eseguire",
-            "en": "carry out"
           },
           {
             "target": "garanzia",
@@ -10124,26 +8630,8 @@ export const sections: SectionBlueprint[] = [
             "en": "salon"
           },
           {
-            "target": "omicida",
-            "en": "killer"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u93",
-        "title": "Common words 2301–2325",
-        "subtitle": "The 2301–2325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
-          {
             "target": "massacro",
-            "en": "massacre"
-          },
-          {
-            "target": "ballerina",
-            "en": "ballet dancer"
+            "en": "slaughter"
           },
           {
             "target": "torcia",
@@ -10162,20 +8650,24 @@ export const sections: SectionBlueprint[] = [
             "en": "adversity"
           },
           {
-            "target": "sviluppato",
-            "en": "advanced"
+            "target": "cagare",
+            "en": "shit"
           },
           {
             "target": "portiere",
             "en": "concierge"
           },
           {
+            "target": "carità",
+            "en": "compassion"
+          },
+          {
             "target": "esagerare",
             "en": "exaggerate"
           },
           {
-            "target": "reagire",
-            "en": "oppose"
+            "target": "fragile",
+            "en": "frail"
           },
           {
             "target": "elefante",
@@ -10184,6 +8676,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "compare",
             "en": "accomplice"
+          },
+          {
+            "target": "esistere",
+            "en": "exist"
+          },
+          {
+            "target": "commento",
+            "en": "comment"
           },
           {
             "target": "rimosso",
@@ -10196,26 +8696,36 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "rospo",
             "en": "toad"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u80",
+        "title": "Common words 1976–2000",
+        "subtitle": "The 1976–2000 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "onorato",
             "en": "honoured"
           },
           {
             "target": "pompa",
-            "en": "pump"
+            "en": "pomp"
           },
           {
             "target": "priorità",
-            "en": "pre-emption"
+            "en": "priority"
           },
           {
             "target": "instabile",
-            "en": "precarious"
+            "en": "unstable"
           },
           {
             "target": "precisamente",
-            "en": "accurately"
+            "en": "precisely"
           },
           {
             "target": "carbone",
@@ -10230,26 +8740,12 @@ export const sections: SectionBlueprint[] = [
             "en": "soap"
           },
           {
-            "target": "fallire",
-            "en": "fail"
+            "target": "cattura",
+            "en": "catch"
           },
           {
-            "target": "posa",
-            "en": "exposure"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u94",
-        "title": "Common words 2326–2350",
-        "subtitle": "The 2326–2350 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🌍",
-        "vocab": [
-          {
-            "target": "settimo",
-            "en": "seventh"
+            "target": "fallire",
+            "en": "fail"
           },
           {
             "target": "Scozia",
@@ -10260,20 +8756,40 @@ export const sections: SectionBlueprint[] = [
             "en": "stretched"
           },
           {
+            "target": "progresso",
+            "en": "progress"
+          },
+          {
+            "target": "dibattito",
+            "en": "discussion"
+          },
+          {
+            "target": "creazione",
+            "en": "creation"
+          },
+          {
+            "target": "sceneggiatura",
+            "en": "screenplay"
+          },
+          {
             "target": "delusione",
             "en": "disappointment"
           },
           {
             "target": "scossa",
-            "en": "shaken"
+            "en": "shake"
           },
           {
             "target": "disperazione",
-            "en": "anguish"
+            "en": "despair"
           },
           {
-            "target": "permanente",
-            "en": "stable"
+            "target": "distante",
+            "en": "distant"
+          },
+          {
+            "target": "raffreddore",
+            "en": "cold"
           },
           {
             "target": "mancare",
@@ -10288,20 +8804,22 @@ export const sections: SectionBlueprint[] = [
             "en": "entrapped"
           },
           {
-            "target": "estraneo",
-            "en": "strange"
-          },
-          {
             "target": "dominio",
             "en": "domain"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u81",
+        "title": "Common words 2001–2025",
+        "subtitle": "The 2001–2025 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "invasione",
             "en": "invasion"
-          },
-          {
-            "target": "impedito",
-            "en": "barred"
           },
           {
             "target": "dimensione",
@@ -10328,10 +8846,6 @@ export const sections: SectionBlueprint[] = [
             "en": "plague"
           },
           {
-            "target": "inchiesta",
-            "en": "inquiry"
-          },
-          {
             "target": "soprannome",
             "en": "nickname"
           },
@@ -10340,23 +8854,9 @@ export const sections: SectionBlueprint[] = [
             "en": "sober"
           },
           {
-            "target": "elettrico",
-            "en": "electric"
-          },
-          {
             "target": "cemento",
             "en": "cement"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u95",
-        "title": "Common words 2351–2375",
-        "subtitle": "The 2351–2375 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "finanziario",
             "en": "financial"
@@ -10386,8 +8886,20 @@ export const sections: SectionBlueprint[] = [
             "en": "ham"
           },
           {
+            "target": "edizione",
+            "en": "edition"
+          },
+          {
             "target": "cenere",
             "en": "ash"
+          },
+          {
+            "target": "iniziativa",
+            "en": "initiative"
+          },
+          {
+            "target": "inserire",
+            "en": "insert"
           },
           {
             "target": "alimentare",
@@ -10395,20 +8907,26 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "mancia",
-            "en": "gratuity"
+            "en": "tip"
           },
           {
             "target": "febbraio",
             "en": "February"
           },
           {
-            "target": "limone",
-            "en": "lemon"
-          },
-          {
             "target": "presentimento",
-            "en": "foreboding"
-          },
+            "en": "premonition"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u82",
+        "title": "Common words 2026–2050",
+        "subtitle": "The 2026–2050 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "gratitudine",
             "en": "gratefulness"
@@ -10418,16 +8936,12 @@ export const sections: SectionBlueprint[] = [
             "en": "bench"
           },
           {
-            "target": "contadino",
-            "en": "farmer"
-          },
-          {
             "target": "fondazione",
             "en": "foundation"
           },
           {
             "target": "mito",
-            "en": "commonplace"
+            "en": "myth"
           },
           {
             "target": "seta",
@@ -10438,6 +8952,14 @@ export const sections: SectionBlueprint[] = [
             "en": "redo"
           },
           {
+            "target": "riporto",
+            "en": "carry"
+          },
+          {
+            "target": "liberarsi",
+            "en": "emanate"
+          },
+          {
             "target": "ritardato",
             "en": "retarded"
           },
@@ -10446,27 +8968,13 @@ export const sections: SectionBlueprint[] = [
             "en": "err"
           },
           {
-            "target": "volgare",
-            "en": "vulgerity"
-          },
-          {
             "target": "Israele",
             "en": "Israel"
           },
           {
             "target": "rilasciare",
             "en": "grant"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u96",
-        "title": "Common words 2376–2400",
-        "subtitle": "The 2376–2400 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "Ceneri",
             "en": "Ash Wednesday"
@@ -10480,10 +8988,6 @@ export const sections: SectionBlueprint[] = [
             "en": "obstacle"
           },
           {
-            "target": "timido",
-            "en": "shy"
-          },
-          {
             "target": "deriva",
             "en": "drift"
           },
@@ -10492,8 +8996,8 @@ export const sections: SectionBlueprint[] = [
             "en": "insist"
           },
           {
-            "target": "malinteso",
-            "en": "misunderstanding"
+            "target": "veste",
+            "en": "dress"
           },
           {
             "target": "poeta",
@@ -10509,7 +9013,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "incantevole",
-            "en": "beatiful"
+            "en": "enchanting"
           },
           {
             "target": "mercoledì",
@@ -10517,15 +9021,25 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "necessariamente",
-            "en": "inevitably"
+            "en": "necessarily"
           },
           {
             "target": "piccante",
             "en": "hot"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u83",
+        "title": "Common words 2051–2075",
+        "subtitle": "The 2051–2075 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "✍️",
+        "vocab": [
           {
-            "target": "country",
-            "en": "country music"
+            "target": "Franco",
+            "en": "Frank"
           },
           {
             "target": "alloggio",
@@ -10544,12 +9058,20 @@ export const sections: SectionBlueprint[] = [
             "en": "thirteen"
           },
           {
+            "target": "osare",
+            "en": "dare"
+          },
+          {
             "target": "sudore",
             "en": "sweat"
           },
           {
             "target": "alzarsi",
             "en": "rise"
+          },
+          {
+            "target": "tradire",
+            "en": "betray"
           },
           {
             "target": "gelosia",
@@ -10566,17 +9088,11 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "riservata",
             "en": "reserved"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u97",
-        "title": "Common words 2401–2425",
-        "subtitle": "The 2401–2425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
+          },
+          {
+            "target": "lite",
+            "en": "action"
+          },
           {
             "target": "Svizzera",
             "en": "Switzerland"
@@ -10602,8 +9118,8 @@ export const sections: SectionBlueprint[] = [
             "en": "blouson"
           },
           {
-            "target": "frocio",
-            "en": "faggot"
+            "target": "residenza",
+            "en": "residence"
           },
           {
             "target": "pesa",
@@ -10620,26 +9136,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "emotivo",
             "en": "emotional"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u84",
+        "title": "Common words 2076–2100",
+        "subtitle": "The 2076–2100 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "cervo",
             "en": "deer"
           },
           {
-            "target": "toccata",
-            "en": "moved"
-          },
-          {
-            "target": "fica",
-            "en": "cunt"
-          },
-          {
-            "target": "dirigere",
-            "en": "manage"
-          },
-          {
             "target": "maglione",
             "en": "sweater"
+          },
+          {
+            "target": "stima",
+            "en": "survey"
           },
           {
             "target": "rimesso",
@@ -10650,24 +9168,12 @@ export const sections: SectionBlueprint[] = [
             "en": "den"
           },
           {
-            "target": "cedere",
-            "en": "react"
-          },
-          {
-            "target": "iscritto",
-            "en": "enrolled"
-          },
-          {
-            "target": "sottomarino",
-            "en": "submarine"
+            "target": "disegnare",
+            "en": "draw"
           },
           {
             "target": "vescovo",
             "en": "bishop"
-          },
-          {
-            "target": "stufato",
-            "en": "stew"
           },
           {
             "target": "disperatamente",
@@ -10676,17 +9182,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "accompagnare",
             "en": "accompany"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u98",
-        "title": "Common words 2426–2450",
-        "subtitle": "The 2426–2450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "seme",
             "en": "seed"
@@ -10701,15 +9197,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "farmacia",
-            "en": "drugstore"
+            "en": "pharmacy"
           },
           {
             "target": "odiare",
-            "en": "detest"
+            "en": "hate"
           },
           {
             "target": "determinato",
-            "en": "determined"
+            "en": "given"
           },
           {
             "target": "cognato",
@@ -10717,11 +9213,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "piega",
-            "en": "bend"
+            "en": "fold"
           },
           {
             "target": "discrezione",
-            "en": "circumspection"
+            "en": "discretion"
           },
           {
             "target": "gemella",
@@ -10730,6 +9226,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "scrittura",
             "en": "writing"
+          },
+          {
+            "target": "orchestra",
+            "en": "cacophony"
           },
           {
             "target": "Enrico",
@@ -10746,15 +9246,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "esposizione",
             "en": "display"
-          },
-          {
-            "target": "depresso",
-            "en": "backward"
-          },
-          {
-            "target": "composto",
-            "en": "composed"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u85",
+        "title": "Common words 2101–2125",
+        "subtitle": "The 2101–2125 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "guarigione",
             "en": "healing"
@@ -10769,7 +9271,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "distratto",
-            "en": "absent-minded"
+            "en": "distracted"
+          },
+          {
+            "target": "intenso",
+            "en": "intense"
           },
           {
             "target": "calendario",
@@ -10786,17 +9292,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "ognuna",
             "en": "everyone"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u99",
-        "title": "Common words 2451–2475",
-        "subtitle": "The 2451–2475 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "sorso",
             "en": "sip"
@@ -10806,16 +9302,12 @@ export const sections: SectionBlueprint[] = [
             "en": "Simon"
           },
           {
-            "target": "defunto",
-            "en": "deceased"
-          },
-          {
             "target": "confraternita",
             "en": "brotherhood"
           },
           {
             "target": "mosso",
-            "en": "ploughed"
+            "en": "rough"
           },
           {
             "target": "elettorale",
@@ -10823,7 +9315,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "razzo",
-            "en": "missile"
+            "en": "rocket"
           },
           {
             "target": "psicologo",
@@ -10834,12 +9326,12 @@ export const sections: SectionBlueprint[] = [
             "en": "deadline"
           },
           {
-            "target": "addestrato",
-            "en": "trained"
+            "target": "oriente",
+            "en": "east"
           },
           {
-            "target": "estremo",
-            "en": "desperate"
+            "target": "addestrato",
+            "en": "trained"
           },
           {
             "target": "ricchezza",
@@ -10854,22 +9346,6 @@ export const sections: SectionBlueprint[] = [
             "en": "got"
           },
           {
-            "target": "comunista",
-            "en": "Communist"
-          },
-          {
-            "target": "tenero",
-            "en": "tender"
-          },
-          {
-            "target": "terrestre",
-            "en": "terrestrial"
-          },
-          {
-            "target": "digitale",
-            "en": "digital"
-          },
-          {
             "target": "dimentico",
             "en": "oblivious"
           },
@@ -10880,11 +9356,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "significare",
             "en": "mean"
-          },
-          {
-            "target": "donatore",
-            "en": "donor"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u86",
+        "title": "Common words 2126–2150",
+        "subtitle": "The 2126–2150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "biologico",
             "en": "biological"
@@ -10894,26 +9376,12 @@ export const sections: SectionBlueprint[] = [
             "en": "conspiracy"
           },
           {
-            "target": "manica",
-            "en": "sleeve"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u100",
-        "title": "Common words 2476–2500",
-        "subtitle": "The 2476–2500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "critica",
-            "en": "analysis"
+            "target": "barattolo",
+            "en": "tin"
           },
           {
-            "target": "miglio",
-            "en": "millet"
+            "target": "manica",
+            "en": "sleeve"
           },
           {
             "target": "nucleo",
@@ -10922,10 +9390,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "freno",
             "en": "brake"
-          },
-          {
-            "target": "staccato",
-            "en": "detached"
           },
           {
             "target": "storico",
@@ -10941,11 +9405,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "arabo",
-            "en": "Arabic"
+            "en": "Arab"
+          },
+          {
+            "target": "immondizia",
+            "en": "garbage"
           },
           {
             "target": "corrispondenza",
-            "en": "correspondence"
+            "en": "mail"
           },
           {
             "target": "benedetto",
@@ -10960,20 +9428,12 @@ export const sections: SectionBlueprint[] = [
             "en": "firewood"
           },
           {
-            "target": "operativo",
-            "en": "operating"
-          },
-          {
             "target": "feccia",
             "en": "dregs"
           },
           {
             "target": "pulizia",
-            "en": "cleaness"
-          },
-          {
-            "target": "esposto",
-            "en": "exhibited"
+            "en": "neatness"
           },
           {
             "target": "Cristiano",
@@ -10992,12 +9452,34 @@ export const sections: SectionBlueprint[] = [
             "en": "beef"
           },
           {
+            "target": "ricevimento",
+            "en": "welcome"
+          },
+          {
+            "target": "cocco",
+            "en": "pet"
+          },
+          {
             "target": "abuso",
             "en": "abuse"
           },
           {
             "target": "sciocchezza",
-            "en": "rubbish"
+            "en": "nonsense"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u87",
+        "title": "Common words 2151–2175",
+        "subtitle": "The 2151–2175 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🧭",
+        "vocab": [
+          {
+            "target": "protesta",
+            "en": "protest"
           },
           {
             "target": "cagnolino",
@@ -11006,28 +9488,22 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "quaranta",
             "en": "forty"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u101",
-        "title": "Common words 2501–2525",
-        "subtitle": "The 2501–2525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "cantiere",
             "en": "dockyard"
           },
           {
             "target": "tradizionale",
-            "en": "conventional"
+            "en": "traditional"
           },
           {
             "target": "secchio",
             "en": "bucket"
+          },
+          {
+            "target": "insetto",
+            "en": "insect"
           },
           {
             "target": "palude",
@@ -11035,7 +9511,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "zucca",
-            "en": "pumpkin"
+            "en": "gourd"
           },
           {
             "target": "carrello",
@@ -11043,15 +9519,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "mais",
-            "en": "corn"
-          },
-          {
-            "target": "investire",
-            "en": "invest"
+            "en": "maize"
           },
           {
             "target": "creatore",
-            "en": "designer"
+            "en": "creativ"
           },
           {
             "target": "benessere",
@@ -11082,20 +9554,20 @@ export const sections: SectionBlueprint[] = [
             "en": "terrorism"
           },
           {
-            "target": "costantemente",
-            "en": "constantly"
+            "target": "tedesca",
+            "en": "German"
+          },
+          {
+            "target": "terrificante",
+            "en": "terrifying"
           },
           {
             "target": "quarantena",
             "en": "quarantine"
           },
           {
-            "target": "mina",
-            "en": "lead"
-          },
-          {
             "target": "onnipotente",
-            "en": "all-powerful"
+            "en": "almighty"
           },
           {
             "target": "federazione",
@@ -11104,7 +9576,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "concentrazione",
             "en": "concentration"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u88",
+        "title": "Common words 2176–2200",
+        "subtitle": "The 2176–2200 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "insopportabile",
             "en": "unbearable"
@@ -11116,17 +9598,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "caserma",
             "en": "barrack"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u102",
-        "title": "Common words 2526–2550",
-        "subtitle": "The 2526–2550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "attrazione",
             "en": "attraction"
@@ -11137,15 +9609,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "marciapiede",
-            "en": "pavement"
+            "en": "platform"
           },
           {
-            "target": "maleducato",
-            "en": "ill-bred"
-          },
-          {
-            "target": "steso",
-            "en": "lying"
+            "target": "tenersi",
+            "en": "hold"
           },
           {
             "target": "furia",
@@ -11154,6 +9622,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "ferrovia",
             "en": "railway"
+          },
+          {
+            "target": "domicilio",
+            "en": "domicile"
           },
           {
             "target": "tartaruga",
@@ -11192,10 +9664,6 @@ export const sections: SectionBlueprint[] = [
             "en": "curiosity"
           },
           {
-            "target": "passeggero",
-            "en": "passenger"
-          },
-          {
             "target": "immigrazione",
             "en": "immigration"
           },
@@ -11218,7 +9686,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "maresciallo",
             "en": "marshall"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u89",
+        "title": "Common words 2201–2225",
+        "subtitle": "The 2201–2225 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "convivere",
             "en": "coexist"
@@ -11226,20 +9704,18 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "cera",
             "en": "wax"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u103",
-        "title": "Common words 2551–2575",
-        "subtitle": "The 2551–2575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
+          {
+            "target": "delinquente",
+            "en": "rascal"
+          },
           {
             "target": "divino",
             "en": "divine"
+          },
+          {
+            "target": "sostituto",
+            "en": "assistant"
           },
           {
             "target": "donazione",
@@ -11252,10 +9728,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "prestare",
             "en": "lend"
-          },
-          {
-            "target": "percentuale",
-            "en": "percentage"
           },
           {
             "target": "suggerimento",
@@ -11274,6 +9746,10 @@ export const sections: SectionBlueprint[] = [
             "en": "compete"
           },
           {
+            "target": "litigio",
+            "en": "quarrel"
+          },
+          {
             "target": "preparazione",
             "en": "preparation"
           },
@@ -11286,10 +9762,6 @@ export const sections: SectionBlueprint[] = [
             "en": "publisher"
           },
           {
-            "target": "provocare",
-            "en": "produce"
-          },
-          {
             "target": "musicista",
             "en": "musician"
           },
@@ -11299,7 +9771,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pasticcio",
-            "en": "hash"
+            "en": "pie"
           },
           {
             "target": "chilo",
@@ -11322,13 +9794,19 @@ export const sections: SectionBlueprint[] = [
             "en": "lamb"
           },
           {
-            "target": "farsa",
-            "en": "farce"
-          },
-          {
             "target": "maggioranza",
             "en": "majority"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u90",
+        "title": "Common words 2226–2250",
+        "subtitle": "The 2226–2250 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "arteria",
             "en": "artery"
@@ -11336,17 +9814,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "brutale",
             "en": "brutal"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u104",
-        "title": "Common words 2576–2600",
-        "subtitle": "The 2576–2600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "baracca",
             "en": "hut"
@@ -11354,6 +9822,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "chiacchierare",
             "en": "chat"
+          },
+          {
+            "target": "panna",
+            "en": "cream"
           },
           {
             "target": "anatra",
@@ -11368,8 +9840,8 @@ export const sections: SectionBlueprint[] = [
             "en": "inspired"
           },
           {
-            "target": "udito",
-            "en": "hearing"
+            "target": "rilevante",
+            "en": "considerable"
           },
           {
             "target": "pranzare",
@@ -11377,7 +9849,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "artificio",
-            "en": "expertise"
+            "en": "device"
           },
           {
             "target": "clacson",
@@ -11400,6 +9872,10 @@ export const sections: SectionBlueprint[] = [
             "en": "pepper"
           },
           {
+            "target": "fastidioso",
+            "en": "annoying"
+          },
+          {
             "target": "inchiostro",
             "en": "ink"
           },
@@ -11413,27 +9889,41 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "assicurare",
-            "en": "assure"
+            "en": "secure"
           },
           {
             "target": "psichiatrico",
             "en": "psychiatric"
           },
           {
+            "target": "correttamente",
+            "en": "correctly"
+          },
+          {
             "target": "nuoto",
             "en": "swimming"
           },
           {
-            "target": "spiritoso",
-            "en": "witty"
-          },
-          {
             "target": "deputato",
             "en": "deputy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u91",
+        "title": "Common words 2251–2275",
+        "subtitle": "The 2251–2275 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "avvisare",
             "en": "alert"
+          },
+          {
+            "target": "comprensibile",
+            "en": "understandable"
           },
           {
             "target": "meritato",
@@ -11446,20 +9936,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "architetto",
             "en": "architect"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u105",
-        "title": "Common words 2601–2625",
-        "subtitle": "The 2601–2625 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
-        "vocab": [
+          },
+          {
+            "target": "ramo",
+            "en": "branch"
+          },
           {
             "target": "deprimente",
-            "en": "demoralizing"
+            "en": "depressing"
           },
           {
             "target": "rimorso",
@@ -11471,27 +9955,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "chilometro",
-            "en": "kilometer"
+            "en": "kilometre"
+          },
+          {
+            "target": "educato",
+            "en": "polite"
           },
           {
             "target": "profondità",
             "en": "depth"
           },
           {
-            "target": "assaggiare",
-            "en": "nibble"
-          },
-          {
             "target": "spogliarellista",
             "en": "stripper"
-          },
-          {
-            "target": "ipocrita",
-            "en": "hypocrite"
-          },
-          {
-            "target": "contabile",
-            "en": "accountant"
           },
           {
             "target": "Roberto",
@@ -11511,15 +9987,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "aggressore",
-            "en": "attacker"
+            "en": "aggressive"
           },
           {
             "target": "occupare",
-            "en": "dwell in"
-          },
-          {
-            "target": "grotta",
-            "en": "grotto"
+            "en": "occupy"
           },
           {
             "target": "tosse",
@@ -11527,7 +9999,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sospensione",
-            "en": "hanging"
+            "en": "suspension"
           },
           {
             "target": "Pasqua",
@@ -11544,10 +10016,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "setta",
             "en": "sect"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u92",
+        "title": "Common words 2276–2300",
+        "subtitle": "The 2276–2300 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🗣️",
+        "vocab": [
+          {
+            "target": "eredità",
+            "en": "inheritance"
           },
           {
             "target": "svegliare",
-            "en": "awaken"
+            "en": "wake"
           },
           {
             "target": "allegro",
@@ -11555,25 +10041,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "irrilevante",
-            "en": "insignificant"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u106",
-        "title": "Common words 2626–2650",
-        "subtitle": "The 2626–2650 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
-        "vocab": [
-          {
-            "target": "tosto",
-            "en": "at once"
-          },
-          {
-            "target": "immortale",
-            "en": "everlasting"
+            "en": "irrelevant"
           },
           {
             "target": "Egitto",
@@ -11601,15 +10069,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "azzurro",
-            "en": "azure"
+            "en": "light-blue"
           },
           {
             "target": "miserabile",
             "en": "miserable"
-          },
-          {
-            "target": "neonato",
-            "en": "infant"
           },
           {
             "target": "passero",
@@ -11621,15 +10085,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "oca",
-            "en": "goose"
+            "en": "fool"
           },
           {
             "target": "adrenalina",
             "en": "adrenaline"
-          },
-          {
-            "target": "automatico",
-            "en": "automatic"
           },
           {
             "target": "psicologia",
@@ -11660,30 +10120,30 @@ export const sections: SectionBlueprint[] = [
             "en": "otherwise"
           },
           {
-            "target": "spaccio",
-            "en": "store"
-          },
-          {
             "target": "marmellata",
             "en": "jam"
+          },
+          {
+            "target": "miliardo",
+            "en": "billion"
           }
         ]
       },
       {
-        "id": "it-gen-u107",
-        "title": "Common words 2651–2675",
-        "subtitle": "The 2651–2675 most frequent words",
+        "id": "it-gen-u93",
+        "title": "Common words 2301–2325",
+        "subtitle": "The 2301–2325 most frequent words",
         "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
+        "color": "#FF4B4B",
+        "icon": "✍️",
         "vocab": [
-          {
-            "target": "miliardo",
-            "en": "billion"
-          },
           {
             "target": "genetica",
             "en": "genetics"
+          },
+          {
+            "target": "incastrare",
+            "en": "wedge"
           },
           {
             "target": "abbattere",
@@ -11691,19 +10151,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fattore",
-            "en": "creator"
+            "en": "farmer"
           },
           {
-            "target": "promettere",
-            "en": "promise"
-          },
-          {
-            "target": "preservativo",
-            "en": "preservative"
-          },
-          {
-            "target": "baia",
-            "en": "bay"
+            "target": "civiltà",
+            "en": "civilization"
           },
           {
             "target": "aggiornamento",
@@ -11714,20 +10166,16 @@ export const sections: SectionBlueprint[] = [
             "en": "redoubt"
           },
           {
-            "target": "diciotto",
-            "en": "eighteen"
-          },
-          {
             "target": "unire",
             "en": "unite"
           },
           {
             "target": "evacuare",
-            "en": "defecate"
+            "en": "evacuate"
           },
           {
             "target": "assaggio",
-            "en": "degustation"
+            "en": "preview"
           },
           {
             "target": "violino",
@@ -11742,10 +10190,6 @@ export const sections: SectionBlueprint[] = [
             "en": "brightness"
           },
           {
-            "target": "cappella",
-            "en": "chapel"
-          },
-          {
             "target": "Cristina",
             "en": "Christine"
           },
@@ -11754,12 +10198,8 @@ export const sections: SectionBlueprint[] = [
             "en": "disturbed"
           },
           {
-            "target": "riflesso",
-            "en": "reflection"
-          },
-          {
             "target": "aggiornato",
-            "en": "amended"
+            "en": "up-to-date"
           },
           {
             "target": "atleta",
@@ -11776,20 +10216,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "bacino",
             "en": "basin"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u108",
-        "title": "Common words 2676–2700",
-        "subtitle": "The 2676–2700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
+          {
+            "target": "fatale",
+            "en": "fatal"
+          },
           {
             "target": "sfondo",
-            "en": "backdrop"
+            "en": "background"
           },
           {
             "target": "comico",
@@ -11802,7 +10236,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "vinco",
             "en": "osier"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u94",
+        "title": "Common words 2326–2350",
+        "subtitle": "The 2326–2350 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "caricare",
             "en": "load"
@@ -11813,11 +10257,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "casuale",
-            "en": "accidental"
+            "en": "casual"
           },
           {
             "target": "contributo",
-            "en": "tax"
+            "en": "aid"
           },
           {
             "target": "esplorare",
@@ -11845,7 +10289,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "interruttore",
-            "en": "breaker"
+            "en": "switch"
           },
           {
             "target": "divertire",
@@ -11854,10 +10298,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "cardinale",
             "en": "cardinal"
-          },
-          {
-            "target": "officina",
-            "en": "laboratory"
           },
           {
             "target": "municipio",
@@ -11881,22 +10321,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "curvatura",
-            "en": "curvature"
+            "en": "bending"
           },
           {
             "target": "cucchiaio",
             "en": "spoon"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u109",
-        "title": "Common words 2701–2725",
-        "subtitle": "The 2701–2725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "parrucca",
             "en": "wig"
@@ -11906,36 +10336,34 @@ export const sections: SectionBlueprint[] = [
             "en": "Joseph"
           },
           {
-            "target": "romano",
-            "en": "Roman"
-          },
-          {
             "target": "gamma",
             "en": "array"
           },
           {
             "target": "solitamente",
-            "en": "generally"
+            "en": "usually"
           },
           {
             "target": "patrimonio",
             "en": "assets"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u95",
+        "title": "Common words 2351–2375",
+        "subtitle": "The 2351–2375 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "materasso",
             "en": "mattress"
           },
           {
-            "target": "frigorifero",
-            "en": "refrigerator"
-          },
-          {
             "target": "vicinato",
             "en": "neighbourhood"
-          },
-          {
-            "target": "veterinario",
-            "en": "veterinarian"
           },
           {
             "target": "postazione",
@@ -11944,6 +10372,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "distributore",
             "en": "dispenser"
+          },
+          {
+            "target": "garantito",
+            "en": "guaranteed"
           },
           {
             "target": "talvolta",
@@ -11966,6 +10398,10 @@ export const sections: SectionBlueprint[] = [
             "en": "nun"
           },
           {
+            "target": "orlo",
+            "en": "edge"
+          },
+          {
             "target": "aborto",
             "en": "abortion"
           },
@@ -11974,12 +10410,12 @@ export const sections: SectionBlueprint[] = [
             "en": "frog"
           },
           {
-            "target": "infernale",
-            "en": "diabolical"
+            "target": "complotto",
+            "en": "plot"
           },
           {
-            "target": "autografo",
-            "en": "autograph"
+            "target": "infernale",
+            "en": "hellish"
           },
           {
             "target": "duello",
@@ -11990,50 +10426,28 @@ export const sections: SectionBlueprint[] = [
             "en": "province"
           },
           {
-            "target": "tragico",
-            "en": "tragic"
-          },
-          {
             "target": "Irlanda",
             "en": "Ireland"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u110",
-        "title": "Common words 2726–2750",
-        "subtitle": "The 2726–2750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "nazista",
-            "en": "Nazi"
           },
           {
-            "target": "nano",
-            "en": "midget"
+            "target": "ispezione",
+            "en": "inspection"
           },
           {
-            "target": "banale",
-            "en": "banal"
+            "target": "imminente",
+            "en": "imminent"
+          },
+          {
+            "target": "grido",
+            "en": "shout"
           },
           {
             "target": "rovescia",
             "en": "lapel"
           },
           {
-            "target": "industriale",
-            "en": "industrial"
-          },
-          {
             "target": "quattordici",
             "en": "fourteen"
-          },
-          {
-            "target": "bandito",
-            "en": "banned"
           },
           {
             "target": "anomalia",
@@ -12041,8 +10455,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fogna",
-            "en": "drain"
-          },
+            "en": "sewer"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u96",
+        "title": "Common words 2376–2400",
+        "subtitle": "The 2376–2400 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "costituzione",
             "en": "constitution"
@@ -12053,7 +10477,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "atrio",
-            "en": "atrium"
+            "en": "lobby"
           },
           {
             "target": "creativo",
@@ -12064,8 +10488,8 @@ export const sections: SectionBlueprint[] = [
             "en": "regularly"
           },
           {
-            "target": "deficiente",
-            "en": "inadequate"
+            "target": "accennato",
+            "en": "hinted"
           },
           {
             "target": "principalmente",
@@ -12092,34 +10516,8 @@ export const sections: SectionBlueprint[] = [
             "en": "washbasin"
           },
           {
-            "target": "precedenza",
-            "en": "priority"
-          },
-          {
             "target": "fontana",
             "en": "fountain"
-          },
-          {
-            "target": "documentario",
-            "en": "documentary"
-          },
-          {
-            "target": "anonimo",
-            "en": "anonymous"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u111",
-        "title": "Common words 2751–2775",
-        "subtitle": "The 2751–2775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "audace",
-            "en": "insolens"
           },
           {
             "target": "Napoli",
@@ -12127,23 +10525,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "periferia",
-            "en": "edge"
-          },
-          {
-            "target": "tirata",
-            "en": "tirade"
+            "en": "outskirts"
           },
           {
             "target": "montgomery",
             "en": "duffel coat"
-          },
-          {
-            "target": "abbigliamento",
-            "en": "clothes"
-          },
-          {
-            "target": "scientifico",
-            "en": "scientific"
           },
           {
             "target": "pecora",
@@ -12158,6 +10544,10 @@ export const sections: SectionBlueprint[] = [
             "en": "believable"
           },
           {
+            "target": "differente",
+            "en": "different"
+          },
+          {
             "target": "misero",
             "en": "poor"
           },
@@ -12166,12 +10556,8 @@ export const sections: SectionBlueprint[] = [
             "en": "involvement"
           },
           {
-            "target": "primario",
-            "en": "chief"
-          },
-          {
             "target": "offensivo",
-            "en": "abusive"
+            "en": "insulting"
           },
           {
             "target": "etica",
@@ -12179,19 +10565,21 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "banchetto",
-            "en": "banquet"
-          },
-          {
-            "target": "contesto",
-            "en": "background"
-          },
+            "en": "booth"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u97",
+        "title": "Common words 2401–2425",
+        "subtitle": "The 2401–2425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "fortezza",
             "en": "fortress"
-          },
-          {
-            "target": "dormitorio",
-            "en": "dorm"
           },
           {
             "target": "buffa",
@@ -12214,26 +10602,8 @@ export const sections: SectionBlueprint[] = [
             "en": "booty"
           },
           {
-            "target": "colla",
-            "en": "glue"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u112",
-        "title": "Common words 2776–2800",
-        "subtitle": "The 2776–2800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
-          {
             "target": "essenza",
-            "en": "being"
-          },
-          {
-            "target": "mutuo",
-            "en": "mutual"
+            "en": "essence"
           },
           {
             "target": "patrigno",
@@ -12244,24 +10614,12 @@ export const sections: SectionBlueprint[] = [
             "en": "buzz"
           },
           {
-            "target": "gallo",
-            "en": "cock"
-          },
-          {
-            "target": "logico",
-            "en": "obvious"
-          },
-          {
             "target": "appassionato",
-            "en": "buff"
+            "en": "impassioned"
           },
           {
             "target": "evacuazione",
             "en": "evacuation"
-          },
-          {
-            "target": "svedese",
-            "en": "Swede"
           },
           {
             "target": "farina",
@@ -12296,16 +10654,8 @@ export const sections: SectionBlueprint[] = [
             "en": "balcony"
           },
           {
-            "target": "sollevare",
-            "en": "allay"
-          },
-          {
             "target": "mazzo",
             "en": "bouquet"
-          },
-          {
-            "target": "capello",
-            "en": "hair"
           },
           {
             "target": "plotone",
@@ -12324,26 +10674,22 @@ export const sections: SectionBlueprint[] = [
             "en": "sausage"
           },
           {
-            "target": "superficiale",
-            "en": "superficial"
+            "target": "spavento",
+            "en": "fright"
           }
         ]
       },
       {
-        "id": "it-gen-u113",
-        "title": "Common words 2801–2825",
-        "subtitle": "The 2801–2825 most frequent words",
+        "id": "it-gen-u98",
+        "title": "Common words 2426–2450",
+        "subtitle": "The 2426–2450 most frequent words",
         "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "✍️",
+        "color": "#1CB0F6",
+        "icon": "💬",
         "vocab": [
           {
-            "target": "spavento",
-            "en": "fright"
-          },
-          {
             "target": "rapire",
-            "en": "captivate"
+            "en": "kidnap"
           },
           {
             "target": "circolare",
@@ -12358,12 +10704,8 @@ export const sections: SectionBlueprint[] = [
             "en": "fence"
           },
           {
-            "target": "ottimista",
-            "en": "optimistic"
-          },
-          {
             "target": "liberazione",
-            "en": "liberation"
+            "en": "release"
           },
           {
             "target": "camper",
@@ -12436,21 +10778,25 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "spionaggio",
             "en": "espionage"
+          },
+          {
+            "target": "interpretare",
+            "en": "interpret"
+          },
+          {
+            "target": "elettronica",
+            "en": "electronics"
           }
         ]
       },
       {
-        "id": "it-gen-u114",
-        "title": "Common words 2826–2850",
-        "subtitle": "The 2826–2850 most frequent words",
+        "id": "it-gen-u99",
+        "title": "Common words 2451–2475",
+        "subtitle": "The 2451–2475 most frequent words",
         "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🌍",
+        "color": "#CE82FF",
+        "icon": "🎓",
         "vocab": [
-          {
-            "target": "elettronica",
-            "en": "electronics"
-          },
           {
             "target": "servita",
             "en": "served"
@@ -12468,20 +10814,12 @@ export const sections: SectionBlueprint[] = [
             "en": "bizarre"
           },
           {
-            "target": "dama",
-            "en": "draughtboard"
-          },
-          {
-            "target": "turco",
-            "en": "Turkish"
+            "target": "pupazzo",
+            "en": "puppet"
           },
           {
             "target": "abbattuto",
-            "en": "dejected exhausted"
-          },
-          {
-            "target": "tabacco",
-            "en": "tobacco"
+            "en": "depressed"
           },
           {
             "target": "camino",
@@ -12496,32 +10834,32 @@ export const sections: SectionBlueprint[] = [
             "en": "George"
           },
           {
-            "target": "idraulico",
-            "en": "plumber"
-          },
-          {
             "target": "fedina",
             "en": "criminal record"
-          },
-          {
-            "target": "formare",
-            "en": "educate"
           },
           {
             "target": "sfilata",
             "en": "parade"
           },
           {
-            "target": "diviso",
-            "en": "divided"
+            "target": "formale",
+            "en": "formal"
           },
           {
             "target": "prescindere",
             "en": "disregard"
           },
           {
+            "target": "migliaio",
+            "en": "thousand"
+          },
+          {
             "target": "cece",
             "en": "garbanzo"
+          },
+          {
+            "target": "cartone",
+            "en": "punch"
           },
           {
             "target": "umiliante",
@@ -12546,17 +10884,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "inaugurazione",
             "en": "inauguration"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u115",
-        "title": "Common words 2851–2875",
-        "subtitle": "The 2851–2875 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "guanto",
             "en": "glove"
@@ -12566,16 +10894,22 @@ export const sections: SectionBlueprint[] = [
             "en": "distanced"
           },
           {
-            "target": "tifo",
-            "en": "enthusiasm"
-          },
-          {
             "target": "piantato",
             "en": "ditched"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u100",
+        "title": "Common words 2476–2500",
+        "subtitle": "The 2476–2500 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "⭐",
+        "vocab": [
           {
-            "target": "dorsale",
-            "en": "range"
+            "target": "orrendo",
+            "en": "hideous"
           },
           {
             "target": "vulcano",
@@ -12586,6 +10920,10 @@ export const sections: SectionBlueprint[] = [
             "en": "attic"
           },
           {
+            "target": "scusarsi",
+            "en": "apologize"
+          },
+          {
             "target": "abile",
             "en": "clever"
           },
@@ -12594,12 +10932,12 @@ export const sections: SectionBlueprint[] = [
             "en": "employment"
           },
           {
-            "target": "inappropriato",
-            "en": "inappropriate"
+            "target": "assemblea",
+            "en": "assembly"
           },
           {
-            "target": "guasto",
-            "en": "breakdown"
+            "target": "inappropriato",
+            "en": "inappropriate"
           },
           {
             "target": "pittore",
@@ -12610,20 +10948,8 @@ export const sections: SectionBlueprint[] = [
             "en": "exclude"
           },
           {
-            "target": "dimora",
-            "en": "residence"
-          },
-          {
-            "target": "stupidaggine",
-            "en": "nonsense"
-          },
-          {
-            "target": "testardo",
-            "en": "hardheaded"
-          },
-          {
             "target": "prevedere",
-            "en": "expect"
+            "en": "forecast"
           },
           {
             "target": "nuvola",
@@ -12646,38 +10972,28 @@ export const sections: SectionBlueprint[] = [
             "en": "transform"
           },
           {
-            "target": "cogliere",
-            "en": "grab"
-          },
-          {
             "target": "profeta",
             "en": "prophet"
           },
           {
+            "target": "sciroppo",
+            "en": "lean"
+          },
+          {
             "target": "facciale",
             "en": "facial"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u116",
-        "title": "Common words 2876–2900",
-        "subtitle": "The 2876–2900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "allergico",
             "en": "allergic"
           },
           {
             "target": "gravità",
-            "en": "gravitation"
+            "en": "gravity"
           },
           {
-            "target": "annunciare",
-            "en": "post"
+            "target": "pellicola",
+            "en": "film"
           },
           {
             "target": "contenere",
@@ -12690,14 +11006,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "capolavoro",
             "en": "masterpiece"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u101",
+        "title": "Common words 2501–2525",
+        "subtitle": "The 2501–2525 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "pubblicare",
             "en": "publish"
           },
           {
+            "target": "scenario",
+            "en": "backdrop"
+          },
+          {
             "target": "velo",
-            "en": "voile"
+            "en": "trace"
           },
           {
             "target": "ambizione",
@@ -12708,8 +11038,8 @@ export const sections: SectionBlueprint[] = [
             "en": "cradle"
           },
           {
-            "target": "lucido",
-            "en": "bright"
+            "target": "modesto",
+            "en": "decent"
           },
           {
             "target": "teletrasporto",
@@ -12725,7 +11055,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "conquista",
-            "en": "achievement"
+            "en": "capture"
           },
           {
             "target": "chiodo",
@@ -12740,16 +11070,12 @@ export const sections: SectionBlueprint[] = [
             "en": "luggage"
           },
           {
-            "target": "giudicato",
-            "en": "judgment"
-          },
-          {
             "target": "profezia",
             "en": "prophecy"
           },
           {
-            "target": "formato",
-            "en": "format"
+            "target": "dubitare",
+            "en": "doubt"
           },
           {
             "target": "Baltimora",
@@ -12766,20 +11092,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "cupola",
             "en": "dome"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u117",
-        "title": "Common words 2901–2925",
-        "subtitle": "The 2901–2925 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "distinguere",
             "en": "distinguish"
+          },
+          {
+            "target": "sostituito",
+            "en": "beneficiary"
           },
           {
             "target": "analista",
@@ -12796,7 +11116,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "guancia",
             "en": "cheek"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u102",
+        "title": "Common words 2526–2550",
+        "subtitle": "The 2526–2550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "tonno",
             "en": "tuna"
@@ -12810,12 +11140,20 @@ export const sections: SectionBlueprint[] = [
             "en": "blackmail"
           },
           {
+            "target": "pratico",
+            "en": "experienced"
+          },
+          {
             "target": "vialetto",
             "en": "lane"
           },
           {
             "target": "rasoio",
             "en": "razor"
+          },
+          {
+            "target": "lavaggio",
+            "en": "cleaning"
           },
           {
             "target": "equipaggiamento",
@@ -12830,6 +11168,10 @@ export const sections: SectionBlueprint[] = [
             "en": "serum"
           },
           {
+            "target": "identico",
+            "en": "identical"
+          },
+          {
             "target": "donare",
             "en": "donate"
           },
@@ -12838,8 +11180,12 @@ export const sections: SectionBlueprint[] = [
             "en": "Venice"
           },
           {
+            "target": "rito",
+            "en": "rite"
+          },
+          {
             "target": "avanguardia",
-            "en": "avant-garde"
+            "en": "vanguard"
           },
           {
             "target": "coprifuoco",
@@ -12851,19 +11197,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "marcire",
-            "en": "fester"
+            "en": "rot"
           },
           {
             "target": "inventare",
-            "en": "devise"
+            "en": "invent"
           },
           {
             "target": "ciotola",
             "en": "bowl"
-          },
-          {
-            "target": "tromba",
-            "en": "well"
           },
           {
             "target": "gomito",
@@ -12875,21 +11217,29 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "legittimo",
-            "en": "justifiable"
+            "en": "legitimate"
+          },
+          {
+            "target": "pelliccia",
+            "en": "fur"
+          },
+          {
+            "target": "Grecia",
+            "en": "Greece"
           }
         ]
       },
       {
-        "id": "it-gen-u118",
-        "title": "Common words 2926–2950",
-        "subtitle": "The 2926–2950 most frequent words",
+        "id": "it-gen-u103",
+        "title": "Common words 2551–2575",
+        "subtitle": "The 2551–2575 most frequent words",
         "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "💬",
+        "color": "#FFC800",
+        "icon": "✍️",
         "vocab": [
           {
-            "target": "Grecia",
-            "en": "Greece"
+            "target": "insulto",
+            "en": "insult"
           },
           {
             "target": "patata",
@@ -12897,15 +11247,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "tentazione",
-            "en": "enticement"
-          },
-          {
-            "target": "religioso",
-            "en": "religious"
+            "en": "temptation"
           },
           {
             "target": "autostima",
             "en": "self-esteem"
+          },
+          {
+            "target": "resoconto",
+            "en": "account"
           },
           {
             "target": "accusare",
@@ -12914,10 +11264,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "lunghezza",
             "en": "length"
-          },
-          {
-            "target": "inaccettabile",
-            "en": "intolerable"
           },
           {
             "target": "binari",
@@ -12944,24 +11290,20 @@ export const sections: SectionBlueprint[] = [
             "en": "arbiter"
           },
           {
-            "target": "britannico",
-            "en": "British"
-          },
-          {
             "target": "estivo",
             "en": "summery"
           },
           {
-            "target": "rivale",
-            "en": "competing"
-          },
-          {
-            "target": "fuso",
-            "en": "fused"
+            "target": "robaccia",
+            "en": "junk"
           },
           {
             "target": "elettricità",
             "en": "electricity"
+          },
+          {
+            "target": "ictus",
+            "en": "stroke"
           },
           {
             "target": "maratona",
@@ -12986,17 +11328,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pittura",
             "en": "painting"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u119",
-        "title": "Common words 2951–2975",
-        "subtitle": "The 2951–2975 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "dirigente",
             "en": "leading"
@@ -13004,7 +11336,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "battaglione",
             "en": "battalion"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u104",
+        "title": "Common words 2576–2600",
+        "subtitle": "The 2576–2600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "incrociato",
             "en": "crossed"
@@ -13026,12 +11368,8 @@ export const sections: SectionBlueprint[] = [
             "en": "publicly"
           },
           {
-            "target": "continente",
-            "en": "continent"
-          },
-          {
             "target": "labirinto",
-            "en": "labyrinth"
+            "en": "Labyrinth"
           },
           {
             "target": "traghetto",
@@ -13046,16 +11384,16 @@ export const sections: SectionBlueprint[] = [
             "en": "investigated"
           },
           {
+            "target": "esercitazione",
+            "en": "drill"
+          },
+          {
             "target": "giurisdizione",
             "en": "jurisdiction"
           },
           {
             "target": "riprendersi",
             "en": "compose"
-          },
-          {
-            "target": "sgradevole",
-            "en": "disagreeable"
           },
           {
             "target": "facoltà",
@@ -13070,16 +11408,16 @@ export const sections: SectionBlueprint[] = [
             "en": "shell"
           },
           {
-            "target": "ignoto",
-            "en": "unknown"
-          },
-          {
             "target": "osservato",
             "en": "observed"
           },
           {
             "target": "convento",
             "en": "monastery"
+          },
+          {
+            "target": "formidabile",
+            "en": "tremendous"
           },
           {
             "target": "barbiere",
@@ -13090,30 +11428,8 @@ export const sections: SectionBlueprint[] = [
             "en": "clarity"
           },
           {
-            "target": "intestino",
-            "en": "intestine"
-          },
-          {
-            "target": "coreano",
-            "en": "Korean"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u120",
-        "title": "Common words 2976–3000",
-        "subtitle": "The 2976–3000 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "⭐",
-        "vocab": [
-          {
             "target": "calo",
             "en": "settlement"
-          },
-          {
-            "target": "sfortunato",
-            "en": "luckless"
           },
           {
             "target": "sonda",
@@ -13130,22 +11446,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Francesca",
             "en": "Frances"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u105",
+        "title": "Common words 2601–2625",
+        "subtitle": "The 2601–2625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "nodo",
             "en": "bond"
           },
           {
             "target": "utero",
-            "en": "metra"
+            "en": "womb"
           },
           {
             "target": "astuto",
-            "en": "astute"
+            "en": "cunning"
           },
           {
             "target": "comunale",
-            "en": "civic"
+            "en": "municipal"
           },
           {
             "target": "pentola",
@@ -13154,6 +11480,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Giura",
             "en": "Jura"
+          },
+          {
+            "target": "avanzato",
+            "en": "advanced"
           },
           {
             "target": "cartolina",
@@ -13172,16 +11502,8 @@ export const sections: SectionBlueprint[] = [
             "en": "twenty-five"
           },
           {
-            "target": "assai",
-            "en": "rather"
-          },
-          {
             "target": "localizzare",
-            "en": "localize"
-          },
-          {
-            "target": "ape",
-            "en": "bee"
+            "en": "locate"
           },
           {
             "target": "biasimo",
@@ -13190,10 +11512,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "foglia",
             "en": "leaf"
-          },
-          {
-            "target": "corsia",
-            "en": "aisle"
           },
           {
             "target": "accendino",
@@ -13206,17 +11524,11 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "organo",
             "en": "organ"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u121",
-        "title": "Common words 3001–3025",
-        "subtitle": "The 3001–3025 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "📚",
-        "vocab": [
+          },
+          {
+            "target": "cimice",
+            "en": "bug"
+          },
           {
             "target": "arrendersi",
             "en": "capitulate"
@@ -13242,20 +11554,22 @@ export const sections: SectionBlueprint[] = [
             "en": "abdomen"
           },
           {
-            "target": "detenzione",
-            "en": "confinement"
-          },
-          {
             "target": "manovra",
             "en": "handling"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u106",
+        "title": "Common words 2626–2650",
+        "subtitle": "The 2626–2650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "scintilla",
             "en": "spark"
-          },
-          {
-            "target": "truffatore",
-            "en": "cheater"
           },
           {
             "target": "granchio",
@@ -13270,8 +11584,16 @@ export const sections: SectionBlueprint[] = [
             "en": "drink"
           },
           {
+            "target": "finocchio",
+            "en": "gay"
+          },
+          {
             "target": "celibato",
             "en": "celibacy"
+          },
+          {
+            "target": "possedere",
+            "en": "own"
           },
           {
             "target": "maggiordomo",
@@ -13279,19 +11601,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "mascalzone",
-            "en": "crook"
+            "en": "scoundrel"
           },
           {
             "target": "istruttore",
             "en": "instructor"
           },
           {
-            "target": "annunciato",
-            "en": "foretold"
+            "target": "congelato",
+            "en": "frozen"
           },
           {
-            "target": "Venere",
-            "en": "Venus"
+            "target": "annunciato",
+            "en": "foretold"
           },
           {
             "target": "mozione",
@@ -13302,12 +11624,12 @@ export const sections: SectionBlueprint[] = [
             "en": "echo"
           },
           {
-            "target": "tatto",
-            "en": "tact"
-          },
-          {
             "target": "vizio",
             "en": "vice"
+          },
+          {
+            "target": "celebrità",
+            "en": "celebrity"
           },
           {
             "target": "recinzione",
@@ -13316,17 +11638,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "svenire",
             "en": "faint"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u122",
-        "title": "Common words 3026–3050",
-        "subtitle": "The 3026–3050 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "bacchetta",
             "en": "rod"
@@ -13341,7 +11653,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "scatenato",
-            "en": "unbridled"
+            "en": "unrestrained"
           },
           {
             "target": "gelatina",
@@ -13354,7 +11666,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pompiere",
             "en": "firefighter"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u107",
+        "title": "Common words 2651–2675",
+        "subtitle": "The 2651–2675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "maledettamente",
             "en": "accursedly"
@@ -13384,12 +11706,16 @@ export const sections: SectionBlueprint[] = [
             "en": "decree"
           },
           {
+            "target": "teatrale",
+            "en": "theatrical"
+          },
+          {
             "target": "armonia",
             "en": "melody"
           },
           {
-            "target": "preliminare",
-            "en": "provisional"
+            "target": "eccessivo",
+            "en": "excessive"
           },
           {
             "target": "conservare",
@@ -13397,11 +11723,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "distribuzione",
-            "en": "apportionment"
-          },
-          {
-            "target": "omosessuale",
-            "en": "homosexual"
+            "en": "distribution"
           },
           {
             "target": "boccone",
@@ -13417,7 +11739,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "macello",
-            "en": "abattoir"
+            "en": "shambles"
           },
           {
             "target": "Giacomo",
@@ -13426,17 +11748,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "urina",
             "en": "urine"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u123",
-        "title": "Common words 3051–3075",
-        "subtitle": "The 3051–3075 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "indicato",
             "en": "fit"
@@ -13454,17 +11766,27 @@ export const sections: SectionBlueprint[] = [
             "en": "jewel"
           },
           {
-            "target": "troupe",
-            "en": "crew"
-          },
-          {
             "target": "cotone",
             "en": "cotton"
           },
           {
-            "target": "interiore",
-            "en": "inner"
+            "target": "trasmettere",
+            "en": "forward"
           },
+          {
+            "target": "interiore",
+            "en": "interior"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u108",
+        "title": "Common words 2676–2700",
+        "subtitle": "The 2676–2700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "rabbino",
             "en": "rabbi"
@@ -13487,31 +11809,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fato",
-            "en": "destiny"
-          },
-          {
-            "target": "misericordia",
-            "en": "clemency"
+            "en": "doom"
           },
           {
             "target": "aglio",
             "en": "garlic"
           },
           {
-            "target": "agitare",
-            "en": "excite"
-          },
-          {
-            "target": "vocale",
-            "en": "vocal"
-          },
-          {
             "target": "stupratore",
             "en": "rapist"
-          },
-          {
-            "target": "ignorante",
-            "en": "ignorant"
           },
           {
             "target": "puntuale",
@@ -13534,34 +11840,24 @@ export const sections: SectionBlueprint[] = [
             "en": "carbon"
           },
           {
+            "target": "prudenza",
+            "en": "caution"
+          },
+          {
             "target": "puzzolente",
             "en": "smelly"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u124",
-        "title": "Common words 3076–3100",
-        "subtitle": "The 3076–3100 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "abbracciare",
             "en": "embrace"
           },
           {
             "target": "tutore",
-            "en": "brace"
+            "en": "guardian"
           },
           {
             "target": "giudiziario",
-            "en": "judiciary"
-          },
-          {
-            "target": "alleato",
-            "en": "allied"
+            "en": "judicial"
           },
           {
             "target": "pila",
@@ -13589,8 +11885,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "emendamento",
-            "en": "alteration"
-          },
+            "en": "amendment"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u109",
+        "title": "Common words 2701–2725",
+        "subtitle": "The 2701–2725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "antibiotici",
             "en": "antibiotic"
@@ -13613,7 +11919,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "scadente",
-            "en": "inferior inferior"
+            "en": "shoddy"
           },
           {
             "target": "corvo",
@@ -13633,7 +11939,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sportiva",
-            "en": "sportsperson"
+            "en": "sporty"
           },
           {
             "target": "volano",
@@ -13641,33 +11947,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "intuito",
-            "en": "insightfulness"
+            "en": "intuition"
           },
           {
             "target": "imprevedibile",
             "en": "unforeseeable"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u125",
-        "title": "Common words 3101–3125",
-        "subtitle": "The 3101–3125 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "astronauta",
             "en": "astronaut"
           },
           {
-            "target": "messaggero",
-            "en": "harbinger"
-          },
-          {
             "target": "accompagnatore",
-            "en": "accompanist"
+            "en": "attendant"
           },
           {
             "target": "inventario",
@@ -13682,6 +11974,10 @@ export const sections: SectionBlueprint[] = [
             "en": "connect"
           },
           {
+            "target": "spietato",
+            "en": "ruthless"
+          },
+          {
             "target": "presidenza",
             "en": "presidency"
           },
@@ -13694,21 +11990,23 @@ export const sections: SectionBlueprint[] = [
             "en": "liqueur"
           },
           {
-            "target": "Giuda",
-            "en": "traitor"
-          },
-          {
             "target": "Giulia",
             "en": "Julia"
           },
           {
             "target": "umiliazione",
             "en": "humiliation"
-          },
-          {
-            "target": "sostenuto",
-            "en": "supported"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u110",
+        "title": "Common words 2726–2750",
+        "subtitle": "The 2726–2750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "marchese",
             "en": "marquess"
@@ -13719,7 +12017,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "trasformazione",
-            "en": "modification"
+            "en": "transformation"
           },
           {
             "target": "tossicologico",
@@ -13728,6 +12026,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pronuncia",
             "en": "judgement"
+          },
+          {
+            "target": "specialità",
+            "en": "expert"
           },
           {
             "target": "postino",
@@ -13754,42 +12056,20 @@ export const sections: SectionBlueprint[] = [
             "en": "lemonade"
           },
           {
-            "target": "sbornia",
-            "en": "bendere"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u126",
-        "title": "Common words 3126–3150",
-        "subtitle": "The 3126–3150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
-          {
             "target": "modificare",
-            "en": "alter"
+            "en": "modify"
           },
           {
             "target": "sequestro",
             "en": "attachment"
           },
           {
-            "target": "forzato",
-            "en": "arbitrary"
-          },
-          {
             "target": "ulteriore",
-            "en": "farther"
+            "en": "further"
           },
           {
             "target": "limitato",
             "en": "limited"
-          },
-          {
-            "target": "amaro",
-            "en": "bitter"
           },
           {
             "target": "stressante",
@@ -13797,7 +12077,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "partorire",
-            "en": "deliver"
+            "en": "give birth"
           },
           {
             "target": "risarcimento",
@@ -13826,18 +12106,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "ciglio",
             "en": "eyelash"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u111",
+        "title": "Common words 2751–2775",
+        "subtitle": "The 2751–2775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "scolastica",
             "en": "Scholasticism"
           },
           {
             "target": "buffone",
-            "en": "jester"
+            "en": "buffoon"
           },
           {
-            "target": "cappuccio",
-            "en": "cap"
+            "target": "selezione",
+            "en": "picking"
           },
           {
             "target": "dinamite",
@@ -13852,8 +12142,12 @@ export const sections: SectionBlueprint[] = [
             "en": "centre"
           },
           {
+            "target": "immenso",
+            "en": "vast"
+          },
+          {
             "target": "picco",
-            "en": "gaff"
+            "en": "peak"
           },
           {
             "target": "affido",
@@ -13861,33 +12155,27 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "spuntino",
-            "en": "bite"
+            "en": "snack"
           },
           {
             "target": "ribellione",
             "en": "rebellion"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u127",
-        "title": "Common words 3151–3175",
-        "subtitle": "The 3151–3175 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "budino",
             "en": "pudding"
           },
           {
-            "target": "scia",
-            "en": "wake"
+            "target": "ritenuto",
+            "en": "cautious"
           },
           {
             "target": "bussola",
             "en": "compass"
+          },
+          {
+            "target": "frammento",
+            "en": "chip"
           },
           {
             "target": "decollo",
@@ -13895,19 +12183,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "striscia",
-            "en": "slip"
+            "en": "strip"
           },
           {
             "target": "sanguinare",
             "en": "bleed"
-          },
-          {
-            "target": "operatore",
-            "en": "driver"
-          },
-          {
-            "target": "muto",
-            "en": "mute"
           },
           {
             "target": "eccesso",
@@ -13922,44 +12202,38 @@ export const sections: SectionBlueprint[] = [
             "en": "abdominal"
           },
           {
-            "target": "allontanarsi",
-            "en": "distance"
-          },
-          {
             "target": "simulazione",
             "en": "simulation"
           },
           {
-            "target": "scozzese",
-            "en": "Scottish"
-          },
-          {
-            "target": "condizionale",
-            "en": "conditional"
-          },
-          {
             "target": "onestà",
-            "en": "decency"
+            "en": "honesty"
           },
           {
             "target": "impostore",
-            "en": "fake"
+            "en": "impostor"
           },
           {
             "target": "ricostruzione",
             "en": "reconstruction"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u112",
+        "title": "Common words 2776–2800",
+        "subtitle": "The 2776–2800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "pomodoro",
             "en": "tomato"
           },
           {
-            "target": "trafficante",
-            "en": "merchant"
-          },
-          {
             "target": "individuare",
-            "en": "characterize"
+            "en": "recognize"
           },
           {
             "target": "matricola",
@@ -13975,18 +12249,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sportello",
-            "en": "counter"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u128",
-        "title": "Common words 3176–3200",
-        "subtitle": "The 3176–3200 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+            "en": "door"
+          },
           {
             "target": "rima",
             "en": "rhyme"
@@ -14004,20 +12268,16 @@ export const sections: SectionBlueprint[] = [
             "en": "revelation"
           },
           {
-            "target": "sconvolgente",
-            "en": "disturbing"
-          },
-          {
-            "target": "canaglia",
-            "en": "cheat"
+            "target": "scivolare",
+            "en": "slip"
           },
           {
             "target": "promettente",
             "en": "promising"
           },
           {
-            "target": "esecutivo",
-            "en": "feasible"
+            "target": "strambo",
+            "en": "weird"
           },
           {
             "target": "atteso",
@@ -14044,16 +12304,12 @@ export const sections: SectionBlueprint[] = [
             "en": "in vain"
           },
           {
-            "target": "lieve",
-            "en": "soft"
-          },
-          {
             "target": "sacerdote",
             "en": "priest"
           },
           {
             "target": "parassita",
-            "en": "parasite"
+            "en": "parasitic"
           },
           {
             "target": "muscolo",
@@ -14064,16 +12320,26 @@ export const sections: SectionBlueprint[] = [
             "en": "chase"
           },
           {
-            "target": "rimpianto",
-            "en": "regret"
+            "target": "diffuso",
+            "en": "widespread"
           },
           {
             "target": "fedeltà",
-            "en": "accuracy"
-          },
+            "en": "allegiance"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u113",
+        "title": "Common words 2801–2825",
+        "subtitle": "The 2801–2825 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "barbone",
-            "en": "hobo"
+            "en": "tramp"
           },
           {
             "target": "giustificare",
@@ -14086,20 +12352,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "sicario",
             "en": "hired assassin"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u129",
-        "title": "Common words 3201–3225",
-        "subtitle": "The 3201–3225 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "ballerino",
-            "en": "dancing"
+            "en": "dancer"
           },
           {
             "target": "obbedire",
@@ -14130,6 +12386,14 @@ export const sections: SectionBlueprint[] = [
             "en": "rash"
           },
           {
+            "target": "governare",
+            "en": "govern"
+          },
+          {
+            "target": "arena",
+            "en": "sand"
+          },
+          {
             "target": "reattore",
             "en": "reactor"
           },
@@ -14146,8 +12410,16 @@ export const sections: SectionBlueprint[] = [
             "en": "psychological"
           },
           {
+            "target": "sfogo",
+            "en": "vent"
+          },
+          {
+            "target": "esausto",
+            "en": "dead"
+          },
+          {
             "target": "viscido",
-            "en": "oily"
+            "en": "slimy"
           },
           {
             "target": "genetico",
@@ -14163,8 +12435,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "compilare",
-            "en": "compile"
-          },
+            "en": "fill"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u114",
+        "title": "Common words 2826–2850",
+        "subtitle": "The 2826–2850 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "commovente",
             "en": "touching"
@@ -14178,16 +12460,20 @@ export const sections: SectionBlueprint[] = [
             "en": "claw"
           },
           {
+            "target": "vivace",
+            "en": "lively"
+          },
+          {
+            "target": "guinzaglio",
+            "en": "leash"
+          },
+          {
             "target": "tendenza",
             "en": "leaning"
           },
           {
             "target": "orizzonte",
-            "en": "future"
-          },
-          {
-            "target": "adottare",
-            "en": "adopt"
+            "en": "horizon"
           },
           {
             "target": "virtù",
@@ -14196,17 +12482,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "cascata",
             "en": "waterfall"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u130",
-        "title": "Common words 3226–3250",
-        "subtitle": "The 3226–3250 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "locanda",
             "en": "inn"
@@ -14217,11 +12493,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "recluta",
-            "en": "conscript"
-          },
-          {
-            "target": "freezer",
-            "en": "deep-freezer"
+            "en": "rookie"
           },
           {
             "target": "minorenne",
@@ -14232,28 +12504,16 @@ export const sections: SectionBlueprint[] = [
             "en": "hollowed"
           },
           {
-            "target": "tronco",
-            "en": "section"
-          },
-          {
-            "target": "acceleratore",
-            "en": "accelerator"
-          },
-          {
             "target": "mentalmente",
             "en": "mentally"
           },
           {
             "target": "stallone",
-            "en": "stud"
+            "en": "stallion"
           },
           {
             "target": "sub",
             "en": "diver"
-          },
-          {
-            "target": "scenata",
-            "en": "quarrel"
           },
           {
             "target": "incisione",
@@ -14272,28 +12532,38 @@ export const sections: SectionBlueprint[] = [
             "en": "praise"
           },
           {
-            "target": "alias",
-            "en": "AKA"
-          },
-          {
             "target": "bisturi",
             "en": "scalpel"
           },
           {
             "target": "sovrintendente",
-            "en": "overseer"
+            "en": "superintendent"
           },
           {
-            "target": "diffondere",
-            "en": "diffuse"
+            "target": "matrimoniale",
+            "en": "matrimonial"
           },
           {
             "target": "scansione",
             "en": "scanning"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u115",
+        "title": "Common words 2851–2875",
+        "subtitle": "The 2851–2875 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "serra",
             "en": "greenhouse"
+          },
+          {
+            "target": "telefonico",
+            "en": "telephonic"
           },
           {
             "target": "reclamo",
@@ -14306,24 +12576,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "napoleone",
             "en": "napoleon"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u131",
-        "title": "Common words 3251–3275",
-        "subtitle": "The 3251–3275 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "soia",
-            "en": "soya"
+            "en": "soybean"
           },
           {
             "target": "schiacciato",
-            "en": "dented"
+            "en": "flattened"
           },
           {
             "target": "gemello",
@@ -14351,7 +12611,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "strato",
-            "en": "stratum"
+            "en": "layer"
           },
           {
             "target": "pargolo",
@@ -14360,6 +12620,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "combattente",
             "en": "combatant"
+          },
+          {
+            "target": "bilancio",
+            "en": "appraisal"
           },
           {
             "target": "pneumatici",
@@ -14371,36 +12635,38 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "gigantesco",
-            "en": "colossal"
+            "en": "gigantic"
           },
           {
-            "target": "triplo",
-            "en": "treble"
+            "target": "universale",
+            "en": "universal"
           },
           {
             "target": "apertamente",
-            "en": "frankly"
-          },
-          {
-            "target": "connesso",
-            "en": "associated"
+            "en": "openly"
           },
           {
             "target": "polmone",
             "en": "lung"
           },
           {
-            "target": "console",
-            "en": "mixing"
-          },
-          {
-            "target": "stagno",
-            "en": "tin"
+            "target": "feroce",
+            "en": "savage"
           },
           {
             "target": "evasione",
             "en": "breakout"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u116",
+        "title": "Common words 2876–2900",
+        "subtitle": "The 2876–2900 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "funzionario",
             "en": "functionary"
@@ -14416,48 +12682,42 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "traiettoria",
             "en": "trajectory"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u132",
-        "title": "Common words 3276–3300",
-        "subtitle": "The 3276–3300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
+          },
+          {
+            "target": "motivazione",
+            "en": "motive"
+          },
           {
             "target": "pozione",
             "en": "potion"
           },
           {
             "target": "cruciale",
-            "en": "critical"
+            "en": "crucial"
+          },
+          {
+            "target": "caramella",
+            "en": "sweet"
           },
           {
             "target": "confidenziale",
             "en": "classified"
           },
           {
-            "target": "proporre",
-            "en": "indicate"
-          },
-          {
-            "target": "prototipo",
-            "en": "epitome"
+            "target": "desolato",
+            "en": "desolate"
           },
           {
             "target": "tuono",
             "en": "thunder"
           },
           {
-            "target": "informatico",
-            "en": "computer scientist"
+            "target": "aiutante",
+            "en": "helper"
           },
           {
             "target": "scheletro",
-            "en": "skeleton"
+            "en": "frame"
           },
           {
             "target": "specifica",
@@ -14472,10 +12732,6 @@ export const sections: SectionBlueprint[] = [
             "en": "bonnet"
           },
           {
-            "target": "mancante",
-            "en": "lacking"
-          },
-          {
             "target": "respirazione",
             "en": "respiration"
           },
@@ -14485,11 +12741,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fondamentalmente",
-            "en": "basically"
+            "en": "fundamentally"
           },
           {
             "target": "trionfo",
-            "en": "jubilation"
+            "en": "triumph"
+          },
+          {
+            "target": "tormento",
+            "en": "agony"
           },
           {
             "target": "frustrante",
@@ -14500,17 +12760,23 @@ export const sections: SectionBlueprint[] = [
             "en": "gulf"
           },
           {
-            "target": "manipolare",
-            "en": "handle"
-          },
-          {
             "target": "dottorato",
             "en": "doctorate"
           },
           {
             "target": "precauzione",
-            "en": "carefulness"
-          },
+            "en": "prudence"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u117",
+        "title": "Common words 2901–2925",
+        "subtitle": "The 2901–2925 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "effrazione",
             "en": "burglary"
@@ -14526,40 +12792,22 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "aragosta",
             "en": "lobster"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u133",
-        "title": "Common words 3301–3325",
-        "subtitle": "The 3301–3325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
+          },
+          {
+            "target": "avviare",
+            "en": "start"
+          },
           {
             "target": "vago",
             "en": "vague"
-          },
-          {
-            "target": "palcoscenico",
-            "en": "performing"
           },
           {
             "target": "brodo",
             "en": "broth"
           },
           {
-            "target": "presuntuoso",
-            "en": "conceited"
-          },
-          {
             "target": "bidone",
             "en": "drum"
-          },
-          {
-            "target": "camminata",
-            "en": "pace"
           },
           {
             "target": "marino",
@@ -14572,6 +12820,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "accelerare",
             "en": "accelerate"
+          },
+          {
+            "target": "lavoratore",
+            "en": "working"
           },
           {
             "target": "gattino",
@@ -14590,12 +12842,24 @@ export const sections: SectionBlueprint[] = [
             "en": "journey"
           },
           {
+            "target": "innocuo",
+            "en": "innocuous"
+          },
+          {
+            "target": "nomina",
+            "en": "appointment"
+          },
+          {
             "target": "camice",
             "en": "surplice"
           },
           {
             "target": "rivivere",
-            "en": "live again"
+            "en": "experience again"
+          },
+          {
+            "target": "visibile",
+            "en": "visible"
           },
           {
             "target": "forense",
@@ -14610,12 +12874,26 @@ export const sections: SectionBlueprint[] = [
             "en": "awareness"
           },
           {
+            "target": "imbarazzato",
+            "en": "awkward"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u118",
+        "title": "Common words 2926–2950",
+        "subtitle": "The 2926–2950 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "💬",
+        "vocab": [
+          {
             "target": "perquisire",
             "en": "rummage"
           },
           {
             "target": "calcolo",
-            "en": "Stein"
+            "en": "calculation"
           },
           {
             "target": "sessanta",
@@ -14636,17 +12914,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "esaurimento",
             "en": "exhaustion"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u134",
-        "title": "Common words 3326–3350",
-        "subtitle": "The 3326–3350 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "coscia",
             "en": "thigh"
@@ -14658,6 +12926,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "affermativo",
             "en": "affirmative"
+          },
+          {
+            "target": "orientamento",
+            "en": "orientation"
           },
           {
             "target": "ripostiglio",
@@ -14676,12 +12948,12 @@ export const sections: SectionBlueprint[] = [
             "en": "supreme"
           },
           {
-            "target": "alcolizzato",
-            "en": "alcoholic"
-          },
-          {
             "target": "illuminazione",
             "en": "illumination"
+          },
+          {
+            "target": "impotente",
+            "en": "impotent"
           },
           {
             "target": "ottanta",
@@ -14689,7 +12961,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "macchiato",
-            "en": "dirtied"
+            "en": "spotted"
+          },
+          {
+            "target": "approfittare",
+            "en": "exploit"
           },
           {
             "target": "Eduardo",
@@ -14704,24 +12980,26 @@ export const sections: SectionBlueprint[] = [
             "en": "blurred"
           },
           {
-            "target": "crepa",
-            "en": "chink"
+            "target": "dotato",
+            "en": "gifted"
           },
           {
             "target": "severo",
-            "en": "strict"
-          },
-          {
-            "target": "novellino",
-            "en": "inexperienced"
-          },
+            "en": "severe"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u119",
+        "title": "Common words 2951–2975",
+        "subtitle": "The 2951–2975 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "volontariato",
             "en": "volunteering"
-          },
-          {
-            "target": "balia",
-            "en": "mercy"
           },
           {
             "target": "filmare",
@@ -14744,30 +13022,12 @@ export const sections: SectionBlueprint[] = [
             "en": "improvement"
           },
           {
-            "target": "cautela",
-            "en": "care wariness"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u135",
-        "title": "Common words 3351–3375",
-        "subtitle": "The 3351–3375 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
-        "vocab": [
-          {
             "target": "inaspettato",
-            "en": "sudden"
+            "en": "unexpected"
           },
           {
             "target": "polizza",
-            "en": "insurance"
-          },
-          {
-            "target": "cappuccino",
-            "en": "Capuchin"
+            "en": "policy"
           },
           {
             "target": "diarrea",
@@ -14786,28 +13046,12 @@ export const sections: SectionBlueprint[] = [
             "en": "impressed"
           },
           {
-            "target": "qualificato",
-            "en": "authoritative"
-          },
-          {
-            "target": "fondatore",
-            "en": "founder"
-          },
-          {
-            "target": "rapitore",
-            "en": "abductor"
+            "target": "presunto",
+            "en": "alleged"
           },
           {
             "target": "casalinga",
             "en": "housewife"
-          },
-          {
-            "target": "affittare",
-            "en": "rent"
-          },
-          {
-            "target": "spaccare",
-            "en": "chop"
           },
           {
             "target": "rifornimento",
@@ -14815,7 +13059,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "accogliente",
-            "en": "comfortable"
+            "en": "cosy"
           },
           {
             "target": "accoglienza",
@@ -14826,20 +13070,8 @@ export const sections: SectionBlueprint[] = [
             "en": "dramatic"
           },
           {
-            "target": "concorrente",
-            "en": "adversary"
-          },
-          {
-            "target": "infilare",
-            "en": "insert"
-          },
-          {
             "target": "matrigna",
             "en": "stepmother"
-          },
-          {
-            "target": "pentito",
-            "en": "compunctious"
           },
           {
             "target": "spogliatoio",
@@ -14850,23 +13082,13 @@ export const sections: SectionBlueprint[] = [
             "en": "frigate"
           },
           {
-            "target": "imitazione",
-            "en": "copying"
+            "target": "pizzico",
+            "en": "pinch"
           },
           {
             "target": "arca",
             "en": "sarcophagus"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u136",
-        "title": "Common words 3376–3400",
-        "subtitle": "The 3376–3400 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "apprendista",
             "en": "apprentice"
@@ -14874,7 +13096,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "volontaria",
             "en": "voluntary"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u120",
+        "title": "Common words 2976–3000",
+        "subtitle": "The 2976–3000 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "detonatore",
             "en": "trigger"
@@ -14882,10 +13114,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "gradito",
             "en": "relished"
-          },
-          {
-            "target": "ventre",
-            "en": "womb"
           },
           {
             "target": "Mercurio",
@@ -14900,20 +13128,12 @@ export const sections: SectionBlueprint[] = [
             "en": "ignorance"
           },
           {
-            "target": "fornitore",
-            "en": "supplier"
-          },
-          {
             "target": "inciso",
             "en": "engraved"
           },
           {
             "target": "segretamente",
             "en": "secretly"
-          },
-          {
-            "target": "borghese",
-            "en": "conservative"
           },
           {
             "target": "plausibile",
@@ -14925,15 +13145,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "divieto",
-            "en": "prohibition"
-          },
-          {
-            "target": "riservatezza",
-            "en": "privacy"
-          },
-          {
-            "target": "sovrano",
-            "en": "sovereign"
+            "en": "ban"
           },
           {
             "target": "magistrato",
@@ -14942,14 +13154,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "ONU",
             "en": "United Nations"
-          },
-          {
-            "target": "carogna",
-            "en": "rascal"
-          },
-          {
-            "target": "concreto",
-            "en": "concrete"
           },
           {
             "target": "protettore",
@@ -14966,24 +13170,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "compatibile",
             "en": "compatible"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u137",
-        "title": "Common words 3401–3425",
-        "subtitle": "The 3401–3425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "confezione",
             "en": "packet"
           },
           {
-            "target": "olandese",
-            "en": "Dutch"
+            "target": "forzare",
+            "en": "force"
           },
           {
             "target": "temporaneamente",
@@ -15010,13 +13204,19 @@ export const sections: SectionBlueprint[] = [
             "en": "symptom"
           },
           {
-            "target": "ambizioso",
-            "en": "ambitious"
-          },
-          {
             "target": "dolcemente",
             "en": "gently"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u121",
+        "title": "Common words 3001–3025",
+        "subtitle": "The 3001–3025 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "sputare",
             "en": "spit"
@@ -15034,28 +13234,24 @@ export const sections: SectionBlueprint[] = [
             "en": "injustice"
           },
           {
+            "target": "apparenza",
+            "en": "appearance"
+          },
+          {
+            "target": "paranoia",
+            "en": "distraction"
+          },
+          {
             "target": "intellettuale",
             "en": "intellectual"
           },
           {
-            "target": "tonto",
-            "en": "dumb"
-          },
-          {
-            "target": "consolato",
-            "en": "comforted"
-          },
-          {
-            "target": "terminale",
-            "en": "terminal"
-          },
-          {
             "target": "preziosi",
-            "en": "costly"
+            "en": "jewellery"
           },
           {
             "target": "ampio",
-            "en": "ample"
+            "en": "large"
           },
           {
             "target": "aspirapolvere",
@@ -15076,24 +13272,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "assurdità",
             "en": "absurdity"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u138",
-        "title": "Common words 3426–3450",
-        "subtitle": "The 3426–3450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "distrarre",
             "en": "distract"
           },
           {
             "target": "fardello",
-            "en": "bundle"
+            "en": "burden"
           },
           {
             "target": "specializzato",
@@ -15113,7 +13299,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "spagnola",
-            "en": "breastjob"
+            "en": "tit fuck"
+          },
+          {
+            "target": "stagista",
+            "en": "intern"
           },
           {
             "target": "toilette",
@@ -15126,10 +13316,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "iscrizione",
             "en": "registration"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u122",
+        "title": "Common words 3026–3050",
+        "subtitle": "The 3026–3050 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "Francesco",
             "en": "Francis"
+          },
+          {
+            "target": "testata",
+            "en": "headbutt"
+          },
+          {
+            "target": "vendicare",
+            "en": "avenge"
           },
           {
             "target": "lobo",
@@ -15140,12 +13348,20 @@ export const sections: SectionBlueprint[] = [
             "en": "abased"
           },
           {
+            "target": "monta",
+            "en": "stud"
+          },
+          {
+            "target": "annoiato",
+            "en": "bored"
+          },
+          {
             "target": "trasmettitore",
             "en": "transmitter"
           },
           {
             "target": "intrusione",
-            "en": "interference"
+            "en": "intrusion"
           },
           {
             "target": "tormenta",
@@ -15156,12 +13372,16 @@ export const sections: SectionBlueprint[] = [
             "en": "conundrum"
           },
           {
-            "target": "esterni",
-            "en": "exteriors"
+            "target": "angoscia",
+            "en": "anguish"
           },
           {
-            "target": "pianificare",
-            "en": "plan"
+            "target": "fattura",
+            "en": "making"
+          },
+          {
+            "target": "esterni",
+            "en": "exteriors"
           },
           {
             "target": "gesso",
@@ -15172,50 +13392,54 @@ export const sections: SectionBlueprint[] = [
             "en": "interval"
           },
           {
-            "target": "fondamentali",
-            "en": "basic"
-          },
-          {
             "target": "spacciato",
             "en": "ruined"
           },
           {
-            "target": "posseduto",
-            "en": "possessed"
+            "target": "sistemazione",
+            "en": "job"
           },
           {
             "target": "Norvegia",
             "en": "Norway"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u139",
-        "title": "Common words 3451–3475",
-        "subtitle": "The 3451–3475 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "prevedibile",
             "en": "predictable"
           },
           {
             "target": "definitivo",
-            "en": "conclusive"
+            "en": "definitive"
           },
           {
             "target": "affezionato",
             "en": "affectionate"
           },
           {
-            "target": "budella",
-            "en": "gut"
+            "target": "procedimento",
+            "en": "procedure"
           },
           {
-            "target": "cannella",
-            "en": "tap"
+            "target": "berretto",
+            "en": "cap"
+          },
+          {
+            "target": "budella",
+            "en": "gut"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u123",
+        "title": "Common words 3051–3075",
+        "subtitle": "The 3051–3075 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "✍️",
+        "vocab": [
+          {
+            "target": "BMW",
+            "en": "Bimmer"
           },
           {
             "target": "tappo",
@@ -15243,7 +13467,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "aviazione",
-            "en": "air force"
+            "en": "aviation"
           },
           {
             "target": "seccatura",
@@ -15258,12 +13482,8 @@ export const sections: SectionBlueprint[] = [
             "en": "chess-rook"
           },
           {
-            "target": "sedativo",
-            "en": "sedative"
-          },
-          {
             "target": "minacciare",
-            "en": "menace"
+            "en": "threaten"
           },
           {
             "target": "vela",
@@ -15274,10 +13494,6 @@ export const sections: SectionBlueprint[] = [
             "en": "imagination"
           },
           {
-            "target": "prepotente",
-            "en": "bully"
-          },
-          {
             "target": "alleluia",
             "en": "hallelujah"
           },
@@ -15286,8 +13502,12 @@ export const sections: SectionBlueprint[] = [
             "en": "dinosaur"
           },
           {
+            "target": "navale",
+            "en": "naval"
+          },
+          {
             "target": "liquidi",
-            "en": "fluent"
+            "en": "liquid"
           },
           {
             "target": "scioccante",
@@ -15295,21 +13515,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Giovanna",
-            "en": "Jean"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u140",
-        "title": "Common words 3476–3500",
-        "subtitle": "The 3476–3500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
-          {
-            "target": "frontale",
-            "en": "frontal"
+            "en": "Joanna"
           },
           {
             "target": "amnesia",
@@ -15324,28 +13530,38 @@ export const sections: SectionBlueprint[] = [
             "en": "Jerusalem"
           },
           {
+            "target": "sdraiato",
+            "en": "lying"
+          },
+          {
             "target": "quadrante",
             "en": "quadrant"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u124",
+        "title": "Common words 3076–3100",
+        "subtitle": "The 3076–3100 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "asse",
             "en": "axis"
           },
           {
-            "target": "asiatico",
-            "en": "Asian"
-          },
-          {
             "target": "parziale",
-            "en": "incomplet"
-          },
-          {
-            "target": "barra",
-            "en": "bar"
+            "en": "partial"
           },
           {
             "target": "cresta",
             "en": "ridge"
+          },
+          {
+            "target": "consulenza",
+            "en": "consultancy"
           },
           {
             "target": "ammiratore",
@@ -15356,20 +13572,16 @@ export const sections: SectionBlueprint[] = [
             "en": "father-in-law"
           },
           {
+            "target": "neo",
+            "en": "mole"
+          },
+          {
             "target": "cosmo",
             "en": "cosmos"
           },
           {
-            "target": "estinzione",
-            "en": "discharge"
-          },
-          {
             "target": "fiasco",
-            "en": "flasque"
-          },
-          {
-            "target": "resistente",
-            "en": "partisan"
+            "en": "flask"
           },
           {
             "target": "rilassante",
@@ -15381,19 +13593,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pappa",
-            "en": "mush"
+            "en": "pap"
           },
           {
             "target": "felicemente",
             "en": "happily"
           },
           {
-            "target": "prelevare",
-            "en": "get"
-          },
-          {
             "target": "semaforo",
-            "en": "traffic light"
+            "en": "semaphore"
           },
           {
             "target": "scapolo",
@@ -15406,17 +13614,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "allergia",
             "en": "allergy"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u141",
-        "title": "Common words 3501–3525",
-        "subtitle": "The 3501–3525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "travaglio",
             "en": "labour"
@@ -15424,6 +13622,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "rifatto",
             "en": "remade"
+          },
+          {
+            "target": "scosso",
+            "en": "shaken"
+          },
+          {
+            "target": "calligrafia",
+            "en": "handwriting"
           },
           {
             "target": "ammirare",
@@ -15435,16 +13641,22 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "predatore",
-            "en": "marauder"
+            "en": "predator"
           },
           {
             "target": "nono",
             "en": "ninth"
-          },
-          {
-            "target": "oltraggio",
-            "en": "insult"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u125",
+        "title": "Common words 3101–3125",
+        "subtitle": "The 3101–3125 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "significativo",
             "en": "significant"
@@ -15458,12 +13670,20 @@ export const sections: SectionBlueprint[] = [
             "en": "bandage"
           },
           {
+            "target": "suggerire",
+            "en": "suggest"
+          },
+          {
             "target": "asma",
             "en": "asthma"
           },
           {
             "target": "esilio",
             "en": "exile"
+          },
+          {
+            "target": "puntura",
+            "en": "bite"
           },
           {
             "target": "Camilla",
@@ -15490,16 +13710,8 @@ export const sections: SectionBlueprint[] = [
             "en": "notebook"
           },
           {
-            "target": "orfano",
-            "en": "bereft"
-          },
-          {
             "target": "bottega",
             "en": "shop"
-          },
-          {
-            "target": "orale",
-            "en": "verbal"
           },
           {
             "target": "farfalle",
@@ -15514,26 +13726,12 @@ export const sections: SectionBlueprint[] = [
             "en": "devotion"
           },
           {
-            "target": "lampadina",
-            "en": "bulb"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u142",
-        "title": "Common words 3526–3550",
-        "subtitle": "The 3526–3550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
+            "target": "rilevare",
+            "en": "note"
+          },
           {
             "target": "strettamente",
             "en": "closely"
-          },
-          {
-            "target": "azzardare",
-            "en": "dare"
           },
           {
             "target": "gru",
@@ -15545,7 +13743,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "piaga",
-            "en": "lesion"
+            "en": "sore"
           },
           {
             "target": "inizialmente",
@@ -15558,18 +13756,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "equo",
             "en": "equitable"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u126",
+        "title": "Common words 3126–3150",
+        "subtitle": "The 3126–3150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
-            "target": "morsa",
-            "en": "grip"
+            "target": "plancia",
+            "en": "bridge"
           },
           {
             "target": "culto",
-            "en": "adoration"
+            "en": "cult"
           },
           {
             "target": "percepire",
-            "en": "detect"
+            "en": "discern"
           },
           {
             "target": "imprenditore",
@@ -15577,11 +13785,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "somiglianza",
-            "en": "likeness"
-          },
-          {
-            "target": "eccitazione",
-            "en": "excitation"
+            "en": "similarity"
           },
           {
             "target": "leccare",
@@ -15597,7 +13801,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fluido",
-            "en": "Fluidum"
+            "en": "fluid"
           },
           {
             "target": "pipistrello",
@@ -15621,29 +13825,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "cercatore",
-            "en": "gold digger"
+            "en": "searcher"
           },
           {
             "target": "mulo",
             "en": "mule"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u143",
-        "title": "Common words 3551–3575",
-        "subtitle": "The 3551–3575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "polacco",
             "en": "Polish"
           },
           {
-            "target": "sensitivo",
-            "en": "clairvoyant"
+            "target": "simpatia",
+            "en": "sympathy"
           },
           {
             "target": "inno",
@@ -15655,11 +13849,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fibra",
-            "en": "fiber"
-          },
-          {
-            "target": "ricoverato",
-            "en": "hospitalized"
+            "en": "fibre"
           },
           {
             "target": "consulto",
@@ -15676,11 +13866,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "sciolto",
             "en": "dissolved"
-          },
-          {
-            "target": "allegria",
-            "en": "happiness"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u127",
+        "title": "Common words 3151–3175",
+        "subtitle": "The 3151–3175 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "cattiveria",
             "en": "malice"
@@ -15715,19 +13911,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "vagamente",
-            "en": "hazily"
-          },
-          {
-            "target": "recensione",
-            "en": "review"
+            "en": "vaguely"
           },
           {
             "target": "presumibilmente",
-            "en": "allegedly"
+            "en": "presumably"
           },
           {
-            "target": "noce",
-            "en": "walnut"
+            "target": "passeggiare",
+            "en": "stroll"
+          },
+          {
+            "target": "amorevole",
+            "en": "loving"
           },
           {
             "target": "delirio",
@@ -15736,20 +13932,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "nuca",
             "en": "nape"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u144",
-        "title": "Common words 3576–3600",
-        "subtitle": "The 3576–3600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
-          {
-            "target": "consumato",
-            "en": "consumed"
           },
           {
             "target": "pinguino",
@@ -15764,6 +13946,10 @@ export const sections: SectionBlueprint[] = [
             "en": "potentially"
           },
           {
+            "target": "asciutto",
+            "en": "dry"
+          },
+          {
             "target": "confondere",
             "en": "confuse"
           },
@@ -15773,11 +13959,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "incoraggiamento",
-            "en": "cheering"
+            "en": "encouragement"
           },
           {
             "target": "condominio",
-            "en": "co-ownership"
+            "en": "condominium"
           },
           {
             "target": "patteggiamento",
@@ -15790,7 +13976,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "agitazione",
             "en": "agitation"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u128",
+        "title": "Common words 3176–3200",
+        "subtitle": "The 3176–3200 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "automaticamente",
             "en": "automatically"
@@ -15798,18 +13994,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "arroganza",
             "en": "arrogance"
-          },
-          {
-            "target": "mattone",
-            "en": "brick"
-          },
-          {
-            "target": "retto",
-            "en": "straight"
-          },
-          {
-            "target": "aeroplano",
-            "en": "aeroplane"
           },
           {
             "target": "preoccupante",
@@ -15845,25 +14029,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fabbro",
-            "en": "blacksmith"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u145",
-        "title": "Common words 3601–3625",
-        "subtitle": "The 3601–3625 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
-        "vocab": [
-          {
-            "target": "distribuire",
-            "en": "release"
-          },
-          {
-            "target": "radicale",
-            "en": "Radical"
+            "en": "smith"
           },
           {
             "target": "candidatura",
@@ -15878,12 +14044,8 @@ export const sections: SectionBlueprint[] = [
             "en": "ambush"
           },
           {
-            "target": "governante",
-            "en": "governess"
-          },
-          {
             "target": "indipendentemente",
-            "en": "autonomously"
+            "en": "independently"
           },
           {
             "target": "virtuale",
@@ -15914,20 +14076,30 @@ export const sections: SectionBlueprint[] = [
             "en": "Margaret"
           },
           {
-            "target": "ammasso",
-            "en": "cluster"
+            "target": "alleviare",
+            "en": "soothe"
           },
           {
-            "target": "alleviare",
-            "en": "alleviate"
+            "target": "contenimento",
+            "en": "content"
           },
           {
             "target": "cucire",
             "en": "sew"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u129",
+        "title": "Common words 3201–3225",
+        "subtitle": "The 3201–3225 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "taverna",
-            "en": "bistro"
+            "en": "tavern"
           },
           {
             "target": "santuario",
@@ -15942,34 +14114,24 @@ export const sections: SectionBlueprint[] = [
             "en": "catalogue"
           },
           {
-            "target": "coltivare",
-            "en": "cherish"
+            "target": "mediocre",
+            "en": "average"
           },
           {
             "target": "cuffie",
             "en": "headphones"
           },
           {
-            "target": "intermediario",
-            "en": "broker"
+            "target": "ristretto",
+            "en": "small"
           },
-          {
-            "target": "peperoncino",
-            "en": "chilli"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u146",
-        "title": "Common words 3626–3650",
-        "subtitle": "The 3626–3650 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
-        "vocab": [
           {
             "target": "repubblicano",
             "en": "republican"
+          },
+          {
+            "target": "dissanguato",
+            "en": "impoverished"
           },
           {
             "target": "contribuire",
@@ -15981,11 +14143,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "soffocare",
-            "en": "suffocate"
-          },
-          {
-            "target": "inserviente",
-            "en": "attendant"
+            "en": "choke"
           },
           {
             "target": "piazzare",
@@ -16000,20 +14158,12 @@ export const sections: SectionBlueprint[] = [
             "en": "base"
           },
           {
-            "target": "moccioso",
-            "en": "snot-nosed"
-          },
-          {
             "target": "resurrezione",
             "en": "resurrection"
           },
           {
-            "target": "manoscritto",
-            "en": "handwritten"
-          },
-          {
             "target": "teppista",
-            "en": "hoodlum"
+            "en": "hooligan"
           },
           {
             "target": "presidenziale",
@@ -16029,11 +14179,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "insufficienza",
-            "en": "inadequacy"
-          },
-          {
-            "target": "tirocinio",
-            "en": "apprenticeship"
+            "en": "insufficiency"
           },
           {
             "target": "riunire",
@@ -16044,46 +14190,50 @@ export const sections: SectionBlueprint[] = [
             "en": "boob"
           },
           {
-            "target": "sbarra",
-            "en": "barrier"
-          },
-          {
             "target": "intendere",
-            "en": "grasp"
+            "en": "intend"
           },
           {
             "target": "garza",
             "en": "gauze"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u130",
+        "title": "Common words 3226–3250",
+        "subtitle": "The 3226–3250 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "decollare",
             "en": "behead"
           },
           {
             "target": "ragioniere",
-            "en": "bookkeeper"
+            "en": "accountant"
           },
           {
             "target": "sperimentale",
             "en": "experimental"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u147",
-        "title": "Common words 3651–3675",
-        "subtitle": "The 3651–3675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
+          },
+          {
+            "target": "rettore",
+            "en": "rector"
+          },
+          {
+            "target": "offendere",
+            "en": "offend"
+          },
           {
             "target": "appendere",
             "en": "hang"
           },
           {
             "target": "sottovalutato",
-            "en": "overlooked"
+            "en": "underrated"
           },
           {
             "target": "nervo",
@@ -16103,7 +14253,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "promuovere",
-            "en": "encourage"
+            "en": "foster"
           },
           {
             "target": "vocazione",
@@ -16118,20 +14268,16 @@ export const sections: SectionBlueprint[] = [
             "en": "science fiction"
           },
           {
-            "target": "eleganza",
-            "en": "style"
-          },
-          {
             "target": "gufo",
             "en": "jinx"
           },
           {
             "target": "perverso",
-            "en": "depraved"
+            "en": "wicked"
           },
           {
             "target": "scaffale",
-            "en": "rack"
+            "en": "shelf"
           },
           {
             "target": "intatto",
@@ -16143,15 +14289,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "aneurisma",
-            "en": "aneurism"
+            "en": "aneurysm"
           },
           {
-            "target": "milionario",
-            "en": "millionaire"
-          },
-          {
-            "target": "conveniente",
-            "en": "advantageous"
+            "target": "raccomandazione",
+            "en": "recommendation"
           },
           {
             "target": "biopsia",
@@ -16161,6 +14303,20 @@ export const sections: SectionBlueprint[] = [
             "target": "comparsa",
             "en": "extra"
           },
+          {
+            "target": "risoluzione",
+            "en": "resolution"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u131",
+        "title": "Common words 3251–3275",
+        "subtitle": "The 3251–3275 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "colposo",
             "en": "culpable"
@@ -16176,20 +14332,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "palloncino",
             "en": "balloon"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u148",
-        "title": "Common words 3676–3700",
-        "subtitle": "The 3676–3700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "algoritmo",
             "en": "algorithm"
+          },
+          {
+            "target": "interferenza",
+            "en": "interference"
           },
           {
             "target": "centralino",
@@ -16202,6 +14352,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "martire",
             "en": "martyr"
+          },
+          {
+            "target": "affermazione",
+            "en": "achievement"
+          },
+          {
+            "target": "allettante",
+            "en": "attractive"
           },
           {
             "target": "musa",
@@ -16241,7 +14399,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "follemente",
-            "en": "crazily"
+            "en": "madly"
           },
           {
             "target": "rovesciato",
@@ -16257,15 +14415,25 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "offensiva",
-            "en": "campaign"
-          },
+            "en": "offensive"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u132",
+        "title": "Common words 3276–3300",
+        "subtitle": "The 3276–3300 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "funzionante",
             "en": "functioning"
           },
           {
-            "target": "insegnamento",
-            "en": "teaching"
+            "target": "imbrogliare",
+            "en": "cheat"
           },
           {
             "target": "avviato",
@@ -16284,26 +14452,16 @@ export const sections: SectionBlueprint[] = [
             "en": "composition"
           },
           {
-            "target": "sanitario",
-            "en": "bidet"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u149",
-        "title": "Common words 3701–3725",
-        "subtitle": "The 3701–3725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
-          {
             "target": "impeccabile",
-            "en": "faultless"
+            "en": "flawless"
           },
           {
             "target": "piuma",
             "en": "feather"
+          },
+          {
+            "target": "Topolino",
+            "en": "Mickey"
           },
           {
             "target": "sterile",
@@ -16318,12 +14476,12 @@ export const sections: SectionBlueprint[] = [
             "en": "pupil"
           },
           {
-            "target": "collasso",
-            "en": "shock"
+            "target": "caratteristica",
+            "en": "characteristic"
           },
           {
-            "target": "tabella",
-            "en": "chart"
+            "target": "collasso",
+            "en": "shock"
           },
           {
             "target": "feto",
@@ -16339,11 +14497,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "imbarco",
-            "en": "Boarding"
+            "en": "boarding"
           },
           {
             "target": "terroristico",
             "en": "terrorist"
+          },
+          {
+            "target": "piegare",
+            "en": "bend"
           },
           {
             "target": "sfiga",
@@ -16364,7 +14526,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "realistico",
             "en": "realistic"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u133",
+        "title": "Common words 3301–3325",
+        "subtitle": "The 3301–3325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "decennio",
             "en": "decade"
@@ -16375,7 +14547,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "parabrezza",
-            "en": "windscreen"
+            "en": "windshield"
           },
           {
             "target": "affollato",
@@ -16387,7 +14559,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "povertà",
-            "en": "poverty"
+            "en": "want"
           },
           {
             "target": "moschea",
@@ -16396,17 +14568,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "fungo",
             "en": "mushroom"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u150",
-        "title": "Common words 3726–3750",
-        "subtitle": "The 3726–3750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "prescrizione",
             "en": "prescription"
@@ -16429,11 +14591,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "meccanica",
-            "en": "mechanics"
+            "en": "process"
+          },
+          {
+            "target": "ficcanaso",
+            "en": "meddler"
+          },
+          {
+            "target": "ciccia",
+            "en": "puppy fat"
           },
           {
             "target": "paralisi",
-            "en": "palsy"
+            "en": "paralysis"
           },
           {
             "target": "riaprire",
@@ -16444,16 +14614,16 @@ export const sections: SectionBlueprint[] = [
             "en": "racism"
           },
           {
-            "target": "alterato",
-            "en": "abnormal"
-          },
-          {
             "target": "portico",
             "en": "porch"
           },
           {
-            "target": "bancario",
-            "en": "banker"
+            "target": "gregge",
+            "en": "herd"
+          },
+          {
+            "target": "mercante",
+            "en": "merchant"
           },
           {
             "target": "elettronico",
@@ -16466,7 +14636,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pino",
             "en": "pine"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u134",
+        "title": "Common words 3326–3350",
+        "subtitle": "The 3326–3350 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "terrazza",
             "en": "terrace"
@@ -16474,10 +14654,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "commosso",
             "en": "touched"
-          },
-          {
-            "target": "misto",
-            "en": "mix"
           },
           {
             "target": "cespuglio",
@@ -16500,23 +14676,9 @@ export const sections: SectionBlueprint[] = [
             "en": "ballistics"
           },
           {
-            "target": "elaborare",
-            "en": "elaborate"
-          },
-          {
             "target": "Danimarca",
             "en": "Denmark"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u151",
-        "title": "Common words 3751–3775",
-        "subtitle": "The 3751–3775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "sacramento",
             "en": "sacrament"
@@ -16527,27 +14689,27 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "reciproco",
-            "en": "reciprocal"
+            "en": "mutual"
           },
           {
             "target": "cigno",
             "en": "swan"
           },
           {
-            "target": "applicazione",
-            "en": "application"
-          },
-          {
             "target": "manciata",
             "en": "handful"
           },
           {
-            "target": "ricorso",
-            "en": "appeal"
+            "target": "livido",
+            "en": "bluish"
           },
           {
-            "target": "ordinario",
-            "en": "ordinary"
+            "target": "interprete",
+            "en": "performer"
+          },
+          {
+            "target": "preservare",
+            "en": "preserve"
           },
           {
             "target": "petizione",
@@ -16559,7 +14721,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ripugnante",
-            "en": "disgusting"
+            "en": "repugnant"
           },
           {
             "target": "reddito",
@@ -16568,6 +14730,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "tremendamente",
             "en": "awfully"
+          },
+          {
+            "target": "circostanza",
+            "en": "happening"
           },
           {
             "target": "strisciare",
@@ -16580,7 +14746,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "decomposizione",
             "en": "decomposition"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u135",
+        "title": "Common words 3351–3375",
+        "subtitle": "The 3351–3375 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "improvvisare",
             "en": "extemporize"
@@ -16598,10 +14774,6 @@ export const sections: SectionBlueprint[] = [
             "en": "atom"
           },
           {
-            "target": "fotografare",
-            "en": "photograph"
-          },
-          {
             "target": "prurito",
             "en": "itch"
           },
@@ -16611,25 +14783,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "faticoso",
-            "en": "demanding"
-          },
-          {
-            "target": "passionale",
-            "en": "hot-blooded"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u152",
-        "title": "Common words 3776–3800",
-        "subtitle": "The 3776–3800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
-          {
-            "target": "lavanda",
-            "en": "washing"
+            "en": "tiring"
           },
           {
             "target": "rimborso",
@@ -16645,11 +14799,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "quantico",
-            "en": "photometry"
+            "en": "quantum"
           },
           {
-            "target": "sequestrato",
-            "en": "distrained"
+            "target": "nuotata",
+            "en": "swim"
           },
           {
             "target": "magnetico",
@@ -16672,12 +14826,24 @@ export const sections: SectionBlueprint[] = [
             "en": "waft"
           },
           {
+            "target": "spinale",
+            "en": "spinal"
+          },
+          {
             "target": "stirpe",
             "en": "ancestry"
           },
           {
+            "target": "splendente",
+            "en": "brilliant"
+          },
+          {
             "target": "consumo",
             "en": "consumption"
+          },
+          {
+            "target": "banchiere",
+            "en": "banker"
           },
           {
             "target": "ripetutamente",
@@ -16689,11 +14855,21 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "fune",
-            "en": "cord"
-          },
+            "en": "rope"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u136",
+        "title": "Common words 3376–3400",
+        "subtitle": "The 3376–3400 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "sincerità",
-            "en": "genuineness"
+            "en": "sincerity"
           },
           {
             "target": "virale",
@@ -16712,6 +14888,18 @@ export const sections: SectionBlueprint[] = [
             "en": "boxer shorts"
           },
           {
+            "target": "acquisito",
+            "en": "accepted"
+          },
+          {
+            "target": "gradino",
+            "en": "step"
+          },
+          {
+            "target": "tormentato",
+            "en": "burning"
+          },
+          {
             "target": "ingiustamente",
             "en": "unjustly"
           },
@@ -16721,22 +14909,16 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "messinscena",
-            "en": "pretence"
+            "en": "staging"
+          },
+          {
+            "target": "polmonare",
+            "en": "pulmonary"
           },
           {
             "target": "torrente",
             "en": "stream"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u153",
-        "title": "Common words 3801–3825",
-        "subtitle": "The 3801–3825 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "prestigio",
             "en": "prestige"
@@ -16748,6 +14930,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "rapinatori",
             "en": "robber"
+          },
+          {
+            "target": "aspettarsi",
+            "en": "expect"
           },
           {
             "target": "frustrazione",
@@ -16762,32 +14948,46 @@ export const sections: SectionBlueprint[] = [
             "en": "kiosk"
           },
           {
-            "target": "parentesi",
-            "en": "parenthesis"
+            "target": "intenzionalmente",
+            "en": "intentionally"
           },
           {
-            "target": "elevato",
-            "en": "additional"
+            "target": "parentesi",
+            "en": "parenthesis"
           },
           {
             "target": "Thailandia",
             "en": "Thailand"
           },
           {
+            "target": "bruto",
+            "en": "brute"
+          },
+          {
             "target": "squallido",
             "en": "squalid"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u137",
+        "title": "Common words 3401–3425",
+        "subtitle": "The 3401–3425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "tolleranza",
             "en": "tolerance"
           },
           {
             "target": "mummia",
-            "en": "fossil"
+            "en": "mummy"
           },
           {
             "target": "fenomenale",
-            "en": "exceptional"
+            "en": "phenomenal"
           },
           {
             "target": "fiocco",
@@ -16802,24 +15002,12 @@ export const sections: SectionBlueprint[] = [
             "en": "bulletproof"
           },
           {
-            "target": "limitare",
-            "en": "bound"
-          },
-          {
-            "target": "riduzione",
-            "en": "discount"
-          },
-          {
             "target": "opposizione",
             "en": "opposition"
           },
           {
-            "target": "permanenza",
-            "en": "permanence"
-          },
-          {
             "target": "purezza",
-            "en": "chastity"
+            "en": "purity"
           },
           {
             "target": "criticare",
@@ -16827,33 +15015,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "trasformarsi",
-            "en": "be transformed"
+            "en": "trasform"
           },
           {
             "target": "integrità",
-            "en": "completeness"
+            "en": "integrity"
           },
           {
             "target": "materno",
             "en": "maternal"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u154",
-        "title": "Common words 3826–3850",
-        "subtitle": "The 3826–3850 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "devastante",
             "en": "devastating"
-          },
-          {
-            "target": "paglia",
-            "en": "straw"
           },
           {
             "target": "infetto",
@@ -16864,12 +15038,20 @@ export const sections: SectionBlueprint[] = [
             "en": "hay"
           },
           {
+            "target": "utilizzo",
+            "en": "application"
+          },
+          {
             "target": "Adamo",
             "en": "Adam"
           },
           {
             "target": "aeronautica",
             "en": "aeronautics"
+          },
+          {
+            "target": "esattezza",
+            "en": "exactitude"
           },
           {
             "target": "costringere",
@@ -16884,8 +15066,8 @@ export const sections: SectionBlueprint[] = [
             "en": "clandestine"
           },
           {
-            "target": "danese",
-            "en": "Danish"
+            "target": "imbroglio",
+            "en": "swindle"
           },
           {
             "target": "falsificato",
@@ -16894,11 +15076,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Pechino",
             "en": "Beijing"
-          },
-          {
-            "target": "immune",
-            "en": "exempt"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u138",
+        "title": "Common words 3426–3450",
+        "subtitle": "The 3426–3450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "maniglia",
             "en": "love handles"
@@ -16908,24 +15096,12 @@ export const sections: SectionBlueprint[] = [
             "en": "extortion"
           },
           {
-            "target": "pilotare",
-            "en": "navigate"
-          },
-          {
-            "target": "cuoio",
-            "en": "leather"
-          },
-          {
             "target": "lucchetto",
             "en": "padlock"
           },
           {
-            "target": "ingrato",
-            "en": "ungrateful"
-          },
-          {
             "target": "sospendere",
-            "en": "interrupt"
+            "en": "balance"
           },
           {
             "target": "zar",
@@ -16936,27 +15112,17 @@ export const sections: SectionBlueprint[] = [
             "en": "journalism"
           },
           {
+            "target": "confortevole",
+            "en": "comfortable"
+          },
+          {
             "target": "litro",
             "en": "litre"
           },
           {
-            "target": "unicorno",
-            "en": "unicorn"
-          },
-          {
             "target": "Stoccolma",
             "en": "Stockholm"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u155",
-        "title": "Common words 3851–3875",
-        "subtitle": "The 3851–3875 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "fratellastro",
             "en": "stepbrother"
@@ -16968,10 +15134,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pivello",
             "en": "greenhorn"
-          },
-          {
-            "target": "vasto",
-            "en": "vast"
           },
           {
             "target": "approvare",
@@ -16987,7 +15149,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "robusto",
-            "en": "brawny"
+            "en": "firm"
           },
           {
             "target": "brutalmente",
@@ -17007,7 +15169,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "tuffo",
-            "en": "dip"
+            "en": "dive"
           },
           {
             "target": "ripetuto",
@@ -17024,7 +15186,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "immorale",
             "en": "immoral"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u139",
+        "title": "Common words 3451–3475",
+        "subtitle": "The 3451–3475 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "idiozia",
             "en": "idiocy"
@@ -17038,35 +15210,17 @@ export const sections: SectionBlueprint[] = [
             "en": "deliberately"
           },
           {
-            "target": "varco",
-            "en": "passing"
+            "target": "bozza",
+            "en": "proof"
           },
           {
             "target": "redenzione",
-            "en": "antonement"
-          },
-          {
-            "target": "estasi",
-            "en": "bliss"
+            "en": "deliverance"
           },
           {
             "target": "orto",
             "en": "orchard"
           },
-          {
-            "target": "infame",
-            "en": "infamous"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u156",
-        "title": "Common words 3876–3900",
-        "subtitle": "The 3876–3900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
           {
             "target": "ano",
             "en": "anus"
@@ -17100,16 +15254,16 @@ export const sections: SectionBlueprint[] = [
             "en": "expulsion"
           },
           {
-            "target": "cattedrale",
-            "en": "cathedral"
-          },
-          {
             "target": "brillare",
             "en": "shine"
           },
           {
-            "target": "rivoluzionario",
-            "en": "cutting-edge"
+            "target": "condannare",
+            "en": "damn"
+          },
+          {
+            "target": "debutto",
+            "en": "debut"
           },
           {
             "target": "telescopio",
@@ -17120,8 +15274,8 @@ export const sections: SectionBlueprint[] = [
             "en": "drown"
           },
           {
-            "target": "titolare",
-            "en": "appointed"
+            "target": "dominare",
+            "en": "dominate"
           },
           {
             "target": "dizionario",
@@ -17140,13 +15294,19 @@ export const sections: SectionBlueprint[] = [
             "en": "slavery"
           },
           {
-            "target": "leggendario",
-            "en": "legendary"
-          },
-          {
             "target": "velluto",
             "en": "velvet"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u140",
+        "title": "Common words 3476–3500",
+        "subtitle": "The 3476–3500 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "tonnellata",
             "en": "ton"
@@ -17166,32 +15326,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "dinastia",
             "en": "dynasty"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u157",
-        "title": "Common words 3901–3925",
-        "subtitle": "The 3901–3925 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "programmazione",
             "en": "programming"
           },
           {
-            "target": "glorioso",
-            "en": "glorious"
-          },
-          {
             "target": "aldilà",
             "en": "afterlife"
-          },
-          {
-            "target": "parare",
-            "en": "adorn"
           },
           {
             "target": "pedina",
@@ -17202,24 +15344,16 @@ export const sections: SectionBlueprint[] = [
             "en": "flute"
           },
           {
-            "target": "osservatore",
-            "en": "observer"
-          },
-          {
             "target": "gradevole",
             "en": "pleasant"
           },
           {
             "target": "impermeabile",
-            "en": "impenetrable"
+            "en": "impermeable"
           },
           {
             "target": "rassicurante",
             "en": "comforting"
-          },
-          {
-            "target": "europeo",
-            "en": "European"
           },
           {
             "target": "baby-sitter",
@@ -17228,6 +15362,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "concessione",
             "en": "concession"
+          },
+          {
+            "target": "investigazione",
+            "en": "investigation"
           },
           {
             "target": "virile",
@@ -17239,7 +15377,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "frittata",
-            "en": "omelet"
+            "en": "omelette"
           },
           {
             "target": "poppa",
@@ -17255,7 +15393,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "arredamento",
-            "en": "furnishing"
+            "en": "furnishings"
           },
           {
             "target": "sottovalutare",
@@ -17268,36 +15406,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "fiammifero",
             "en": "match"
-          },
-          {
-            "target": "vallo",
-            "en": "vallum"
-          },
-          {
-            "target": "anteprima",
-            "en": "fortaste"
           }
         ]
       },
       {
-        "id": "it-gen-u158",
-        "title": "Common words 3926–3950",
-        "subtitle": "The 3926–3950 most frequent words",
+        "id": "it-gen-u141",
+        "title": "Common words 3501–3525",
+        "subtitle": "The 3501–3525 most frequent words",
         "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "💬",
+        "color": "#FF4B4B",
+        "icon": "📚",
         "vocab": [
           {
             "target": "Siria",
             "en": "Syria"
-          },
-          {
-            "target": "alveare",
-            "en": "beehive"
-          },
-          {
-            "target": "pelato",
-            "en": "bald"
           },
           {
             "target": "sedurre",
@@ -17308,16 +15430,12 @@ export const sections: SectionBlueprint[] = [
             "en": "bracelet"
           },
           {
-            "target": "imprevisto",
-            "en": "hitch"
-          },
-          {
             "target": "viale",
             "en": "avenue"
           },
           {
             "target": "principiante",
-            "en": "fledgeling"
+            "en": "beginner"
           },
           {
             "target": "componente",
@@ -17325,11 +15443,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "misurare",
-            "en": "compare"
-          },
-          {
-            "target": "ambulatorio",
-            "en": "ambulatory"
+            "en": "measure"
           },
           {
             "target": "obbligatorio",
@@ -17344,10 +15458,6 @@ export const sections: SectionBlueprint[] = [
             "en": "pathology"
           },
           {
-            "target": "fascista",
-            "en": "fascist"
-          },
-          {
             "target": "sipario",
             "en": "curtain"
           },
@@ -17357,7 +15467,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "odioso",
-            "en": "hateful"
+            "en": "loathsome"
           },
           {
             "target": "Olanda",
@@ -17365,19 +15475,31 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "delicatamente",
-            "en": "carefully"
+            "en": "delicately"
           },
           {
             "target": "fiduciario",
             "en": "fiduciary"
           },
           {
+            "target": "ardente",
+            "en": "fiery"
+          },
+          {
+            "target": "muscolare",
+            "en": "muscular"
+          },
+          {
             "target": "riproduzione",
-            "en": "breeding"
+            "en": "reproduction"
           },
           {
             "target": "aceto",
             "en": "vinegar"
+          },
+          {
+            "target": "grazioso",
+            "en": "pretty"
           },
           {
             "target": "tovagliolo",
@@ -17386,36 +15508,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "costola",
             "en": "rib"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u159",
-        "title": "Common words 3951–3975",
-        "subtitle": "The 3951–3975 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "uranio",
             "en": "uranium"
           },
           {
             "target": "visitatore",
-            "en": "caller"
-          },
-          {
-            "target": "ambulante",
-            "en": "itinerant"
-          },
-          {
-            "target": "etico",
-            "en": "ethical"
-          },
+            "en": "visitor"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u142",
+        "title": "Common words 3526–3550",
+        "subtitle": "The 3526–3550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "allucinazione",
-            "en": "hallucination"
+            "en": "misunderstanding"
           },
           {
             "target": "lottatore",
@@ -17423,11 +15537,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "grembiule",
-            "en": "overall"
-          },
-          {
-            "target": "intesa",
-            "en": "accord"
+            "en": "apron"
           },
           {
             "target": "idrogeno",
@@ -17442,12 +15552,8 @@ export const sections: SectionBlueprint[] = [
             "en": "bleach"
           },
           {
-            "target": "rosario",
-            "en": "series"
-          },
-          {
-            "target": "ricorrere",
-            "en": "apply"
+            "target": "accidentale",
+            "en": "accidental"
           },
           {
             "target": "aspettativa",
@@ -17458,8 +15564,16 @@ export const sections: SectionBlueprint[] = [
             "en": "carnival"
           },
           {
+            "target": "concentrare",
+            "en": "concentrate"
+          },
+          {
             "target": "ridare",
             "en": "give back"
+          },
+          {
+            "target": "abituale",
+            "en": "usual"
           },
           {
             "target": "scivolo",
@@ -17483,7 +15597,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "calice",
-            "en": "goblet"
+            "en": "beaker"
           },
           {
             "target": "neurale",
@@ -17491,25 +15605,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "cucito",
-            "en": "needlework"
+            "en": "sewing"
           },
           {
             "target": "Marocco",
             "en": "Morocco"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u160",
-        "title": "Common words 3976–4000",
-        "subtitle": "The 3976–4000 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "eufemismo",
             "en": "euphemism"
+          },
+          {
+            "target": "svuotare",
+            "en": "empty"
           },
           {
             "target": "altitudine",
@@ -17518,7 +15626,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "conserva",
             "en": "reservoir"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u143",
+        "title": "Common words 3551–3575",
+        "subtitle": "The 3551–3575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "modalità",
             "en": "manner"
@@ -17526,10 +15644,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "motocicletta",
             "en": "motorcycle"
-          },
-          {
-            "target": "apice",
-            "en": "apex"
           },
           {
             "target": "lucertola",
@@ -17556,28 +15670,28 @@ export const sections: SectionBlueprint[] = [
             "en": "clause"
           },
           {
-            "target": "protestare",
-            "en": "protest"
-          },
-          {
             "target": "sciare",
             "en": "ski"
           },
           {
+            "target": "tranquillità",
+            "en": "tranquillity"
+          },
+          {
             "target": "emicrania",
-            "en": "migraine"
+            "en": "headache"
           },
           {
             "target": "esitare",
             "en": "hesitate"
           },
           {
-            "target": "affronto",
-            "en": "affront"
+            "target": "scarso",
+            "en": "mediocre"
           },
           {
-            "target": "cinico",
-            "en": "cinical"
+            "target": "affronto",
+            "en": "affront"
           },
           {
             "target": "affascinato",
@@ -17597,7 +15711,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "imperdonabile",
-            "en": "unpardonable"
+            "en": "unforgivable"
           },
           {
             "target": "elfo",
@@ -17606,17 +15720,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Scorpione",
             "en": "scorpion"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u161",
-        "title": "Common words 4001–4025",
-        "subtitle": "The 4001–4025 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "scoppiato",
             "en": "split"
@@ -17632,7 +15736,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Claudio",
             "en": "Claude"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u144",
+        "title": "Common words 3576–3600",
+        "subtitle": "The 3576–3600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "giochetto",
             "en": "pastime"
@@ -17642,12 +15756,16 @@ export const sections: SectionBlueprint[] = [
             "en": "screwdriver"
           },
           {
-            "target": "impalato",
-            "en": "impaled"
+            "target": "esigente",
+            "en": "exigent"
           },
           {
-            "target": "saldare",
-            "en": "settle"
+            "target": "impalato",
+            "en": "stiff"
+          },
+          {
+            "target": "traumatico",
+            "en": "traumatic"
           },
           {
             "target": "fanteria",
@@ -17666,24 +15784,24 @@ export const sections: SectionBlueprint[] = [
             "en": "sensual"
           },
           {
-            "target": "africano",
-            "en": "African"
-          },
-          {
             "target": "medaglione",
             "en": "locket"
           },
           {
+            "target": "generalmente",
+            "en": "generally"
+          },
+          {
+            "target": "decenza",
+            "en": "decency"
+          },
+          {
             "target": "inutilmente",
-            "en": "uselessly"
+            "en": "unnecessarily"
           },
           {
             "target": "riciclaggio",
             "en": "recycling"
-          },
-          {
-            "target": "rude",
-            "en": "rugged"
           },
           {
             "target": "anale",
@@ -17702,12 +15820,8 @@ export const sections: SectionBlueprint[] = [
             "en": "piggishness"
           },
           {
-            "target": "penetrare",
-            "en": "penetrate"
-          },
-          {
-            "target": "delicatezza",
-            "en": "delicacy"
+            "target": "scontare",
+            "en": "serve"
           },
           {
             "target": "geneticamente",
@@ -17716,17 +15830,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "spezie",
             "en": "spices"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u162",
-        "title": "Common words 4026–4050",
-        "subtitle": "The 4026–4050 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "chirurgico",
             "en": "surgical"
@@ -17742,7 +15846,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Ucraina",
             "en": "Ukraine"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u145",
+        "title": "Common words 3601–3625",
+        "subtitle": "The 3601–3625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "illuminato",
             "en": "enlightened"
@@ -17753,11 +15867,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "regionale",
-            "en": "local"
-          },
-          {
-            "target": "filiale",
-            "en": "subsidiary"
+            "en": "regional"
           },
           {
             "target": "ciecamente",
@@ -17768,16 +15878,8 @@ export const sections: SectionBlueprint[] = [
             "en": "truck driver"
           },
           {
-            "target": "getto",
-            "en": "jet"
-          },
-          {
             "target": "informale",
             "en": "informal"
-          },
-          {
-            "target": "essenzialmente",
-            "en": "essentially"
           },
           {
             "target": "angioletto",
@@ -17793,7 +15895,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "incantato",
-            "en": "charmed"
+            "en": "enchanted"
           },
           {
             "target": "idolo",
@@ -17805,7 +15907,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "vagare",
-            "en": "ramble"
+            "en": "roam"
           },
           {
             "target": "Alessandro",
@@ -17816,34 +15918,24 @@ export const sections: SectionBlueprint[] = [
             "en": "insomnia"
           },
           {
-            "target": "rivolgersi",
-            "en": "turn"
-          },
-          {
             "target": "disattivare",
             "en": "deactivate"
           },
           {
             "target": "relativamente",
             "en": "comparatively"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u163",
-        "title": "Common words 4051–4075",
-        "subtitle": "The 4051–4075 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "smalto",
             "en": "enamel"
           },
           {
-            "target": "losco",
-            "en": "grim"
+            "target": "valuta",
+            "en": "currency"
+          },
+          {
+            "target": "intraprendere",
+            "en": "undertake"
           },
           {
             "target": "raccapricciante",
@@ -17858,20 +15950,34 @@ export const sections: SectionBlueprint[] = [
             "en": "provide"
           },
           {
+            "target": "gradimento",
+            "en": "approval"
+          },
+          {
             "target": "empatia",
             "en": "empathy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u146",
+        "title": "Common words 3626–3650",
+        "subtitle": "The 3626–3650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "prigionia",
             "en": "captivity"
           },
           {
-            "target": "Belgio",
-            "en": "Belgium"
+            "target": "orco",
+            "en": "ogre"
           },
           {
-            "target": "senape",
-            "en": "mustard"
+            "target": "Belgio",
+            "en": "Belgium"
           },
           {
             "target": "sensore",
@@ -17886,16 +15992,12 @@ export const sections: SectionBlueprint[] = [
             "en": "finding"
           },
           {
-            "target": "toccante",
-            "en": "moving"
-          },
-          {
             "target": "attrezzo",
             "en": "implement"
           },
           {
             "target": "pianista",
-            "en": "Pianist"
+            "en": "pianist"
           },
           {
             "target": "baronessa",
@@ -17914,8 +16016,12 @@ export const sections: SectionBlueprint[] = [
             "en": "efficiency"
           },
           {
+            "target": "automatica",
+            "en": "automatic"
+          },
+          {
             "target": "diplomatica",
-            "en": "diplomatics"
+            "en": "diplomatic"
           },
           {
             "target": "diabolico",
@@ -17926,30 +16032,20 @@ export const sections: SectionBlueprint[] = [
             "en": "print"
           },
           {
-            "target": "irregolare",
-            "en": "illegal"
-          },
-          {
             "target": "stivale",
             "en": "boot"
           },
           {
             "target": "settimanale",
             "en": "weekly"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u164",
-        "title": "Common words 4076–4100",
-        "subtitle": "The 4076–4100 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "tastiera",
             "en": "fingerboard"
+          },
+          {
+            "target": "vigilante",
+            "en": "caretaker"
           },
           {
             "target": "rogo",
@@ -17964,32 +16060,30 @@ export const sections: SectionBlueprint[] = [
             "en": "ginger"
           },
           {
-            "target": "crescente",
-            "en": "crescent"
+            "target": "imprigionato",
+            "en": "bound"
           },
           {
-            "target": "immersione",
-            "en": "diving"
-          },
-          {
-            "target": "erotico",
-            "en": "aphrodisiac"
-          },
+            "target": "mutazione",
+            "en": "mutation"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u147",
+        "title": "Common words 3651–3675",
+        "subtitle": "The 3651–3675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "ruscello",
             "en": "brook"
           },
           {
-            "target": "norvegese",
-            "en": "Norwegian"
-          },
-          {
             "target": "alluminio",
             "en": "aluminium"
-          },
-          {
-            "target": "mancino",
-            "en": "left-handed"
           },
           {
             "target": "spontaneamente",
@@ -18025,11 +16119,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "scheggia",
-            "en": "fragment"
+            "en": "splinter"
           },
           {
             "target": "scavo",
-            "en": "digging"
+            "en": "excavation"
           },
           {
             "target": "retata",
@@ -18040,23 +16134,9 @@ export const sections: SectionBlueprint[] = [
             "en": "consult"
           },
           {
-            "target": "stampare",
-            "en": "impress"
-          },
-          {
             "target": "chitarrista",
             "en": "guitarist"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u165",
-        "title": "Common words 4101–4125",
-        "subtitle": "The 4101–4125 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "miscela",
             "en": "mixture"
@@ -18066,12 +16146,8 @@ export const sections: SectionBlueprint[] = [
             "en": "drummer"
           },
           {
-            "target": "comprensivo",
-            "en": "understanding"
-          },
-          {
             "target": "generare",
-            "en": "beget"
+            "en": "breed"
           },
           {
             "target": "comodino",
@@ -18090,28 +16166,30 @@ export const sections: SectionBlueprint[] = [
             "en": "bearer"
           },
           {
-            "target": "aperitivo",
-            "en": "aperitif"
-          },
-          {
-            "target": "ibrido",
-            "en": "hybrid"
-          },
-          {
-            "target": "stravagante",
-            "en": "airy-fairy"
-          },
-          {
             "target": "spuntato",
-            "en": "blunt"
+            "en": "sour"
           },
           {
             "target": "inquilino",
-            "en": "boarder"
+            "en": "tenant"
           },
           {
-            "target": "burattino",
-            "en": "glove puppet"
+            "target": "cranico",
+            "en": "cranial"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u148",
+        "title": "Common words 3676–3700",
+        "subtitle": "The 3676–3700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
+          {
+            "target": "tenerezza",
+            "en": "tenderness"
           },
           {
             "target": "cronologia",
@@ -18119,7 +16197,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "immerso",
-            "en": "absorbed"
+            "en": "immersed"
           },
           {
             "target": "asporto",
@@ -18156,17 +16234,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "manomesso",
             "en": "opened"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u166",
-        "title": "Common words 4126–4150",
-        "subtitle": "The 4126–4150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "acquisizione",
             "en": "acquisition"
@@ -18176,24 +16244,24 @@ export const sections: SectionBlueprint[] = [
             "en": "hypnosis"
           },
           {
-            "target": "tiranno",
-            "en": "tyrant"
-          },
-          {
             "target": "clientela",
             "en": "clientship"
+          },
+          {
+            "target": "spontaneo",
+            "en": "genuine"
           },
           {
             "target": "crudeltà",
             "en": "cruelty"
           },
           {
-            "target": "riattaccare",
-            "en": "restart"
+            "target": "navigare",
+            "en": "navigate"
           },
           {
             "target": "panoramica",
-            "en": "overview"
+            "en": "pan"
           },
           {
             "target": "trattativa",
@@ -18204,8 +16272,12 @@ export const sections: SectionBlueprint[] = [
             "en": "acronym"
           },
           {
+            "target": "cosmico",
+            "en": "enormous"
+          },
+          {
             "target": "fattibile",
-            "en": "doable"
+            "en": "feasible"
           },
           {
             "target": "adattarsi",
@@ -18213,7 +16285,21 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "schizzo",
-            "en": "sketch"
+            "en": "spot"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u149",
+        "title": "Common words 3701–3725",
+        "subtitle": "The 3701–3725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
+          {
+            "target": "favorito",
+            "en": "favourite"
           },
           {
             "target": "Galles",
@@ -18226,6 +16312,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "governativo",
             "en": "governmental"
+          },
+          {
+            "target": "ospitare",
+            "en": "house"
           },
           {
             "target": "svizzero",
@@ -18266,28 +16356,18 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "insulina",
             "en": "insulin"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u167",
-        "title": "Common words 4151–4175",
-        "subtitle": "The 4151–4175 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "lussuria",
             "en": "lust"
           },
           {
-            "target": "pubblicitario",
-            "en": "advertising"
-          },
-          {
             "target": "pesantemente",
             "en": "heavily"
+          },
+          {
+            "target": "sostanzialmente",
+            "en": "essentially"
           },
           {
             "target": "catetere",
@@ -18295,7 +16375,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "passatempo",
-            "en": "diversion"
+            "en": "hobby"
+          },
+          {
+            "target": "insolente",
+            "en": "cheeky"
           },
           {
             "target": "tutela",
@@ -18311,19 +16395,25 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "respingere",
-            "en": "decline"
-          },
-          {
-            "target": "ottava",
-            "en": "octave"
-          },
-          {
-            "target": "plastico",
-            "en": "flexible"
-          },
+            "en": "reject"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u150",
+        "title": "Common words 3726–3750",
+        "subtitle": "The 3726–3750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "crudo",
             "en": "raw"
+          },
+          {
+            "target": "eccitare",
+            "en": "excite"
           },
           {
             "target": "Islanda",
@@ -18339,23 +16429,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "tuttofare",
-            "en": "all-rounder"
+            "en": "handyman"
           },
           {
             "target": "notifica",
             "en": "notification"
           },
           {
-            "target": "soffice",
-            "en": "fluffy"
-          },
-          {
             "target": "adulterio",
             "en": "adultery"
-          },
-          {
-            "target": "parlante",
-            "en": "speaking"
           },
           {
             "target": "sodio",
@@ -18367,7 +16449,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "vibrazione",
-            "en": "quiver"
+            "en": "vibration"
           },
           {
             "target": "burocrazia",
@@ -18376,17 +16458,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Zelanda",
             "en": "Zeeland"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u168",
-        "title": "Common words 4176–4200",
-        "subtitle": "The 4176–4200 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "abusato",
             "en": "abused"
@@ -18408,20 +16480,20 @@ export const sections: SectionBlueprint[] = [
             "en": "investor"
           },
           {
-            "target": "vegetariano",
-            "en": "vegetarian"
+            "target": "applicare",
+            "en": "apply"
+          },
+          {
+            "target": "allenare",
+            "en": "coach"
           },
           {
             "target": "impegnarsi",
-            "en": "endeavor"
+            "en": "engage"
           },
           {
             "target": "rilassare",
             "en": "relax"
-          },
-          {
-            "target": "combustibile",
-            "en": "combustible"
           },
           {
             "target": "santità",
@@ -18434,10 +16506,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "impegnativa",
             "en": "binding"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u151",
+        "title": "Common words 3751–3775",
+        "subtitle": "The 3751–3775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "settanta",
             "en": "seventy"
+          },
+          {
+            "target": "tombola",
+            "en": "bingo"
           },
           {
             "target": "agricoltura",
@@ -18469,34 +16555,24 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "baccano",
-            "en": "racket"
+            "en": "fuss"
           },
           {
             "target": "gonfiore",
-            "en": "bulge"
+            "en": "swelling"
           },
           {
             "target": "cooperazione",
             "en": "co-operation"
           },
           {
-            "target": "avventato",
-            "en": "hasty"
+            "target": "regalare",
+            "en": "give away"
           },
           {
             "target": "remo",
             "en": "oar"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u169",
-        "title": "Common words 4201–4225",
-        "subtitle": "The 4201–4225 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "reclutamento",
             "en": "recruitment"
@@ -18518,10 +16594,6 @@ export const sections: SectionBlueprint[] = [
             "en": "patriot"
           },
           {
-            "target": "oliva",
-            "en": "olive"
-          },
-          {
             "target": "frustrato",
             "en": "frustrated"
           },
@@ -18538,16 +16610,26 @@ export const sections: SectionBlueprint[] = [
             "en": "parson"
           },
           {
-            "target": "incompetente",
-            "en": "incapable"
-          },
-          {
             "target": "restrittivo",
-            "en": "limiting"
+            "en": "restrictive"
           },
           {
             "target": "leucemia",
             "en": "leukaemia"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u152",
+        "title": "Common words 3776–3800",
+        "subtitle": "The 3776–3800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
+          {
+            "target": "investigativo",
+            "en": "investigative"
           },
           {
             "target": "granaio",
@@ -18562,12 +16644,8 @@ export const sections: SectionBlueprint[] = [
             "en": "generosity"
           },
           {
-            "target": "varietà",
-            "en": "diversity"
-          },
-          {
             "target": "contagioso",
-            "en": "catching"
+            "en": "contagious"
           },
           {
             "target": "argilla",
@@ -18578,35 +16656,25 @@ export const sections: SectionBlueprint[] = [
             "en": "decrease"
           },
           {
+            "target": "indubbiamente",
+            "en": "undoubtedly"
+          },
+          {
+            "target": "entità",
+            "en": "extent"
+          },
+          {
             "target": "avena",
             "en": "oats"
           },
           {
-            "target": "residuo",
-            "en": "remainder"
-          },
-          {
-            "target": "congelatore",
-            "en": "freezer"
-          },
-          {
-            "target": "australiano",
-            "en": "Australian"
+            "target": "trambusto",
+            "en": "hustle"
           },
           {
             "target": "glutine",
             "en": "gluten"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u170",
-        "title": "Common words 4226–4250",
-        "subtitle": "The 4226–4250 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "giada",
             "en": "jade"
@@ -18614,10 +16682,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "adattamento",
             "en": "adjustment"
-          },
-          {
-            "target": "picchio",
-            "en": "woodpecker"
           },
           {
             "target": "immunitario",
@@ -18630,6 +16694,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "attivazione",
             "en": "stimulation"
+          },
+          {
+            "target": "delizia",
+            "en": "delight"
           },
           {
             "target": "amuleto",
@@ -18658,14 +16726,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "demenza",
             "en": "dementia"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u153",
+        "title": "Common words 3801–3825",
+        "subtitle": "The 3801–3825 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "entusiasmante",
             "en": "electrifying"
-          },
-          {
-            "target": "mercenario",
-            "en": "mercenary"
           },
           {
             "target": "aggiornare",
@@ -18676,14 +16750,6 @@ export const sections: SectionBlueprint[] = [
             "en": "plantation"
           },
           {
-            "target": "solista",
-            "en": "soloist"
-          },
-          {
-            "target": "incognito",
-            "en": "unfamiliar"
-          },
-          {
             "target": "digerire",
             "en": "master"
           },
@@ -18692,8 +16758,8 @@ export const sections: SectionBlueprint[] = [
             "en": "psychiatry"
           },
           {
-            "target": "trapano",
-            "en": "drill"
+            "target": "collisione",
+            "en": "collision"
           },
           {
             "target": "buttarsi",
@@ -18706,20 +16772,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "rompiscatole",
             "en": "bother"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u171",
-        "title": "Common words 4251–4275",
-        "subtitle": "The 4251–4275 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
+          },
           {
-            "target": "imitare",
-            "en": "imitate"
+            "target": "sovraccarico",
+            "en": "overloaded"
           },
           {
             "target": "azoto",
@@ -18730,12 +16786,8 @@ export const sections: SectionBlueprint[] = [
             "en": "replace"
           },
           {
-            "target": "minerale",
-            "en": "mineral"
-          },
-          {
-            "target": "imposto",
-            "en": "fixed"
+            "target": "scadere",
+            "en": "decline"
           },
           {
             "target": "arrivederla",
@@ -18743,11 +16795,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "tacco",
-            "en": "chock"
-          },
-          {
-            "target": "molle",
-            "en": "flabby"
+            "en": "heel"
           },
           {
             "target": "trincea",
@@ -18774,10 +16822,6 @@ export const sections: SectionBlueprint[] = [
             "en": "Sicily"
           },
           {
-            "target": "esteso",
-            "en": "large"
-          },
-          {
             "target": "abbonamento",
             "en": "subscription"
           },
@@ -18786,12 +16830,34 @@ export const sections: SectionBlueprint[] = [
             "en": "presume"
           },
           {
+            "target": "sermone",
+            "en": "lecture"
+          },
+          {
+            "target": "britannici",
+            "en": "British"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u154",
+        "title": "Common words 3826–3850",
+        "subtitle": "The 3826–3850 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🌍",
+        "vocab": [
+          {
             "target": "ottimismo",
-            "en": "buoyancy"
+            "en": "optimism"
           },
           {
             "target": "melone",
             "en": "melon"
+          },
+          {
+            "target": "Spartaco",
+            "en": "Spartacus"
           },
           {
             "target": "Varsavia",
@@ -18802,34 +16868,16 @@ export const sections: SectionBlueprint[] = [
             "en": "flush"
           },
           {
-            "target": "stampo",
-            "en": "sort"
-          },
-          {
             "target": "Caraibi",
             "en": "Caribbean"
           },
           {
-            "target": "busto",
-            "en": "bust"
+            "target": "inopportuno",
+            "en": "untimely"
           },
           {
-            "target": "occasionale",
-            "en": "casual"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u172",
-        "title": "Common words 4276–4300",
-        "subtitle": "The 4276–4300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
-          {
-            "target": "dominante",
-            "en": "dominant"
+            "target": "busto",
+            "en": "bust"
           },
           {
             "target": "pantera",
@@ -18860,14 +16908,6 @@ export const sections: SectionBlueprint[] = [
             "en": "serial"
           },
           {
-            "target": "disteso",
-            "en": "extended"
-          },
-          {
-            "target": "peccatore",
-            "en": "sinner"
-          },
-          {
             "target": "sifilide",
             "en": "syphilis"
           },
@@ -18877,11 +16917,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "contorno",
-            "en": "contourr"
+            "en": "outline"
           },
           {
             "target": "cerchia",
             "en": "ambit"
+          },
+          {
+            "target": "stanchezza",
+            "en": "tiredness"
           },
           {
             "target": "pareggio",
@@ -18902,7 +16946,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "svelare",
             "en": "uncover"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u155",
+        "title": "Common words 3851–3875",
+        "subtitle": "The 3851–3875 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "esitazione",
             "en": "hesitation"
@@ -18912,31 +16966,13 @@ export const sections: SectionBlueprint[] = [
             "en": "racial"
           },
           {
-            "target": "ripieno",
-            "en": "filled"
-          },
-          {
             "target": "appartenere",
             "en": "belong"
           },
           {
-            "target": "soprannaturale",
-            "en": "celestial"
+            "target": "procurare",
+            "en": "procure"
           },
-          {
-            "target": "crociata",
-            "en": "crucial"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u173",
-        "title": "Common words 4301–4325",
-        "subtitle": "The 4301–4325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
           {
             "target": "esplorazione",
             "en": "exploration"
@@ -18963,7 +16999,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "laccio",
-            "en": "lace"
+            "en": "lasso"
           },
           {
             "target": "poligono",
@@ -18983,7 +17019,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "armeria",
-            "en": "armory"
+            "en": "armoury"
           },
           {
             "target": "valzer",
@@ -19006,12 +17042,12 @@ export const sections: SectionBlueprint[] = [
             "en": "aircraft carrier"
           },
           {
-            "target": "corrispondente",
-            "en": "corresponding"
-          },
-          {
             "target": "lanciatore",
             "en": "thrower"
+          },
+          {
+            "target": "istruito",
+            "en": "cultured"
           },
           {
             "target": "porcellana",
@@ -19020,11 +17056,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "disciplinare",
             "en": "disciplinary"
-          },
-          {
-            "target": "cornuto",
-            "en": "bastard"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u156",
+        "title": "Common words 3876–3900",
+        "subtitle": "The 3876–3900 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "respiratore",
             "en": "respirator"
@@ -19036,17 +17078,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "invadere",
             "en": "invade"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u174",
-        "title": "Common words 4326–4350",
-        "subtitle": "The 4326–4350 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "decima",
             "en": "tithe"
@@ -19062,10 +17094,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "eliminazione",
             "en": "elimination"
-          },
-          {
-            "target": "utente",
-            "en": "user"
           },
           {
             "target": "oracolo",
@@ -19089,7 +17117,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "mitico",
-            "en": "mythic"
+            "en": "mythical"
           },
           {
             "target": "percorsi",
@@ -19109,7 +17137,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "astuzia",
-            "en": "cunning"
+            "en": "ploy"
           },
           {
             "target": "epatite",
@@ -19125,7 +17153,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "trapelare",
-            "en": "filter"
+            "en": "leak"
           },
           {
             "target": "fisco",
@@ -19138,36 +17166,36 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "introduzione",
             "en": "entry"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u157",
+        "title": "Common words 3901–3925",
+        "subtitle": "The 3901–3925 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🧭",
+        "vocab": [
+          {
+            "target": "indurre",
+            "en": "induce"
           },
           {
             "target": "cittadinanza",
             "en": "citizenship"
           },
           {
-            "target": "ricambiare",
-            "en": "repay"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u175",
-        "title": "Common words 4351–4375",
-        "subtitle": "The 4351–4375 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
-        "vocab": [
+            "target": "fondata",
+            "en": "established"
+          },
           {
-            "target": "sondaggio",
-            "en": "canvassing"
+            "target": "invertire",
+            "en": "invert"
           },
           {
             "target": "fiala",
             "en": "vial"
-          },
-          {
-            "target": "stallo",
-            "en": "stalemate"
           },
           {
             "target": "lumaca",
@@ -19211,11 +17239,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "bacheca",
-            "en": "bbs"
+            "en": "bulletin board"
           },
           {
-            "target": "discendente",
-            "en": "descendant"
+            "target": "arrapato",
+            "en": "aroused"
           },
           {
             "target": "cazzeggiare",
@@ -19227,7 +17255,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "divinità",
-            "en": "deity"
+            "en": "divinity"
+          },
+          {
+            "target": "flessibile",
+            "en": "flexible"
           },
           {
             "target": "indovinello",
@@ -19242,31 +17274,23 @@ export const sections: SectionBlueprint[] = [
             "en": "calculate"
           },
           {
-            "target": "stupore",
-            "en": "amazement"
-          },
-          {
             "target": "bullismo",
             "en": "bullying"
-          },
-          {
-            "target": "pseudonimo",
-            "en": "pseudonym"
-          },
-          {
-            "target": "vetta",
-            "en": "peak"
           }
         ]
       },
       {
-        "id": "it-gen-u176",
-        "title": "Common words 4376–4400",
-        "subtitle": "The 4376–4400 most frequent words",
+        "id": "it-gen-u158",
+        "title": "Common words 3926–3950",
+        "subtitle": "The 3926–3950 most frequent words",
         "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
+        "color": "#2B70C9",
+        "icon": "💬",
         "vocab": [
+          {
+            "target": "pseudonimo",
+            "en": "pseudonym"
+          },
           {
             "target": "asfalto",
             "en": "asphalt"
@@ -19276,24 +17300,16 @@ export const sections: SectionBlueprint[] = [
             "en": "negotiation"
           },
           {
-            "target": "decisivo",
-            "en": "decisive"
-          },
-          {
             "target": "gergo",
             "en": "jargon"
           },
           {
-            "target": "epico",
-            "en": "epic"
+            "target": "introdurre",
+            "en": "introduce"
           },
           {
             "target": "deludente",
             "en": "disappointing"
-          },
-          {
-            "target": "purgatorio",
-            "en": "purgatory"
           },
           {
             "target": "nubilato",
@@ -19320,32 +17336,24 @@ export const sections: SectionBlueprint[] = [
             "en": "machinery"
           },
           {
-            "target": "scintillante",
-            "en": "sparkling"
-          },
-          {
-            "target": "eccentrico",
-            "en": "eccentric"
-          },
-          {
-            "target": "meridionale",
-            "en": "southerner"
-          },
-          {
             "target": "Bruxelles",
             "en": "Brussels"
           },
           {
             "target": "distesa",
-            "en": "expanse"
+            "en": "relaxed"
           },
           {
             "target": "metallico",
             "en": "metallic"
           },
           {
-            "target": "sostenitore",
-            "en": "contributing"
+            "target": "pegno",
+            "en": "pledge"
+          },
+          {
+            "target": "imparziale",
+            "en": "impartial"
           },
           {
             "target": "biografia",
@@ -19364,38 +17372,34 @@ export const sections: SectionBlueprint[] = [
             "en": "Suzanne"
           },
           {
-            "target": "Atene",
-            "en": "Athens"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u177",
-        "title": "Common words 4401–4425",
-        "subtitle": "The 4401–4425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
-          {
             "target": "cercapersone",
             "en": "pager"
           },
           {
-            "target": "collettivo",
-            "en": "collective"
+            "target": "velenoso",
+            "en": "evil"
           },
           {
             "target": "perdersi",
             "en": "get lost"
           },
           {
+            "target": "supposizione",
+            "en": "assumption"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u159",
+        "title": "Common words 3951–3975",
+        "subtitle": "The 3951–3975 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🎓",
+        "vocab": [
+          {
             "target": "anatomia",
             "en": "anatomy"
-          },
-          {
-            "target": "impressionare",
-            "en": "shake"
           },
           {
             "target": "replica",
@@ -19403,7 +17407,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "originario",
-            "en": "former"
+            "en": "original"
           },
           {
             "target": "lubrificante",
@@ -19411,11 +17415,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "intrigante",
-            "en": "engaging"
+            "en": "intriguing"
           },
           {
             "target": "abboccato",
             "en": "sweetish"
+          },
+          {
+            "target": "viziato",
+            "en": "foul"
           },
           {
             "target": "tossicodipendente",
@@ -19426,24 +17434,28 @@ export const sections: SectionBlueprint[] = [
             "en": "mandible"
           },
           {
-            "target": "grafico",
-            "en": "graphic"
-          },
-          {
             "target": "parallelo",
             "en": "parallel"
           },
           {
             "target": "estenuante",
-            "en": "enervating"
+            "en": "exhausting"
           },
           {
             "target": "solennemente",
             "en": "solemnly"
           },
           {
+            "target": "manichino",
+            "en": "dummy"
+          },
+          {
             "target": "pasticcino",
             "en": "cake"
+          },
+          {
+            "target": "sosia",
+            "en": "double"
           },
           {
             "target": "giurisprudenza",
@@ -19463,7 +17475,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sensato",
-            "en": "reasonable"
+            "en": "sensible"
           },
           {
             "target": "Federico",
@@ -19471,30 +17483,30 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "contabilità",
-            "en": "bookkeeping"
+            "en": "accounts"
           },
           {
             "target": "pettegolezzo",
             "en": "gossip"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u178",
-        "title": "Common words 4426–4450",
-        "subtitle": "The 4426–4450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "affilato",
-            "en": "keen"
+            "en": "sharp"
           },
           {
             "target": "molecolare",
             "en": "molecular"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u160",
+        "title": "Common words 3976–4000",
+        "subtitle": "The 3976–4000 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "inaffidabile",
             "en": "unreliable"
@@ -19513,7 +17525,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "suoneria",
-            "en": "ring tone"
+            "en": "ringtone"
           },
           {
             "target": "separatamente",
@@ -19537,15 +17549,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "messia",
-            "en": "messiah"
-          },
-          {
-            "target": "disonesto",
-            "en": "deceitful"
-          },
-          {
-            "target": "clemente",
-            "en": "mild"
+            "en": "Messiah"
           },
           {
             "target": "protettivo",
@@ -19564,12 +17568,8 @@ export const sections: SectionBlueprint[] = [
             "en": "northeast"
           },
           {
-            "target": "disgusto",
-            "en": "aversion"
-          },
-          {
             "target": "frizzante",
-            "en": "bubbly"
+            "en": "sparkling"
           },
           {
             "target": "accappatoio",
@@ -19581,22 +17581,16 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "alce",
-            "en": "elk"
+            "en": "moose"
+          },
+          {
+            "target": "opporsi",
+            "en": "fight"
           },
           {
             "target": "ulcera",
             "en": "ulcer"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u179",
-        "title": "Common words 4451–4475",
-        "subtitle": "The 4451–4475 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "invernale",
             "en": "wintry"
@@ -19612,18 +17606,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "estensione",
             "en": "extension"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u161",
+        "title": "Common words 4001–4025",
+        "subtitle": "The 4001–4025 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "anticipare",
             "en": "anticipate"
           },
           {
-            "target": "regale",
-            "en": "royal"
-          },
-          {
             "target": "vitamina",
             "en": "vitamin"
+          },
+          {
+            "target": "insistente",
+            "en": "persistent"
           },
           {
             "target": "tirapiedi",
@@ -19632,10 +17636,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "capezzolo",
             "en": "nipple"
-          },
-          {
-            "target": "elastico",
-            "en": "elastic"
           },
           {
             "target": "cianuro",
@@ -19655,7 +17655,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "stupirsi",
-            "en": "be surprised"
+            "en": "marvel"
           },
           {
             "target": "lavastoviglie",
@@ -19678,6 +17678,10 @@ export const sections: SectionBlueprint[] = [
             "en": "fleece"
           },
           {
+            "target": "tinta",
+            "en": "color"
+          },
+          {
             "target": "parzialmente",
             "en": "partly"
           },
@@ -19696,17 +17700,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "potassio",
             "en": "potassium"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u180",
-        "title": "Common words 4476–4500",
-        "subtitle": "The 4476–4500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "zattera",
             "en": "raft"
@@ -19722,7 +17716,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "dinamica",
             "en": "dynamics"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u162",
+        "title": "Common words 4026–4050",
+        "subtitle": "The 4026–4050 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "indifeso",
             "en": "defenceless"
@@ -19733,7 +17737,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "pubblicazione",
-            "en": "issue"
+            "en": "publication"
+          },
+          {
+            "target": "cortesemente",
+            "en": "courteously"
           },
           {
             "target": "discriminazione",
@@ -19761,7 +17769,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "relativo",
-            "en": "connected"
+            "en": "related"
           },
           {
             "target": "sussidio",
@@ -19772,20 +17780,8 @@ export const sections: SectionBlueprint[] = [
             "en": "commemoration"
           },
           {
-            "target": "alterare",
-            "en": "adulterate"
-          },
-          {
-            "target": "rinvio",
-            "en": "cross-reference"
-          },
-          {
             "target": "eclissi",
             "en": "eclipse"
-          },
-          {
-            "target": "singolare",
-            "en": "singular"
           },
           {
             "target": "segugio",
@@ -19806,20 +17802,18 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "mittente",
             "en": "sender"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u181",
-        "title": "Common words 4501–4525",
-        "subtitle": "The 4501–4525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "ovale",
             "en": "oval"
+          },
+          {
+            "target": "clemenza",
+            "en": "clemency"
+          },
+          {
+            "target": "tablet",
+            "en": "tablet computer"
           },
           {
             "target": "espellere",
@@ -19832,14 +17826,20 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "mandarino",
             "en": "mandarin"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u163",
+        "title": "Common words 4051–4075",
+        "subtitle": "The 4051–4075 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "acquisire",
-            "en": "acquire"
-          },
-          {
-            "target": "cubano",
-            "en": "Cuban"
+            "en": "gain"
           },
           {
             "target": "liquidazione",
@@ -19850,16 +17850,12 @@ export const sections: SectionBlueprint[] = [
             "en": "extradition"
           },
           {
-            "target": "massiccio",
-            "en": "glaring"
-          },
-          {
-            "target": "imbranato",
-            "en": "awkard"
-          },
-          {
             "target": "piagnucolare",
             "en": "whimper"
+          },
+          {
+            "target": "interessamento",
+            "en": "interest"
           },
           {
             "target": "irascibile",
@@ -19891,7 +17887,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "successivamente",
-            "en": "after"
+            "en": "later"
+          },
+          {
+            "target": "ricezione",
+            "en": "catching"
           },
           {
             "target": "ombelico",
@@ -19899,11 +17899,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "indolore",
-            "en": "pain-free"
-          },
-          {
-            "target": "spinato",
-            "en": "engrailed"
+            "en": "painless"
           },
           {
             "target": "ahimè",
@@ -19916,17 +17912,7 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "posato",
             "en": "sane"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u182",
-        "title": "Common words 4526–4550",
-        "subtitle": "The 4526–4550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "becchino",
             "en": "gravedigger"
@@ -19936,32 +17922,38 @@ export const sections: SectionBlueprint[] = [
             "en": "Herman"
           },
           {
-            "target": "primitivo",
-            "en": "crude"
-          },
-          {
             "target": "lastra",
             "en": "plate"
           },
           {
             "target": "raggiungibile",
-            "en": "erreichbar"
+            "en": "reachable"
           },
           {
             "target": "sospettoso",
-            "en": "distrustful"
+            "en": "suspicious"
           },
           {
             "target": "intercettazione",
             "en": "interception"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u164",
+        "title": "Common words 4076–4100",
+        "subtitle": "The 4076–4100 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "adolescenza",
             "en": "adolescence"
           },
           {
-            "target": "riposarsi",
-            "en": "alight"
+            "target": "lacerazione",
+            "en": "distress"
           },
           {
             "target": "tossina",
@@ -19972,12 +17964,12 @@ export const sections: SectionBlueprint[] = [
             "en": "infallible"
           },
           {
-            "target": "interfaccia",
-            "en": "interface"
+            "target": "finanziamento",
+            "en": "backing"
           },
           {
-            "target": "commercialista",
-            "en": "tax advisor"
+            "target": "interfaccia",
+            "en": "interface"
           },
           {
             "target": "psicotico",
@@ -19990,6 +17982,14 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "tropicale",
             "en": "tropical"
+          },
+          {
+            "target": "accontentare",
+            "en": "satisfy"
+          },
+          {
+            "target": "noleggiare",
+            "en": "chart"
           },
           {
             "target": "alligatore",
@@ -20005,7 +18005,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sovietico",
-            "en": "soviet"
+            "en": "Soviet"
           },
           {
             "target": "decorato",
@@ -20024,26 +18024,20 @@ export const sections: SectionBlueprint[] = [
             "en": "communism"
           },
           {
+            "target": "intercettare",
+            "en": "intercept"
+          },
+          {
             "target": "sostituzione",
             "en": "substitution"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u183",
-        "title": "Common words 4551–4575",
-        "subtitle": "The 4551–4575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "improvvisazione",
             "en": "improvisation"
           },
           {
             "target": "pomiciare",
-            "en": "cuddle"
+            "en": "neck"
           },
           {
             "target": "merdoso",
@@ -20051,23 +18045,29 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "provvisorio",
-            "en": "interim"
-          },
+            "en": "provisional"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u165",
+        "title": "Common words 4101–4125",
+        "subtitle": "The 4101–4125 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "seminato",
             "en": "planted"
-          },
-          {
-            "target": "Altissimo",
-            "en": "Almighty"
           },
           {
             "target": "Cupido",
             "en": "Cupid"
           },
           {
-            "target": "rozzo",
-            "en": "coarse"
+            "target": "globo",
+            "en": "globe"
           },
           {
             "target": "pizzeria",
@@ -20080,6 +18080,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "verbo",
             "en": "verb"
+          },
+          {
+            "target": "sommerso",
+            "en": "black"
           },
           {
             "target": "gravitazionale",
@@ -20095,7 +18099,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "sanità",
-            "en": "good health"
+            "en": "health"
           },
           {
             "target": "incentivo",
@@ -20107,7 +18111,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "schiacciante",
-            "en": "crushing"
+            "en": "overwhelming"
           },
           {
             "target": "plurale",
@@ -20118,38 +18122,32 @@ export const sections: SectionBlueprint[] = [
             "en": "avidity"
           },
           {
-            "target": "assorbire",
-            "en": "absorb"
+            "target": "intenzionale",
+            "en": "deliberate"
           },
           {
-            "target": "bagliore",
-            "en": "blaze"
+            "target": "assorbire",
+            "en": "absorb"
           },
           {
             "target": "salina",
             "en": "saltworks"
           },
           {
-            "target": "tampone",
-            "en": "stopgap"
+            "target": "accuratamente",
+            "en": "accurately"
           },
           {
             "target": "colesterolo",
             "en": "cholesterol"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u184",
-        "title": "Common words 4576–4600",
-        "subtitle": "The 4576–4600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
+          },
+          {
+            "target": "perspicace",
+            "en": "perceptive"
+          },
           {
             "target": "riflessione",
-            "en": "consideration"
+            "en": "reflection"
           },
           {
             "target": "vangelo",
@@ -20158,18 +18156,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "pesare",
             "en": "weigh"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u166",
+        "title": "Common words 4126–4150",
+        "subtitle": "The 4126–4150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "avamposto",
             "en": "outpost"
           },
           {
-            "target": "matematico",
-            "en": "mathematical"
+            "target": "cordiale",
+            "en": "cordial"
+          },
+          {
+            "target": "paradosso",
+            "en": "paradox"
           },
           {
             "target": "usanza",
-            "en": "tradition"
+            "en": "ways"
           },
           {
             "target": "platino",
@@ -20177,23 +18189,23 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "subdolo",
-            "en": "deceitful sneaky"
+            "en": "sly"
           },
           {
             "target": "centrato",
             "en": "banded"
           },
           {
-            "target": "diplomato",
-            "en": "graduate"
+            "target": "contrattempo",
+            "en": "mishap"
+          },
+          {
+            "target": "giustamente",
+            "en": "justly"
           },
           {
             "target": "inestimabile",
             "en": "inestimable"
-          },
-          {
-            "target": "motivato",
-            "en": "explained"
           },
           {
             "target": "frizione",
@@ -20208,8 +18220,16 @@ export const sections: SectionBlueprint[] = [
             "en": "pound"
           },
           {
-            "target": "compositore",
-            "en": "composer"
+            "target": "congregazione",
+            "en": "congregation"
+          },
+          {
+            "target": "celebre",
+            "en": "well-known"
+          },
+          {
+            "target": "colossale",
+            "en": "colossal"
           },
           {
             "target": "motosega",
@@ -20229,15 +18249,11 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "espandere",
-            "en": "enlarge"
+            "en": "expand"
           },
           {
             "target": "autostop",
             "en": "hitchhiking"
-          },
-          {
-            "target": "porgere",
-            "en": "declaim"
           },
           {
             "target": "giraffa",
@@ -20246,32 +18262,28 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "ceramica",
             "en": "pottery"
+          },
+          {
+            "target": "indimenticabile",
+            "en": "unforgettable"
           }
         ]
       },
       {
-        "id": "it-gen-u185",
-        "title": "Common words 4601–4625",
-        "subtitle": "The 4601–4625 most frequent words",
+        "id": "it-gen-u167",
+        "title": "Common words 4151–4175",
+        "subtitle": "The 4151–4175 most frequent words",
         "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
+        "color": "#FFC800",
+        "icon": "🧭",
         "vocab": [
           {
-            "target": "indimenticabile",
-            "en": "unforgettable"
-          },
-          {
-            "target": "primogenito",
-            "en": "firstborn"
-          },
-          {
-            "target": "lino",
-            "en": "linen"
+            "target": "battuti",
+            "en": "beaten"
           },
           {
             "target": "schiacciata",
-            "en": "dunk"
+            "en": "smash"
           },
           {
             "target": "ginecologo",
@@ -20298,32 +18310,32 @@ export const sections: SectionBlueprint[] = [
             "en": "talk"
           },
           {
-            "target": "filato",
-            "en": "spun"
-          },
-          {
             "target": "inarrestabile",
-            "en": "incessant"
+            "en": "unstoppable"
           },
           {
             "target": "reclutare",
-            "en": "enlist"
+            "en": "recruit"
           },
           {
             "target": "poetico",
             "en": "poetical"
           },
           {
+            "target": "imponente",
+            "en": "imposing"
+          },
+          {
             "target": "formalmente",
             "en": "formally"
           },
           {
-            "target": "avorio",
-            "en": "ivory"
+            "target": "infinitamente",
+            "en": "enormously"
           },
           {
-            "target": "croccante",
-            "en": "crisp"
+            "target": "avorio",
+            "en": "ivory"
           },
           {
             "target": "dalia",
@@ -20331,7 +18343,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "rotolo",
-            "en": "reel"
+            "en": "roll"
           },
           {
             "target": "pettine",
@@ -20339,11 +18351,15 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "rafforzare",
-            "en": "reinforce"
+            "en": "strengthen"
           },
           {
             "target": "accelerazione",
             "en": "acceleration"
+          },
+          {
+            "target": "veggente",
+            "en": "clairvoyant"
           },
           {
             "target": "spillo",
@@ -20356,40 +18372,32 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "premeditato",
             "en": "premeditated"
+          },
+          {
+            "target": "tirannia",
+            "en": "tyranny"
           }
         ]
       },
       {
-        "id": "it-gen-u186",
-        "title": "Common words 4626–4650",
-        "subtitle": "The 4626–4650 most frequent words",
+        "id": "it-gen-u168",
+        "title": "Common words 4176–4200",
+        "subtitle": "The 4176–4200 most frequent words",
         "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
+        "color": "#00CD9C",
+        "icon": "💬",
         "vocab": [
           {
-            "target": "blindato",
-            "en": "armored"
-          },
-          {
             "target": "meravigliosamente",
-            "en": "extraordinarily"
+            "en": "wonderfully"
           },
           {
             "target": "smeraldo",
             "en": "emerald"
           },
           {
-            "target": "insicuro",
-            "en": "insecure"
-          },
-          {
             "target": "Ilaria",
             "en": "Hilary"
-          },
-          {
-            "target": "disabile",
-            "en": "disabled"
           },
           {
             "target": "superstizione",
@@ -20401,15 +18409,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "superstiti",
-            "en": "surviving"
+            "en": "survivors"
           },
           {
             "target": "criceto",
             "en": "hamster"
           },
           {
-            "target": "scandaloso",
-            "en": "excessive"
+            "target": "assoluzione",
+            "en": "absolution"
+          },
+          {
+            "target": "digiuno",
+            "en": "fasting"
           },
           {
             "target": "passerella",
@@ -20421,27 +18433,27 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "rispettoso",
-            "en": "deferential"
-          },
-          {
-            "target": "forca",
-            "en": "crutch"
-          },
-          {
-            "target": "socialista",
-            "en": "socialist"
+            "en": "respectful"
           },
           {
             "target": "imprudente",
-            "en": "careless"
+            "en": "imprudent"
           },
           {
             "target": "imporre",
             "en": "impose"
           },
           {
+            "target": "impiccagione",
+            "en": "hanging"
+          },
+          {
             "target": "precedentemente",
             "en": "previously"
+          },
+          {
+            "target": "tuttora",
+            "en": "still"
           },
           {
             "target": "bisnonno",
@@ -20452,6 +18464,10 @@ export const sections: SectionBlueprint[] = [
             "en": "psychosis"
           },
           {
+            "target": "animato",
+            "en": "alive"
+          },
+          {
             "target": "teoricamente",
             "en": "theoretically"
           },
@@ -20460,23 +18476,9 @@ export const sections: SectionBlueprint[] = [
             "en": "disadvantage"
           },
           {
-            "target": "olocausto",
-            "en": "holocaust"
-          },
-          {
             "target": "geografia",
             "en": "geography"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u187",
-        "title": "Common words 4651–4675",
-        "subtitle": "The 4651–4675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "benefattore",
             "en": "benefactor"
@@ -20484,14 +18486,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "lattuga",
             "en": "lettuce"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u169",
+        "title": "Common words 4201–4225",
+        "subtitle": "The 4201–4225 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "sorellastra",
             "en": "stepsister"
           },
           {
             "target": "socievole",
-            "en": "friendly"
+            "en": "sociable"
           },
           {
             "target": "Dublino",
@@ -20518,6 +18530,10 @@ export const sections: SectionBlueprint[] = [
             "en": "groin"
           },
           {
+            "target": "apprendimento",
+            "en": "learning"
+          },
+          {
             "target": "schizofrenia",
             "en": "schizophrenia"
           },
@@ -20535,7 +18551,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "distacco",
-            "en": "detaching"
+            "en": "detachment"
           },
           {
             "target": "motorino",
@@ -20546,14 +18562,6 @@ export const sections: SectionBlueprint[] = [
             "en": "hereditary"
           },
           {
-            "target": "organico",
-            "en": "staff"
-          },
-          {
-            "target": "portoghese",
-            "en": "Portuguese"
-          },
-          {
             "target": "tubercolosi",
             "en": "tuberculosis"
           },
@@ -20562,8 +18570,8 @@ export const sections: SectionBlueprint[] = [
             "en": "virginity"
           },
           {
-            "target": "inventore",
-            "en": "inventive"
+            "target": "apparente",
+            "en": "apparent"
           },
           {
             "target": "metano",
@@ -20576,24 +18584,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "grillo",
             "en": "cricket"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u188",
-        "title": "Common words 4676–4700",
-        "subtitle": "The 4676–4700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "dedurre",
             "en": "deduce"
-          },
-          {
-            "target": "belga",
-            "en": "Belgian"
           },
           {
             "target": "canile",
@@ -20602,7 +18596,17 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "operando",
             "en": "operand"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u170",
+        "title": "Common words 4226–4250",
+        "subtitle": "The 4226–4250 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "cerniera",
             "en": "zip"
@@ -20616,10 +18620,6 @@ export const sections: SectionBlueprint[] = [
             "en": "manager"
           },
           {
-            "target": "disfare",
-            "en": "destroy"
-          },
-          {
             "target": "terapeuta",
             "en": "therapist"
           },
@@ -20630,10 +18630,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "dittatore",
             "en": "dictator"
-          },
-          {
-            "target": "maneggiare",
-            "en": "administer"
           },
           {
             "target": "rinoceronte",
@@ -20660,24 +18656,24 @@ export const sections: SectionBlueprint[] = [
             "en": "car wash"
           },
           {
+            "target": "insabbiare",
+            "en": "cover up"
+          },
+          {
             "target": "Ciro",
             "en": "Cyrus"
           },
           {
-            "target": "mozzo",
-            "en": "hub"
+            "target": "estremità",
+            "en": "extremity"
           },
           {
-            "target": "fitta",
-            "en": "dense"
+            "target": "imposta",
+            "en": "tax"
           },
           {
             "target": "ventilatore",
             "en": "mechanical fan"
-          },
-          {
-            "target": "scorretto",
-            "en": "impolite"
           },
           {
             "target": "letame",
@@ -20686,17 +18682,11 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "Paola",
             "en": "Paula"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u189",
-        "title": "Common words 4701–4725",
-        "subtitle": "The 4701–4725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
+          },
+          {
+            "target": "abbondante",
+            "en": "loose"
+          },
           {
             "target": "sfruttamento",
             "en": "exploitation"
@@ -20704,10 +18694,6 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "gotta",
             "en": "gout"
-          },
-          {
-            "target": "scarichi",
-            "en": "relaxed"
           },
           {
             "target": "radiazione",
@@ -20720,14 +18706,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "cessare",
             "en": "cease"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u171",
+        "title": "Common words 4251–4275",
+        "subtitle": "The 4251–4275 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "sparizione",
             "en": "disappearance"
           },
           {
-            "target": "motociclista",
-            "en": "biker"
+            "target": "fiducioso",
+            "en": "confident"
           },
           {
             "target": "minaccioso",
@@ -20738,12 +18734,12 @@ export const sections: SectionBlueprint[] = [
             "en": "cabinetmaker"
           },
           {
-            "target": "trave",
-            "en": "beam"
+            "target": "rammarico",
+            "en": "regret"
           },
           {
-            "target": "ingrassare",
-            "en": "fatten"
+            "target": "trave",
+            "en": "beam"
           },
           {
             "target": "ordinazione",
@@ -20754,16 +18750,12 @@ export const sections: SectionBlueprint[] = [
             "en": "skating"
           },
           {
-            "target": "ostinato",
-            "en": "stubborn"
-          },
-          {
-            "target": "incoronazione",
-            "en": "coronation"
-          },
-          {
             "target": "asciugatrice",
             "en": "clothes dryer"
+          },
+          {
+            "target": "appieno",
+            "en": "fully"
           },
           {
             "target": "valutato",
@@ -20790,50 +18782,28 @@ export const sections: SectionBlueprint[] = [
             "en": "delegation"
           },
           {
-            "target": "mantenimento",
-            "en": "conservation"
-          },
-          {
             "target": "osceno",
             "en": "obscene"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u190",
-        "title": "Common words 4726–4750",
-        "subtitle": "The 4726–4750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "ronda",
-            "en": "round"
+            "en": "patrol"
+          },
+          {
+            "target": "civico",
+            "en": "civic"
           },
           {
             "target": "saloon",
             "en": "porterhouse"
           },
           {
-            "target": "scontroso",
-            "en": "cantankerous"
-          },
-          {
-            "target": "incerto",
-            "en": "doubtful"
-          },
-          {
             "target": "egoismo",
-            "en": "egoism"
+            "en": "selfishness"
           },
           {
             "target": "solidarietà",
             "en": "solidarity"
-          },
-          {
-            "target": "rigore",
-            "en": "harshness"
           },
           {
             "target": "sperduto",
@@ -20846,10 +18816,24 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "urna",
             "en": "urn"
-          },
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u172",
+        "title": "Common words 4276–4300",
+        "subtitle": "The 4276–4300 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "indistruttibile",
             "en": "indestructible"
+          },
+          {
+            "target": "incertezza",
+            "en": "uncertainty"
           },
           {
             "target": "umidità",
@@ -20861,27 +18845,39 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "immaturo",
-            "en": "childish"
-          },
-          {
-            "target": "pio",
-            "en": "pious"
+            "en": "immature"
           },
           {
             "target": "rovesciare",
             "en": "spill"
           },
           {
-            "target": "colmo",
-            "en": "full"
+            "target": "fazione",
+            "en": "faction"
+          },
+          {
+            "target": "pacca",
+            "en": "smack"
+          },
+          {
+            "target": "incomprensibile",
+            "en": "incomprehensible"
           },
           {
             "target": "mischiare",
-            "en": "blend"
+            "en": "mix"
           },
           {
             "target": "bipolare",
             "en": "bipolar"
+          },
+          {
+            "target": "irritato",
+            "en": "annoyed"
+          },
+          {
+            "target": "ricreazione",
+            "en": "recess"
           },
           {
             "target": "ottica",
@@ -20900,30 +18896,20 @@ export const sections: SectionBlueprint[] = [
             "en": "concealment"
           },
           {
-            "target": "rullo",
-            "en": "beating"
+            "target": "mattatoio",
+            "en": "abattoir"
           },
           {
             "target": "selezionato",
             "en": "selected"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u191",
-        "title": "Common words 4751–4775",
-        "subtitle": "The 4751–4775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "terme",
             "en": "spa"
           },
           {
             "target": "ematoma",
-            "en": "haematomna"
+            "en": "hematoma"
           },
           {
             "target": "accecato",
@@ -20938,9 +18924,19 @@ export const sections: SectionBlueprint[] = [
             "en": "clavicle"
           },
           {
-            "target": "clinico",
-            "en": "clinical"
-          },
+            "target": "renale",
+            "en": "renal"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u173",
+        "title": "Common words 4301–4325",
+        "subtitle": "The 4301–4325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "magicamente",
             "en": "magically"
@@ -20948,6 +18944,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "affogato",
             "en": "drowned"
+          },
+          {
+            "target": "telo",
+            "en": "cloth"
           },
           {
             "target": "contaminazione",
@@ -20958,12 +18958,12 @@ export const sections: SectionBlueprint[] = [
             "en": "turnip"
           },
           {
-            "target": "intimidire",
-            "en": "frighten"
+            "target": "burrone",
+            "en": "ravine"
           },
           {
-            "target": "flagrante",
-            "en": "evident"
+            "target": "intimidire",
+            "en": "intimidate"
           },
           {
             "target": "frodo",
@@ -20971,7 +18971,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "deviare",
-            "en": "deflect"
+            "en": "divert"
           },
           {
             "target": "Zurigo",
@@ -20987,7 +18987,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "turistico",
-            "en": "tour"
+            "en": "touristic"
           },
           {
             "target": "prude",
@@ -20998,10 +18998,6 @@ export const sections: SectionBlueprint[] = [
             "en": "lyre"
           },
           {
-            "target": "consumare",
-            "en": "consume"
-          },
-          {
             "target": "esibirsi",
             "en": "perform"
           },
@@ -21010,23 +19006,9 @@ export const sections: SectionBlueprint[] = [
             "en": "cinematographic"
           },
           {
-            "target": "femminista",
-            "en": "feminist"
-          },
-          {
             "target": "Giamaica",
             "en": "Jamaica"
-          }
-        ]
-      },
-      {
-        "id": "it-gen-u192",
-        "title": "Common words 4776–4800",
-        "subtitle": "The 4776–4800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "narratore",
             "en": "narrator"
@@ -21034,6 +19016,10 @@ export const sections: SectionBlueprint[] = [
           {
             "target": "stupidità",
             "en": "stupidity"
+          },
+          {
+            "target": "temperamento",
+            "en": "temperament"
           },
           {
             "target": "Vilma",
@@ -21048,24 +19034,30 @@ export const sections: SectionBlueprint[] = [
             "en": "attending"
           },
           {
+            "target": "annientare",
+            "en": "annihilate"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u174",
+        "title": "Common words 4326–4350",
+        "subtitle": "The 4326–4350 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🌍",
+        "vocab": [
+          {
             "target": "improvvisato",
-            "en": "ad-libbed"
+            "en": "extempore"
           },
           {
             "target": "abbronzatura",
             "en": "suntan"
           },
           {
-            "target": "ricorrente",
-            "en": "recurrent"
-          },
-          {
             "target": "zingaro",
-            "en": "Romany"
-          },
-          {
-            "target": "randagio",
-            "en": "wandering"
+            "en": "gypsy"
           },
           {
             "target": "umiliare",
@@ -21093,7 +19085,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ostruzione",
-            "en": "clogging"
+            "en": "obstruction"
           },
           {
             "target": "distruttore",
@@ -21112,20 +19104,2028 @@ export const sections: SectionBlueprint[] = [
             "en": "falcon"
           },
           {
-            "target": "microchip",
-            "en": "chip"
-          },
-          {
-            "target": "accenno",
-            "en": "hint"
-          },
-          {
             "target": "biberon",
             "en": "baby's bottle"
           },
           {
             "target": "vantarsi",
             "en": "boast"
+          },
+          {
+            "target": "Medioevo",
+            "en": "Middle Ages"
+          },
+          {
+            "target": "femore",
+            "en": "femur"
+          },
+          {
+            "target": "carestia",
+            "en": "famine"
+          },
+          {
+            "target": "allibratore",
+            "en": "bookmaker"
+          },
+          {
+            "target": "ramanzina",
+            "en": "telling-off"
+          },
+          {
+            "target": "nesso",
+            "en": "nexus"
+          },
+          {
+            "target": "palma",
+            "en": "palm"
+          },
+          {
+            "target": "grammo",
+            "en": "gram"
+          },
+          {
+            "target": "ernia",
+            "en": "hernia"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u175",
+        "title": "Common words 4351–4375",
+        "subtitle": "The 4351–4375 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🍽️",
+        "vocab": [
+          {
+            "target": "indifferenza",
+            "en": "indifference"
+          },
+          {
+            "target": "ricaricare",
+            "en": "rewind"
+          },
+          {
+            "target": "scalata",
+            "en": "climb"
+          },
+          {
+            "target": "arcivescovo",
+            "en": "archbishop"
+          },
+          {
+            "target": "espressamente",
+            "en": "expressly"
+          },
+          {
+            "target": "infuriare",
+            "en": "rage"
+          },
+          {
+            "target": "trota",
+            "en": "trout"
+          },
+          {
+            "target": "ricercatore",
+            "en": "researcher"
+          },
+          {
+            "target": "pallacanestro",
+            "en": "basketball"
+          },
+          {
+            "target": "pattinare",
+            "en": "skate"
+          },
+          {
+            "target": "galante",
+            "en": "gallant"
+          },
+          {
+            "target": "elettromagnetico",
+            "en": "electromagnetic"
+          },
+          {
+            "target": "autocontrollo",
+            "en": "self-control"
+          },
+          {
+            "target": "sgabuzzino",
+            "en": "boxroom"
+          },
+          {
+            "target": "preferibilmente",
+            "en": "preferably"
+          },
+          {
+            "target": "approssimativamente",
+            "en": "approximately"
+          },
+          {
+            "target": "miniatura",
+            "en": "miniature"
+          },
+          {
+            "target": "frana",
+            "en": "landslide"
+          },
+          {
+            "target": "dosaggio",
+            "en": "dosage"
+          },
+          {
+            "target": "propulsione",
+            "en": "propulsion"
+          },
+          {
+            "target": "carrozzeria",
+            "en": "bodywork"
+          },
+          {
+            "target": "fornitura",
+            "en": "supply"
+          },
+          {
+            "target": "laguna",
+            "en": "lagoon"
+          },
+          {
+            "target": "elettricista",
+            "en": "electrician"
+          },
+          {
+            "target": "riluttante",
+            "en": "loath"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u176",
+        "title": "Common words 4376–4400",
+        "subtitle": "The 4376–4400 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🏙️",
+        "vocab": [
+          {
+            "target": "assassinare",
+            "en": "assassinate"
+          },
+          {
+            "target": "interiora",
+            "en": "bowels"
+          },
+          {
+            "target": "residenziale",
+            "en": "resident"
+          },
+          {
+            "target": "donnaiolo",
+            "en": "womanizer"
+          },
+          {
+            "target": "secchione",
+            "en": "bookworm"
+          },
+          {
+            "target": "ostilità",
+            "en": "enmity"
+          },
+          {
+            "target": "servitù",
+            "en": "servitude"
+          },
+          {
+            "target": "fusa",
+            "en": "melted"
+          },
+          {
+            "target": "lamentela",
+            "en": "complaint"
+          },
+          {
+            "target": "riscrivere",
+            "en": "rewrite"
+          },
+          {
+            "target": "cacao",
+            "en": "cocoa"
+          },
+          {
+            "target": "truppa",
+            "en": "troop"
+          },
+          {
+            "target": "maggiorenne",
+            "en": "major"
+          },
+          {
+            "target": "contrastare",
+            "en": "hinder"
+          },
+          {
+            "target": "fraintendere",
+            "en": "misunderstand"
+          },
+          {
+            "target": "Elio",
+            "en": "helium"
+          },
+          {
+            "target": "genocidio",
+            "en": "genocide"
+          },
+          {
+            "target": "ribalta",
+            "en": "flap"
+          },
+          {
+            "target": "falsificare",
+            "en": "counterfeit"
+          },
+          {
+            "target": "suscettibile",
+            "en": "capable"
+          },
+          {
+            "target": "battista",
+            "en": "Baptist"
+          },
+          {
+            "target": "pneumatico",
+            "en": "tire"
+          },
+          {
+            "target": "prassi",
+            "en": "praxis"
+          },
+          {
+            "target": "intestinale",
+            "en": "intestinal"
+          },
+          {
+            "target": "distorsione",
+            "en": "twist"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u177",
+        "title": "Common words 4401–4425",
+        "subtitle": "The 4401–4425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
+          {
+            "target": "stratagemma",
+            "en": "stratagem"
+          },
+          {
+            "target": "cetriolo",
+            "en": "cucumber"
+          },
+          {
+            "target": "frazione",
+            "en": "fraction"
+          },
+          {
+            "target": "santificato",
+            "en": "sanctified"
+          },
+          {
+            "target": "grafica",
+            "en": "graphic design"
+          },
+          {
+            "target": "lavorativo",
+            "en": "tillable"
+          },
+          {
+            "target": "complicazione",
+            "en": "complication"
+          },
+          {
+            "target": "problematico",
+            "en": "troublesome"
+          },
+          {
+            "target": "scroto",
+            "en": "scrotum"
+          },
+          {
+            "target": "straordinariamente",
+            "en": "extraordinarily"
+          },
+          {
+            "target": "egocentrico",
+            "en": "egocentric"
+          },
+          {
+            "target": "auricolare",
+            "en": "auricular"
+          },
+          {
+            "target": "abituare",
+            "en": "accustom"
+          },
+          {
+            "target": "monologo",
+            "en": "monologue"
+          },
+          {
+            "target": "pallavolo",
+            "en": "volleyball"
+          },
+          {
+            "target": "ubriacarsi",
+            "en": "get drunk"
+          },
+          {
+            "target": "falò",
+            "en": "bonfire"
+          },
+          {
+            "target": "argenteria",
+            "en": "silversmithing"
+          },
+          {
+            "target": "sufficientemente",
+            "en": "sufficiently"
+          },
+          {
+            "target": "lardo",
+            "en": "fat"
+          },
+          {
+            "target": "inchiodato",
+            "en": "nailed"
+          },
+          {
+            "target": "benzinaio",
+            "en": "pump attendant"
+          },
+          {
+            "target": "turismo",
+            "en": "tourism"
+          },
+          {
+            "target": "civetta",
+            "en": "owl"
+          },
+          {
+            "target": "stasi",
+            "en": "standstill"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u178",
+        "title": "Common words 4426–4450",
+        "subtitle": "The 4426–4450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
+          {
+            "target": "vagante",
+            "en": "roaming"
+          },
+          {
+            "target": "gadget",
+            "en": "widget"
+          },
+          {
+            "target": "repertorio",
+            "en": "repertoire"
+          },
+          {
+            "target": "nullità",
+            "en": "nobody"
+          },
+          {
+            "target": "Amburgo",
+            "en": "Hamburg"
+          },
+          {
+            "target": "inclinazione",
+            "en": "pitch"
+          },
+          {
+            "target": "bollettino",
+            "en": "bulletin"
+          },
+          {
+            "target": "abominio",
+            "en": "abomination"
+          },
+          {
+            "target": "sidro",
+            "en": "cider"
+          },
+          {
+            "target": "leggerezza",
+            "en": "lightness"
+          },
+          {
+            "target": "severamente",
+            "en": "strictly"
+          },
+          {
+            "target": "dialisi",
+            "en": "dialysis"
+          },
+          {
+            "target": "teiera",
+            "en": "teapot"
+          },
+          {
+            "target": "chemioterapia",
+            "en": "chemotherapy"
+          },
+          {
+            "target": "scuolabus",
+            "en": "school bus"
+          },
+          {
+            "target": "riccone",
+            "en": "moneybags"
+          },
+          {
+            "target": "perlustrare",
+            "en": "scour"
+          },
+          {
+            "target": "aquilone",
+            "en": "kite"
+          },
+          {
+            "target": "acconciatura",
+            "en": "hairstyle"
+          },
+          {
+            "target": "maternità",
+            "en": "motherhood"
+          },
+          {
+            "target": "tostato",
+            "en": "toasted"
+          },
+          {
+            "target": "gratuitamente",
+            "en": "gratuitously"
+          },
+          {
+            "target": "cervellone",
+            "en": "brainy"
+          },
+          {
+            "target": "artrite",
+            "en": "arthritis"
+          },
+          {
+            "target": "pilastro",
+            "en": "pier"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u179",
+        "title": "Common words 4451–4475",
+        "subtitle": "The 4451–4475 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🎓",
+        "vocab": [
+          {
+            "target": "zitella",
+            "en": "spinster"
+          },
+          {
+            "target": "mediatore",
+            "en": "mediator"
+          },
+          {
+            "target": "reliquia",
+            "en": "remains"
+          },
+          {
+            "target": "vanità",
+            "en": "vanity"
+          },
+          {
+            "target": "Seul",
+            "en": "Seoul"
+          },
+          {
+            "target": "culmine",
+            "en": "height"
+          },
+          {
+            "target": "dirupo",
+            "en": "cliff"
+          },
+          {
+            "target": "inevitabilmente",
+            "en": "inevitably"
+          },
+          {
+            "target": "ricarica",
+            "en": "refill"
+          },
+          {
+            "target": "gerarchia",
+            "en": "hierarchy"
+          },
+          {
+            "target": "diffamazione",
+            "en": "defamation"
+          },
+          {
+            "target": "scrigno",
+            "en": "casket"
+          },
+          {
+            "target": "duplice",
+            "en": "twofold"
+          },
+          {
+            "target": "neutralizzare",
+            "en": "neutralize"
+          },
+          {
+            "target": "laghetto",
+            "en": "lakelet"
+          },
+          {
+            "target": "emissario",
+            "en": "emissary"
+          },
+          {
+            "target": "bibliotecario",
+            "en": "librarian"
+          },
+          {
+            "target": "lingerie",
+            "en": "undergarment"
+          },
+          {
+            "target": "sterminio",
+            "en": "extermination"
+          },
+          {
+            "target": "individuale",
+            "en": "individual"
+          },
+          {
+            "target": "fagiolo",
+            "en": "bean"
+          },
+          {
+            "target": "segheria",
+            "en": "sawmill"
+          },
+          {
+            "target": "faida",
+            "en": "feud"
+          },
+          {
+            "target": "sconcertante",
+            "en": "bewildering"
+          },
+          {
+            "target": "pinza",
+            "en": "clamp"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u180",
+        "title": "Common words 4476–4500",
+        "subtitle": "The 4476–4500 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "⭐",
+        "vocab": [
+          {
+            "target": "ottone",
+            "en": "brass"
+          },
+          {
+            "target": "smontare",
+            "en": "dishearten"
+          },
+          {
+            "target": "bufalo",
+            "en": "buffalo"
+          },
+          {
+            "target": "attendibile",
+            "en": "trustworthy"
+          },
+          {
+            "target": "medievale",
+            "en": "Medieval"
+          },
+          {
+            "target": "radiologia",
+            "en": "radiology"
+          },
+          {
+            "target": "scacciare",
+            "en": "chase away"
+          },
+          {
+            "target": "battitore",
+            "en": "batter"
+          },
+          {
+            "target": "pugilato",
+            "en": "boxing"
+          },
+          {
+            "target": "frullatore",
+            "en": "blender"
+          },
+          {
+            "target": "Portogallo",
+            "en": "Portugal"
+          },
+          {
+            "target": "ostacolare",
+            "en": "prevent"
+          },
+          {
+            "target": "oppressione",
+            "en": "oppression"
+          },
+          {
+            "target": "influente",
+            "en": "influential"
+          },
+          {
+            "target": "pagnotta",
+            "en": "round loaf"
+          },
+          {
+            "target": "vespa",
+            "en": "wasp"
+          },
+          {
+            "target": "prestazione",
+            "en": "performance showing"
+          },
+          {
+            "target": "FANS",
+            "en": "NSAID"
+          },
+          {
+            "target": "Gabriele",
+            "en": "Gabriel"
+          },
+          {
+            "target": "divulgare",
+            "en": "divulge"
+          },
+          {
+            "target": "magnificamente",
+            "en": "magnificently"
+          },
+          {
+            "target": "intelletto",
+            "en": "intellect"
+          },
+          {
+            "target": "interagire",
+            "en": "interact"
+          },
+          {
+            "target": "malvagità",
+            "en": "evilness"
+          },
+          {
+            "target": "porcheria",
+            "en": "muck"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u181",
+        "title": "Common words 4501–4525",
+        "subtitle": "The 4501–4525 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "📚",
+        "vocab": [
+          {
+            "target": "passivo",
+            "en": "idle"
+          },
+          {
+            "target": "cesta",
+            "en": "picking basket"
+          },
+          {
+            "target": "timo",
+            "en": "thyme"
+          },
+          {
+            "target": "sindacale",
+            "en": "labor union"
+          },
+          {
+            "target": "comparizione",
+            "en": "subpoena"
+          },
+          {
+            "target": "Addii",
+            "en": "Farewell"
+          },
+          {
+            "target": "irrispettoso",
+            "en": "disrespectful"
+          },
+          {
+            "target": "prateria",
+            "en": "grassland"
+          },
+          {
+            "target": "patologo",
+            "en": "pathologist"
+          },
+          {
+            "target": "pericolosamente",
+            "en": "dangerously"
+          },
+          {
+            "target": "presagio",
+            "en": "omen"
+          },
+          {
+            "target": "filetto",
+            "en": "fillet"
+          },
+          {
+            "target": "Lepre",
+            "en": "hare"
+          },
+          {
+            "target": "infastidire",
+            "en": "annoy"
+          },
+          {
+            "target": "vandalismo",
+            "en": "vandalism"
+          },
+          {
+            "target": "bebè",
+            "en": "baby"
+          },
+          {
+            "target": "padiglione",
+            "en": "pavilion"
+          },
+          {
+            "target": "orologeria",
+            "en": "horology"
+          },
+          {
+            "target": "condizionatore",
+            "en": "conditioning"
+          },
+          {
+            "target": "bozzolo",
+            "en": "cocoon"
+          },
+          {
+            "target": "ghiacciolo",
+            "en": "icicle"
+          },
+          {
+            "target": "mensola",
+            "en": "corbel"
+          },
+          {
+            "target": "censura",
+            "en": "censorship"
+          },
+          {
+            "target": "favorire",
+            "en": "encourage"
+          },
+          {
+            "target": "crampo",
+            "en": "cramp"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u182",
+        "title": "Common words 4526–4550",
+        "subtitle": "The 4526–4550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
+          {
+            "target": "orda",
+            "en": "horde"
+          },
+          {
+            "target": "sballato",
+            "en": "absurd"
+          },
+          {
+            "target": "mietitore",
+            "en": "harvester"
+          },
+          {
+            "target": "pungente",
+            "en": "cutting"
+          },
+          {
+            "target": "scaltro",
+            "en": "shrewd"
+          },
+          {
+            "target": "Mediterraneo",
+            "en": "Mediterranean"
+          },
+          {
+            "target": "sanguinante",
+            "en": "bleeding"
+          },
+          {
+            "target": "incatenato",
+            "en": "chained"
+          },
+          {
+            "target": "demolire",
+            "en": "demolish"
+          },
+          {
+            "target": "dentale",
+            "en": "dental"
+          },
+          {
+            "target": "urgentemente",
+            "en": "urgently"
+          },
+          {
+            "target": "belva",
+            "en": "beast"
+          },
+          {
+            "target": "corporatura",
+            "en": "physique"
+          },
+          {
+            "target": "riciclare",
+            "en": "recycle"
+          },
+          {
+            "target": "penetrazione",
+            "en": "penetration"
+          },
+          {
+            "target": "stringa",
+            "en": "lace"
+          },
+          {
+            "target": "duetto",
+            "en": "duet"
+          },
+          {
+            "target": "psicologicamente",
+            "en": "psychologically"
+          },
+          {
+            "target": "inosservato",
+            "en": "unnoticed"
+          },
+          {
+            "target": "impenetrabile",
+            "en": "impenetrable"
+          },
+          {
+            "target": "disonorato",
+            "en": "disgraced"
+          },
+          {
+            "target": "cooperativa",
+            "en": "cooperative"
+          },
+          {
+            "target": "costituito",
+            "en": "constituted"
+          },
+          {
+            "target": "ignobile",
+            "en": "ignoble"
+          },
+          {
+            "target": "speaker",
+            "en": "announcer"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u183",
+        "title": "Common words 4551–4575",
+        "subtitle": "The 4551–4575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
+          {
+            "target": "turbolenza",
+            "en": "turbulence"
+          },
+          {
+            "target": "stabilità",
+            "en": "stability"
+          },
+          {
+            "target": "libbre",
+            "en": "pounds"
+          },
+          {
+            "target": "candida",
+            "en": "candid"
+          },
+          {
+            "target": "flipper",
+            "en": "pinball"
+          },
+          {
+            "target": "occasionalmente",
+            "en": "occasionally"
+          },
+          {
+            "target": "fissazione",
+            "en": "scheduling"
+          },
+          {
+            "target": "silenziosamente",
+            "en": "silently"
+          },
+          {
+            "target": "Edimburgo",
+            "en": "Edinburgh"
+          },
+          {
+            "target": "ritrovarsi",
+            "en": "end up"
+          },
+          {
+            "target": "spunto",
+            "en": "cue"
+          },
+          {
+            "target": "coalizione",
+            "en": "coalition"
+          },
+          {
+            "target": "acquatico",
+            "en": "aquatic"
+          },
+          {
+            "target": "contorto",
+            "en": "tortuous"
+          },
+          {
+            "target": "fava",
+            "en": "broad bean"
+          },
+          {
+            "target": "nord-ovest",
+            "en": "north-west"
+          },
+          {
+            "target": "tecnologico",
+            "en": "technical"
+          },
+          {
+            "target": "integrazione",
+            "en": "integration"
+          },
+          {
+            "target": "lascito",
+            "en": "bequest"
+          },
+          {
+            "target": "portachiavi",
+            "en": "key-ring"
+          },
+          {
+            "target": "statistica",
+            "en": "statistics"
+          },
+          {
+            "target": "gratificante",
+            "en": "rewarding"
+          },
+          {
+            "target": "gentaglia",
+            "en": "rabble"
+          },
+          {
+            "target": "triade",
+            "en": "triad"
+          },
+          {
+            "target": "misteriosamente",
+            "en": "mysteriously"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u184",
+        "title": "Common words 4576–4600",
+        "subtitle": "The 4576–4600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
+          {
+            "target": "ventunesimo",
+            "en": "twenty-first"
+          },
+          {
+            "target": "menopausa",
+            "en": "menopause"
+          },
+          {
+            "target": "compressione",
+            "en": "compression"
+          },
+          {
+            "target": "pezza",
+            "en": "ordinary"
+          },
+          {
+            "target": "tino",
+            "en": "vat"
+          },
+          {
+            "target": "accessibile",
+            "en": "accessible"
+          },
+          {
+            "target": "credibilità",
+            "en": "dependability"
+          },
+          {
+            "target": "orchidea",
+            "en": "orchid"
+          },
+          {
+            "target": "tachicardia",
+            "en": "tachycardia"
+          },
+          {
+            "target": "incoraggiante",
+            "en": "encouraging"
+          },
+          {
+            "target": "assegnare",
+            "en": "assign"
+          },
+          {
+            "target": "tempia",
+            "en": "sien"
+          },
+          {
+            "target": "siluro",
+            "en": "torpedo"
+          },
+          {
+            "target": "riguardare",
+            "en": "concern"
+          },
+          {
+            "target": "audacia",
+            "en": "audacity"
+          },
+          {
+            "target": "ventricolare",
+            "en": "ventricular"
+          },
+          {
+            "target": "esplicitamente",
+            "en": "explicitly"
+          },
+          {
+            "target": "complicare",
+            "en": "complicate"
+          },
+          {
+            "target": "veterinaria",
+            "en": "veterinary"
+          },
+          {
+            "target": "adottivo",
+            "en": "adoptive"
+          },
+          {
+            "target": "smascherare",
+            "en": "unmask"
+          },
+          {
+            "target": "demolizione",
+            "en": "demolition"
+          },
+          {
+            "target": "strillare",
+            "en": "yell"
+          },
+          {
+            "target": "scientificamente",
+            "en": "scientifically"
+          },
+          {
+            "target": "sleale",
+            "en": "disloyal"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u185",
+        "title": "Common words 4601–4625",
+        "subtitle": "The 4601–4625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
+          {
+            "target": "rimando",
+            "en": "cross-reference"
+          },
+          {
+            "target": "coreografia",
+            "en": "choreography"
+          },
+          {
+            "target": "fascio",
+            "en": "bundle"
+          },
+          {
+            "target": "paletta",
+            "en": "palette"
+          },
+          {
+            "target": "gelido",
+            "en": "frosty"
+          },
+          {
+            "target": "ologramma",
+            "en": "hologram"
+          },
+          {
+            "target": "sceneggiatore",
+            "en": "screenwriter"
+          },
+          {
+            "target": "giustiziare",
+            "en": "execute"
+          },
+          {
+            "target": "zimbello",
+            "en": "decoy"
+          },
+          {
+            "target": "irraggiungibile",
+            "en": "unreachable"
+          },
+          {
+            "target": "muschio",
+            "en": "moss"
+          },
+          {
+            "target": "mistico",
+            "en": "mystical"
+          },
+          {
+            "target": "sbloccare",
+            "en": "unlock"
+          },
+          {
+            "target": "scalo",
+            "en": "stopover"
+          },
+          {
+            "target": "babordo",
+            "en": "larboard"
+          },
+          {
+            "target": "Ungheria",
+            "en": "Hungary"
+          },
+          {
+            "target": "chicco",
+            "en": "grain"
+          },
+          {
+            "target": "predecessore",
+            "en": "predecessor"
+          },
+          {
+            "target": "masturbazione",
+            "en": "masturbation"
+          },
+          {
+            "target": "ragnatela",
+            "en": "spiderweb"
+          },
+          {
+            "target": "moralità",
+            "en": "morality"
+          },
+          {
+            "target": "tanga",
+            "en": "thong"
+          },
+          {
+            "target": "appalto",
+            "en": "contract"
+          },
+          {
+            "target": "fumante",
+            "en": "smoking"
+          },
+          {
+            "target": "Torino",
+            "en": "Turin"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u186",
+        "title": "Common words 4626–4650",
+        "subtitle": "The 4626–4650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
+          {
+            "target": "benestante",
+            "en": "wealthy person"
+          },
+          {
+            "target": "carillon",
+            "en": "music box"
+          },
+          {
+            "target": "eroismo",
+            "en": "heroism"
+          },
+          {
+            "target": "vicinanza",
+            "en": "proximity"
+          },
+          {
+            "target": "cassiere",
+            "en": "cashier"
+          },
+          {
+            "target": "fasullo",
+            "en": "fake"
+          },
+          {
+            "target": "innaturale",
+            "en": "unnatural"
+          },
+          {
+            "target": "interazione",
+            "en": "interaction"
+          },
+          {
+            "target": "spudoratamente",
+            "en": "shamelessly"
+          },
+          {
+            "target": "pertinente",
+            "en": "distinctive"
+          },
+          {
+            "target": "Finlandia",
+            "en": "Finland"
+          },
+          {
+            "target": "fenice",
+            "en": "phoenix"
+          },
+          {
+            "target": "sorellanza",
+            "en": "sorority"
+          },
+          {
+            "target": "cafone",
+            "en": "boor"
+          },
+          {
+            "target": "millennio",
+            "en": "millennium"
+          },
+          {
+            "target": "traduttore",
+            "en": "translator"
+          },
+          {
+            "target": "molestatore",
+            "en": "molester"
+          },
+          {
+            "target": "nonché",
+            "en": "let alone"
+          },
+          {
+            "target": "negligente",
+            "en": "careless"
+          },
+          {
+            "target": "illuminare",
+            "en": "enlighten"
+          },
+          {
+            "target": "consorte",
+            "en": "consort"
+          },
+          {
+            "target": "poligrafo",
+            "en": "polygraph"
+          },
+          {
+            "target": "tendine",
+            "en": "tendon"
+          },
+          {
+            "target": "sognatore",
+            "en": "dreamer"
+          },
+          {
+            "target": "franchezza",
+            "en": "frankness"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u187",
+        "title": "Common words 4651–4675",
+        "subtitle": "The 4651–4675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
+          {
+            "target": "letterario",
+            "en": "literary"
+          },
+          {
+            "target": "produttivo",
+            "en": "productive"
+          },
+          {
+            "target": "educativo",
+            "en": "educational"
+          },
+          {
+            "target": "agile",
+            "en": "nimble"
+          },
+          {
+            "target": "intoccabile",
+            "en": "unimpeachable"
+          },
+          {
+            "target": "zerbino",
+            "en": "doormat"
+          },
+          {
+            "target": "canguro",
+            "en": "kangaroo"
+          },
+          {
+            "target": "trentacinque",
+            "en": "thirty-five"
+          },
+          {
+            "target": "friggere",
+            "en": "fry"
+          },
+          {
+            "target": "indeterminato",
+            "en": "indeterminate"
+          },
+          {
+            "target": "calamaro",
+            "en": "squid"
+          },
+          {
+            "target": "perfido",
+            "en": "malicious"
+          },
+          {
+            "target": "riordinare",
+            "en": "rearrange"
+          },
+          {
+            "target": "cover",
+            "en": "cover version"
+          },
+          {
+            "target": "restauro",
+            "en": "restoration"
+          },
+          {
+            "target": "Guglielmo",
+            "en": "William"
+          },
+          {
+            "target": "colera",
+            "en": "cholera"
+          },
+          {
+            "target": "Ester",
+            "en": "Esther"
+          },
+          {
+            "target": "sorvegliante",
+            "en": "watchman"
+          },
+          {
+            "target": "emisfero",
+            "en": "hemisphere"
+          },
+          {
+            "target": "osservatorio",
+            "en": "lookout"
+          },
+          {
+            "target": "melma",
+            "en": "dirt"
+          },
+          {
+            "target": "monarchia",
+            "en": "monarchy"
+          },
+          {
+            "target": "ripetizione",
+            "en": "repetition"
+          },
+          {
+            "target": "mirtillo",
+            "en": "bilberry"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u188",
+        "title": "Common words 4676–4700",
+        "subtitle": "The 4676–4700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
+          {
+            "target": "decorazione",
+            "en": "decoration"
+          },
+          {
+            "target": "mescolare",
+            "en": "blend"
+          },
+          {
+            "target": "Gustavo",
+            "en": "Gustav"
+          },
+          {
+            "target": "sterminare",
+            "en": "exterminate"
+          },
+          {
+            "target": "fisioterapia",
+            "en": "physiotherapy"
+          },
+          {
+            "target": "miracoloso",
+            "en": "fantastic"
+          },
+          {
+            "target": "incompetenza",
+            "en": "incompetence"
+          },
+          {
+            "target": "corazza",
+            "en": "armor"
+          },
+          {
+            "target": "qualifica",
+            "en": "title"
+          },
+          {
+            "target": "raccomandata",
+            "en": "recommended"
+          },
+          {
+            "target": "posacenere",
+            "en": "ashtray"
+          },
+          {
+            "target": "metabolismo",
+            "en": "metabolism"
+          },
+          {
+            "target": "polline",
+            "en": "pollen"
+          },
+          {
+            "target": "simbolico",
+            "en": "symbolic"
+          },
+          {
+            "target": "documentato",
+            "en": "chronicled"
+          },
+          {
+            "target": "disinfettante",
+            "en": "disinfectant"
+          },
+          {
+            "target": "reincarnazione",
+            "en": "reincarnation"
+          },
+          {
+            "target": "legname",
+            "en": "timber"
+          },
+          {
+            "target": "omesso",
+            "en": "omitted"
+          },
+          {
+            "target": "variabile",
+            "en": "variable"
+          },
+          {
+            "target": "convenzione",
+            "en": "convention"
+          },
+          {
+            "target": "galleggiante",
+            "en": "floating"
+          },
+          {
+            "target": "detonazione",
+            "en": "detonation"
+          },
+          {
+            "target": "qualora",
+            "en": "in case"
+          },
+          {
+            "target": "raffreddamento",
+            "en": "cooling"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u189",
+        "title": "Common words 4701–4725",
+        "subtitle": "The 4701–4725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
+          {
+            "target": "stregato",
+            "en": "bewitched"
+          },
+          {
+            "target": "contrattare",
+            "en": "bargain"
+          },
+          {
+            "target": "evocare",
+            "en": "evoke"
+          },
+          {
+            "target": "atletico",
+            "en": "athletic"
+          },
+          {
+            "target": "santissimo",
+            "en": "most holy"
+          },
+          {
+            "target": "euforia",
+            "en": "euphoria"
+          },
+          {
+            "target": "garante",
+            "en": "guarantor"
+          },
+          {
+            "target": "pezzente",
+            "en": "beggar"
+          },
+          {
+            "target": "commodoro",
+            "en": "commodore"
+          },
+          {
+            "target": "reclusione",
+            "en": "inmprisonment"
+          },
+          {
+            "target": "congelare",
+            "en": "freeze"
+          },
+          {
+            "target": "prosperità",
+            "en": "prosperity"
+          },
+          {
+            "target": "gustoso",
+            "en": "tasty"
+          },
+          {
+            "target": "raffica",
+            "en": "gust"
+          },
+          {
+            "target": "inaspettatamente",
+            "en": "unexpectedly"
+          },
+          {
+            "target": "installazione",
+            "en": "installation"
+          },
+          {
+            "target": "fuoristrada",
+            "en": "off-road vehicle"
+          },
+          {
+            "target": "attracco",
+            "en": "docking"
+          },
+          {
+            "target": "preferire",
+            "en": "prefer"
+          },
+          {
+            "target": "rinnovato",
+            "en": "renewed"
+          },
+          {
+            "target": "glaciale",
+            "en": "chilly"
+          },
+          {
+            "target": "frequente",
+            "en": "frequent"
+          },
+          {
+            "target": "benedire",
+            "en": "bless"
+          },
+          {
+            "target": "postura",
+            "en": "posture"
+          },
+          {
+            "target": "locomotiva",
+            "en": "locomotive"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u190",
+        "title": "Common words 4726–4750",
+        "subtitle": "The 4726–4750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
+          {
+            "target": "trasparenza",
+            "en": "transparency"
+          },
+          {
+            "target": "riprodurre",
+            "en": "reproduce"
+          },
+          {
+            "target": "moralista",
+            "en": "straight-laced"
+          },
+          {
+            "target": "sessualità",
+            "en": "sexuality"
+          },
+          {
+            "target": "letterale",
+            "en": "literal"
+          },
+          {
+            "target": "pennarello",
+            "en": "felt-tip pen"
+          },
+          {
+            "target": "provvidenza",
+            "en": "Providence"
+          },
+          {
+            "target": "dolorante",
+            "en": "dolorido"
+          },
+          {
+            "target": "presunzione",
+            "en": "presumption"
+          },
+          {
+            "target": "ostrica",
+            "en": "oyster"
+          },
+          {
+            "target": "lacuna",
+            "en": "hole"
+          },
+          {
+            "target": "aggiudicato",
+            "en": "awarded"
+          },
+          {
+            "target": "simulare",
+            "en": "simulate"
+          },
+          {
+            "target": "fantino",
+            "en": "jockey"
+          },
+          {
+            "target": "progettazione",
+            "en": "designing"
+          },
+          {
+            "target": "davanzale",
+            "en": "windowsill"
+          },
+          {
+            "target": "immortalità",
+            "en": "immortality"
+          },
+          {
+            "target": "riconciliazione",
+            "en": "reconciliation"
+          },
+          {
+            "target": "colorato",
+            "en": "colored"
+          },
+          {
+            "target": "antrace",
+            "en": "anthrax"
+          },
+          {
+            "target": "paragonare",
+            "en": "compare"
+          },
+          {
+            "target": "terapeutico",
+            "en": "therapeutic"
+          },
+          {
+            "target": "Antartide",
+            "en": "Antarctica"
+          },
+          {
+            "target": "impazienza",
+            "en": "impatience"
+          },
+          {
+            "target": "minatore",
+            "en": "miner"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u191",
+        "title": "Common words 4751–4775",
+        "subtitle": "The 4751–4775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
+          {
+            "target": "concordare",
+            "en": "agree"
+          },
+          {
+            "target": "ispirare",
+            "en": "inspire"
+          },
+          {
+            "target": "camomilla",
+            "en": "camomile"
+          },
+          {
+            "target": "Britannia",
+            "en": "Britain"
+          },
+          {
+            "target": "batterio",
+            "en": "bacterium"
+          },
+          {
+            "target": "macelleria",
+            "en": "butcher's"
+          },
+          {
+            "target": "risvegliare",
+            "en": "awaken"
+          },
+          {
+            "target": "importo",
+            "en": "amount"
+          },
+          {
+            "target": "condivisione",
+            "en": "sharing"
+          },
+          {
+            "target": "epilessia",
+            "en": "epilepsy"
+          },
+          {
+            "target": "baratro",
+            "en": "depths"
+          },
+          {
+            "target": "opporre",
+            "en": "oppose"
+          },
+          {
+            "target": "neurochirurgo",
+            "en": "neurosurgeon"
+          },
+          {
+            "target": "rivoltante",
+            "en": "revolting"
+          },
+          {
+            "target": "leccaculo",
+            "en": "toady"
+          },
+          {
+            "target": "ingrandimento",
+            "en": "growth"
+          },
+          {
+            "target": "concezione",
+            "en": "conception"
+          },
+          {
+            "target": "incontrollabile",
+            "en": "uncontrollable"
+          },
+          {
+            "target": "lampione",
+            "en": "street"
+          },
+          {
+            "target": "abate",
+            "en": "abbot"
+          },
+          {
+            "target": "tappetino",
+            "en": "mouse pad"
+          },
+          {
+            "target": "ingrandire",
+            "en": "magnify"
+          },
+          {
+            "target": "elica",
+            "en": "propeller"
+          },
+          {
+            "target": "alfabetico",
+            "en": "alphabetical"
+          },
+          {
+            "target": "manodopera",
+            "en": "labor"
+          }
+        ]
+      },
+      {
+        "id": "it-gen-u192",
+        "title": "Common words 4776–4800",
+        "subtitle": "The 4776–4800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
+          {
+            "target": "rilevanza",
+            "en": "relevance"
+          },
+          {
+            "target": "urbano",
+            "en": "urban"
+          },
+          {
+            "target": "grinta",
+            "en": "grit"
+          },
+          {
+            "target": "calpestare",
+            "en": "contemn"
+          },
+          {
+            "target": "benevolenza",
+            "en": "benevolence"
+          },
+          {
+            "target": "provocazione",
+            "en": "provocation"
+          },
+          {
+            "target": "fotocopiatrice",
+            "en": "photocopier"
+          },
+          {
+            "target": "alluce",
+            "en": "big toe"
+          },
+          {
+            "target": "smaltire",
+            "en": "digest"
+          },
+          {
+            "target": "Clarissa",
+            "en": "Clarice"
+          },
+          {
+            "target": "seducente",
+            "en": "desirable"
+          },
+          {
+            "target": "quarantacinque",
+            "en": "forty-five"
+          },
+          {
+            "target": "bicarbonato",
+            "en": "bicarbonate"
+          },
+          {
+            "target": "esagerazione",
+            "en": "exaggeration"
+          },
+          {
+            "target": "decifrato",
+            "en": "decoded"
+          },
+          {
+            "target": "unanime",
+            "en": "unanimous"
+          },
+          {
+            "target": "modestia",
+            "en": "modesty"
+          },
+          {
+            "target": "serenità",
+            "en": "serenity"
+          },
+          {
+            "target": "autismo",
+            "en": "autism"
+          },
+          {
+            "target": "impensabile",
+            "en": "unthinkable"
+          },
+          {
+            "target": "diagnostica",
+            "en": "diagnostics"
+          },
+          {
+            "target": "Cambogia",
+            "en": "Cambodia"
+          },
+          {
+            "target": "carisma",
+            "en": "charisma"
+          },
+          {
+            "target": "prevenzione",
+            "en": "prevention"
+          },
+          {
+            "target": "latitante",
+            "en": "fugitive"
           }
         ]
       }
