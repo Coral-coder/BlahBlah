@@ -31,7 +31,7 @@ concurrency:
 jobs:
   testflight:
     name: Build & upload to TestFlight
-    runs-on: macos-15
+    runs-on: xcode-27
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -41,15 +41,15 @@ jobs:
         with:
           xcode-version: latest-stable
 
-      - name: Verify iOS 26 SDK is available
+      - name: Verify iOS 27 SDK is available
         run: |
           set -euo pipefail
           xcodebuild -version
           SDK=$(xcodebuild -showsdks | grep -oE 'iphoneos[0-9.]+' | sed 's/iphoneos//' | sort -V | tail -1)
           echo "Latest iOS SDK on runner: ${SDK:-none}"
           major=${SDK%%.*}
-          if [ "${major:-0}" -lt 26 ]; then
-            echo "::error::App Store now requires the iOS 26 SDK (Xcode 26) but this runner's newest is ${SDK:-none}. Bump the runner image."
+          if [ "${major:-0}" -lt 27 ]; then
+            echo "::error::App Store Connect requires the iOS 27 SDK (Xcode 27) from April 2027, but this runner's newest is ${SDK:-none}. Bump the runner image."
             exit 1
           fi
 
