@@ -4,7 +4,7 @@ A structured, guided language-learning app. You follow a path of bite-sized
 lessons made of interactive exercises, and the app always shows you exactly what
 to do next. Built with **bare React Native + TypeScript** (no Expo). Course
 content is hand-authored and expanded by a generator — no AI writing lessons at
-runtime. Ships to TestFlight via `.github/workflows/testflight.yml`.
+runtime. Ships to TestFlight via `.github/workflows/ios-testflight.yml`.
 
 > This branch (`claude/blahblah-next`) is the **dreaming branch**: new features
 > are built and documented here continuously, then cherry-picked to ship. See the
@@ -79,8 +79,8 @@ npm run ios        # or open ios/BlahBlah.xcworkspace in Xcode
 
 ## Ship to TestFlight
 
-Push to the delivery branch (or run the **iOS → TestFlight** Action). Each ship
-carries tester notes from `fastlane/testflight_notes.txt`. The neural voice packs
+Push to the delivery branch with `*u` in the commit subject (or run the **iOS TestFlight**
+Action); `*b` only archives. The neural voice packs
 are (re)published by the **Publish voice models** workflow. Setup + secrets:
 **[docs/TESTFLIGHT.md](docs/TESTFLIGHT.md)**.
 
@@ -112,8 +112,8 @@ src/
     srs.ts, learned.ts, sfx.ts, reminders.ts, achievements.ts, ai.ts
   theme.ts               Colors / spacing / shadow
 modules/blah-neural-tts  Native ObjC++ module wrapping sherpa-onnx (TTS)
-fastlane/                Fastfile (lane :beta) + tester notes
-.github/workflows/       testflight.yml (iOS), android.yml (AAB/APK), voice-models.yml,
+fastlane/                Fastfile (Android lane :beta) + tester notes
+.github/workflows/       ios-testflight.yml (iOS), android.yml (AAB/APK), voice-models.yml,
                          content-pipeline.yml (grow vocab), content-bundle.yml (OTA publish)
 ```
 
