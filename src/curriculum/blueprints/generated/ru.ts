@@ -39,7 +39,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "правда",
-            "en": "actually",
+            "en": "really",
             "pinyin": "pravda"
           },
           {
@@ -49,7 +49,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сказать",
-            "en": "say",
+            "en": "tell",
             "pinyin": "skazat"
           },
           {
@@ -89,7 +89,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "можно",
-            "en": "can",
+            "en": "may",
             "pinyin": "mozhno"
           },
           {
@@ -139,7 +139,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "который",
-            "en": "who",
+            "en": "which",
             "pinyin": "kotoryy"
           }
         ]
@@ -174,7 +174,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "зачем",
-            "en": "what for",
+            "en": "why",
             "pinyin": "zachyem"
           },
           {
@@ -199,7 +199,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мама",
-            "en": "mum",
+            "en": "mother",
             "pinyin": "mama"
           },
           {
@@ -289,7 +289,7 @@ export const sections: SectionBlueprint[] = [
         "vocab": [
           {
             "target": "кто-то",
-            "en": "somebody",
+            "en": "someone",
             "pinyin": "kto-to"
           },
           {
@@ -299,7 +299,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "парень",
-            "en": "lad",
+            "en": "guy",
             "pinyin": "paryen"
           },
           {
@@ -318,11 +318,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "doma"
           },
           {
-            "target": "именно",
-            "en": "just",
-            "pinyin": "imyenno"
-          },
-          {
             "target": "доктор",
             "en": "doctor",
             "pinyin": "doktor"
@@ -338,13 +333,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nayti"
           },
           {
-            "target": "разве",
-            "en": "really",
-            "pinyin": "razvye"
-          },
-          {
             "target": "ага",
-            "en": "uh-huh",
+            "en": "yeah",
             "pinyin": "aga"
           },
           {
@@ -369,13 +359,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "совсем",
-            "en": "very",
+            "en": "quite",
             "pinyin": "sovsyem"
           },
           {
             "target": "какой",
             "en": "what",
             "pinyin": "kakoy"
+          },
+          {
+            "target": "несколько",
+            "en": "some",
+            "pinyin": "nyeskolko"
           },
           {
             "target": "про",
@@ -411,6 +406,11 @@ export const sections: SectionBlueprint[] = [
             "target": "перед",
             "en": "before",
             "pinyin": "pyeryed"
+          },
+          {
+            "target": "наш",
+            "en": "our",
+            "pinyin": "nash"
           }
         ]
       },
@@ -423,11 +423,6 @@ export const sections: SectionBlueprint[] = [
         "icon": "🌍",
         "vocab": [
           {
-            "target": "наш",
-            "en": "our",
-            "pinyin": "nash"
-          },
-          {
             "target": "отсюда",
             "en": "hence",
             "pinyin": "otsyuda"
@@ -439,8 +434,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "каждый",
-            "en": "every",
+            "en": "everyone",
             "pinyin": "kazhdyy"
+          },
+          {
+            "target": "хватит",
+            "en": "enough",
+            "pinyin": "khvatit"
           },
           {
             "target": "уж",
@@ -456,11 +456,6 @@ export const sections: SectionBlueprint[] = [
             "target": "более",
             "en": "more",
             "pinyin": "bolyeye"
-          },
-          {
-            "target": "мать",
-            "en": "mother",
-            "pinyin": "mat"
           },
           {
             "target": "наверное",
@@ -534,7 +529,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вопрос",
-            "en": "problem",
+            "en": "question",
             "pinyin": "vopros"
           },
           {
@@ -546,6 +541,11 @@ export const sections: SectionBlueprint[] = [
             "target": "хоть",
             "en": "though",
             "pinyin": "khot"
+          },
+          {
+            "target": "работа",
+            "en": "work",
+            "pinyin": "rabota"
           }
         ]
       },
@@ -558,9 +558,9 @@ export const sections: SectionBlueprint[] = [
         "icon": "🍽️",
         "vocab": [
           {
-            "target": "работа",
-            "en": "work",
-            "pinyin": "rabota"
+            "target": "сын",
+            "en": "son",
+            "pinyin": "syn"
           },
           {
             "target": "пора",
@@ -571,11 +571,6 @@ export const sections: SectionBlueprint[] = [
             "target": "жить",
             "en": "live",
             "pinyin": "zhit"
-          },
-          {
-            "target": "достаточно",
-            "en": "enough",
-            "pinyin": "dostatochno"
           },
           {
             "target": "быстро",
@@ -634,7 +629,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "рядом",
-            "en": "near",
+            "en": "nearby",
             "pinyin": "ryadom"
           },
           {
@@ -651,6 +646,11 @@ export const sections: SectionBlueprint[] = [
             "target": "правильно",
             "en": "correctly",
             "pinyin": "pravilno"
+          },
+          {
+            "target": "долго",
+            "en": "long",
+            "pinyin": "dolgo"
           },
           {
             "target": "женщина",
@@ -699,7 +699,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вернуться",
-            "en": "revert",
+            "en": "return",
             "pinyin": "vyernutsya"
           },
           {
@@ -728,9 +728,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "takzhye"
           },
           {
-            "target": "сначала",
-            "en": "initially",
-            "pinyin": "snachala"
+            "target": "вообще-то",
+            "en": "actually",
+            "pinyin": "voobshchye-to"
           },
           {
             "target": "жена",
@@ -793,18 +793,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "utro"
           },
           {
-            "target": "кто-нибудь",
-            "en": "anybody",
-            "pinyin": "kto-nibud"
-          },
-          {
             "target": "год",
             "en": "year",
             "pinyin": "god"
           },
           {
             "target": "сильно",
-            "en": "lot",
+            "en": "heavily",
             "pinyin": "silno"
           },
           {
@@ -816,6 +811,11 @@ export const sections: SectionBlueprint[] = [
             "target": "капитан",
             "en": "captain",
             "pinyin": "kapitan"
+          },
+          {
+            "target": "Любовь",
+            "en": "Love",
+            "pinyin": "lyubov"
           }
         ]
       },
@@ -827,11 +827,6 @@ export const sections: SectionBlueprint[] = [
         "color": "#FFC800",
         "icon": "🧭",
         "vocab": [
-          {
-            "target": "Любовь",
-            "en": "Love",
-            "pinyin": "lyubov"
-          },
           {
             "target": "дочь",
             "en": "daughter",
@@ -846,6 +841,11 @@ export const sections: SectionBlueprint[] = [
             "target": "столько",
             "en": "so much",
             "pinyin": "stolko"
+          },
+          {
+            "target": "понятно",
+            "en": "understandably",
+            "pinyin": "ponyatno"
           },
           {
             "target": "дать",
@@ -883,11 +883,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ponyat"
           },
           {
-            "target": "рассказать",
-            "en": "narrate",
-            "pinyin": "rasskazat"
-          },
-          {
             "target": "Бог",
             "en": "God",
             "pinyin": "bog"
@@ -896,6 +891,11 @@ export const sections: SectionBlueprint[] = [
             "target": "интересно",
             "en": "interesting",
             "pinyin": "intyeryesno"
+          },
+          {
+            "target": "самый",
+            "en": "very",
+            "pinyin": "samyy"
           },
           {
             "target": "вон",
@@ -909,12 +909,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "слово",
-            "en": "speech",
+            "en": "word",
             "pinyin": "slovo"
           },
           {
             "target": "странно",
-            "en": "oddly",
+            "en": "strangely",
             "pinyin": "stranno"
           },
           {
@@ -969,7 +969,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "приятно",
-            "en": "agreeably",
+            "en": "pleasantly",
             "pinyin": "priyatno"
           },
           {
@@ -1074,7 +1074,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "оружие",
-            "en": "arms",
+            "en": "weapon",
             "pinyin": "oruzhiye"
           },
           {
@@ -1144,12 +1144,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "честно",
-            "en": "fair",
+            "en": "fairly",
             "pinyin": "chyestno"
           },
           {
             "target": "перевод",
-            "en": "move",
+            "en": "transfer",
             "pinyin": "pyeryevod"
           },
           {
@@ -1198,11 +1198,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ryeshyeniye"
           },
           {
-            "target": "неужели",
-            "en": "indeed",
-            "pinyin": "nyeuzhyeli"
-          },
-          {
             "target": "история",
             "en": "story",
             "pinyin": "istoriya"
@@ -1221,6 +1216,11 @@ export const sections: SectionBlueprint[] = [
             "target": "второй",
             "en": "second",
             "pinyin": "vtoroy"
+          },
+          {
+            "target": "вина",
+            "en": "fault",
+            "pinyin": "vina"
           }
         ]
       },
@@ -1233,18 +1233,13 @@ export const sections: SectionBlueprint[] = [
         "icon": "⭐",
         "vocab": [
           {
-            "target": "вина",
-            "en": "guilt",
-            "pinyin": "vina"
-          },
-          {
             "target": "шоу",
             "en": "show",
             "pinyin": "shou"
           },
           {
             "target": "трудно",
-            "en": "difficultly",
+            "en": "with difficulty",
             "pinyin": "trudno"
           },
           {
@@ -1281,11 +1276,6 @@ export const sections: SectionBlueprint[] = [
             "target": "часто",
             "en": "often",
             "pinyin": "chasto"
-          },
-          {
-            "target": "полностью",
-            "en": "entirely",
-            "pinyin": "polnostyu"
           },
           {
             "target": "леди",
@@ -1343,11 +1333,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "lyegko"
           },
           {
-            "target": "мало",
-            "en": "few",
-            "pinyin": "malo"
-          },
-          {
             "target": "сообщение",
             "en": "message",
             "pinyin": "soobshchyeniye"
@@ -1356,17 +1341,7 @@ export const sections: SectionBlueprint[] = [
             "target": "агент",
             "en": "agent",
             "pinyin": "agyent"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u11",
-        "title": "Common words 251–275",
-        "subtitle": "The 251–275 most frequent words",
-        "cefr": "B2",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "вместо",
             "en": "instead",
@@ -1381,7 +1356,17 @@ export const sections: SectionBlueprint[] = [
             "target": "родители",
             "en": "parents",
             "pinyin": "rodityeli"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u11",
+        "title": "Common words 251–275",
+        "subtitle": "The 251–275 most frequent words",
+        "cefr": "B2",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "очевидно",
             "en": "apparently",
@@ -1394,7 +1379,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "либо",
-            "en": "either",
+            "en": "or",
             "pinyin": "libo"
           },
           {
@@ -1428,8 +1413,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vyyti"
           },
           {
+            "target": "возможность",
+            "en": "opportunity",
+            "pinyin": "vozmozhnost"
+          },
+          {
             "target": "ужин",
-            "en": "supper",
+            "en": "dinner",
             "pinyin": "uzhin"
           },
           {
@@ -1484,13 +1474,23 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "малыш",
-            "en": "kid",
+            "en": "toddler",
             "pinyin": "malysh"
           },
           {
-            "target": "мужик",
-            "en": "bloke",
-            "pinyin": "muzhik"
+            "target": "речь",
+            "en": "speech",
+            "pinyin": "ryech"
+          },
+          {
+            "target": "десять",
+            "en": "ten",
+            "pinyin": "dyesyat"
+          },
+          {
+            "target": "умереть",
+            "en": "die",
+            "pinyin": "umyeryet"
           }
         ]
       },
@@ -1502,16 +1502,6 @@ export const sections: SectionBlueprint[] = [
         "color": "#FF9600",
         "icon": "🗣️",
         "vocab": [
-          {
-            "target": "десять",
-            "en": "ten",
-            "pinyin": "dyesyat"
-          },
-          {
-            "target": "умереть",
-            "en": "die",
-            "pinyin": "umyeryet"
-          },
           {
             "target": "искать",
             "en": "search",
@@ -1529,7 +1519,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "принять",
-            "en": "accept",
+            "en": "mistake",
             "pinyin": "prinyat"
           },
           {
@@ -1564,7 +1554,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "подумать",
-            "en": "consider",
+            "en": "ponder",
             "pinyin": "podumat"
           },
           {
@@ -1588,24 +1578,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vvidu"
           },
           {
-            "target": "по-моему",
-            "en": "I think",
-            "pinyin": "po-moyemu"
-          },
-          {
             "target": "подарок",
             "en": "gift",
             "pinyin": "podarok"
           },
           {
             "target": "позволить",
-            "en": "allow",
+            "en": "permit",
             "pinyin": "pozvolit"
-          },
-          {
-            "target": "намного",
-            "en": "by far",
-            "pinyin": "namnogo"
           },
           {
             "target": "предложение",
@@ -1626,17 +1606,7 @@ export const sections: SectionBlueprint[] = [
             "target": "голос",
             "en": "voice",
             "pinyin": "golos"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u13",
-        "title": "Common words 301–325",
-        "subtitle": "The 301–325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "Питер",
             "en": "Peter",
@@ -1656,7 +1626,17 @@ export const sections: SectionBlueprint[] = [
             "target": "игра",
             "en": "game",
             "pinyin": "igra"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u13",
+        "title": "Common words 301–325",
+        "subtitle": "The 301–325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "Джордж",
             "en": "George",
@@ -1699,13 +1679,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "весело",
-            "en": "cheerfully",
+            "en": "merrily",
             "pinyin": "vyesyelo"
           },
           {
             "target": "сидеть",
             "en": "sit",
             "pinyin": "sidyet"
+          },
+          {
+            "target": "гораздо",
+            "en": "considerably",
+            "pinyin": "gorazdo"
           },
           {
             "target": "объяснить",
@@ -1733,9 +1718,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "synok"
           },
           {
+            "target": "дядя",
+            "en": "uncle",
+            "pinyin": "dyadya"
+          },
+          {
             "target": "ехать",
             "en": "ride",
             "pinyin": "yekhat"
+          },
+          {
+            "target": "никуда",
+            "en": "nowhere",
+            "pinyin": "nikuda"
           },
           {
             "target": "старый",
@@ -1761,6 +1756,11 @@ export const sections: SectionBlueprint[] = [
             "target": "заниматься",
             "en": "study",
             "pinyin": "zanimatsya"
+          },
+          {
+            "target": "пара",
+            "en": "couple",
+            "pinyin": "para"
           }
         ]
       },
@@ -1773,13 +1773,8 @@ export const sections: SectionBlueprint[] = [
         "icon": "🌍",
         "vocab": [
           {
-            "target": "пара",
-            "en": "couple",
-            "pinyin": "para"
-          },
-          {
             "target": "никак",
-            "en": "nowise",
+            "en": "it appears",
             "pinyin": "nikak"
           },
           {
@@ -1819,13 +1814,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "навсегда",
-            "en": "forevermore",
+            "en": "forever",
             "pinyin": "navsyegda"
-          },
-          {
-            "target": "вполне",
-            "en": "quite",
-            "pinyin": "vpolnye"
           },
           {
             "target": "будущее",
@@ -1869,7 +1859,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "черта",
-            "en": "feature",
+            "en": "stroke",
             "pinyin": "chyerta"
           },
           {
@@ -1881,6 +1871,11 @@ export const sections: SectionBlueprint[] = [
             "target": "услышать",
             "en": "feel",
             "pinyin": "uslyshat"
+          },
+          {
+            "target": "близко",
+            "en": "near",
+            "pinyin": "blizko"
           },
           {
             "target": "Макс",
@@ -1896,6 +1891,11 @@ export const sections: SectionBlueprint[] = [
             "target": "плевать",
             "en": "spit",
             "pinyin": "plyevat"
+          },
+          {
+            "target": "ключ",
+            "en": "key",
+            "pinyin": "klyuch"
           }
         ]
       },
@@ -1907,11 +1907,6 @@ export const sections: SectionBlueprint[] = [
         "color": "#FFC800",
         "icon": "🍽️",
         "vocab": [
-          {
-            "target": "ключ",
-            "en": "key",
-            "pinyin": "klyuch"
-          },
           {
             "target": "лично",
             "en": "personally",
@@ -1993,13 +1988,18 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vyshye"
           },
           {
+            "target": "однако",
+            "en": "however",
+            "pinyin": "odnako"
+          },
+          {
             "target": "выход",
-            "en": "leaving",
+            "en": "entrance",
             "pinyin": "vykhod"
           },
           {
             "target": "платье",
-            "en": "clothes",
+            "en": "dress",
             "pinyin": "platye"
           },
           {
@@ -2009,7 +2009,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "осторожно",
-            "en": "cautiously",
+            "en": "carefully",
             "pinyin": "ostorozhno"
           },
           {
@@ -2074,7 +2074,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "целый",
-            "en": "entire",
+            "en": "whole",
             "pinyin": "tsyelyy"
           },
           {
@@ -2106,11 +2106,6 @@ export const sections: SectionBlueprint[] = [
             "target": "встреча",
             "en": "meeting",
             "pinyin": "vstryecha"
-          },
-          {
-            "target": "наверно",
-            "en": "certainly",
-            "pinyin": "navyerno"
           },
           {
             "target": "обед",
@@ -2149,7 +2144,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "снаружи",
-            "en": "outdoor",
+            "en": "outside",
             "pinyin": "snaruzhi"
           },
           {
@@ -2166,6 +2161,11 @@ export const sections: SectionBlueprint[] = [
             "target": "кино",
             "en": "cinema",
             "pinyin": "kino"
+          },
+          {
+            "target": "восемь",
+            "en": "eight",
+            "pinyin": "vosyem"
           }
         ]
       },
@@ -2177,11 +2177,6 @@ export const sections: SectionBlueprint[] = [
         "color": "#58CC02",
         "icon": "🧭",
         "vocab": [
-          {
-            "target": "восемь",
-            "en": "eight",
-            "pinyin": "vosyem"
-          },
           {
             "target": "магазин",
             "en": "shop",
@@ -2201,11 +2196,6 @@ export const sections: SectionBlueprint[] = [
             "target": "примерно",
             "en": "admirably",
             "pinyin": "primyerno"
-          },
-          {
-            "target": "уехать",
-            "en": "depart",
-            "pinyin": "uyekhat"
           },
           {
             "target": "шаг",
@@ -2248,6 +2238,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "mysl"
           },
           {
+            "target": "скажем",
+            "en": "say",
+            "pinyin": "skazhyem"
+          },
+          {
             "target": "большинство",
             "en": "majority",
             "pinyin": "bolshinstvo"
@@ -2266,6 +2261,11 @@ export const sections: SectionBlueprint[] = [
             "target": "ближе",
             "en": "closer",
             "pinyin": "blizhye"
+          },
+          {
+            "target": "двигаться",
+            "en": "move",
+            "pinyin": "dvigatsya"
           },
           {
             "target": "величество",
@@ -2349,7 +2349,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "закончить",
-            "en": "complete",
+            "en": "finish",
             "pinyin": "zakonchit"
           },
           {
@@ -2383,6 +2383,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "razgovarivat"
           },
           {
+            "target": "закон",
+            "en": "law",
+            "pinyin": "zakon"
+          },
+          {
             "target": "член",
             "en": "member",
             "pinyin": "chlyen"
@@ -2414,7 +2419,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "язык",
-            "en": "language",
+            "en": "tongue",
             "pinyin": "yazyk"
           },
           {
@@ -2429,13 +2434,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "едва",
-            "en": "hardly",
+            "en": "just",
             "pinyin": "yedva"
-          },
-          {
-            "target": "принести",
-            "en": "bring",
-            "pinyin": "prinyesti"
           }
         ]
       },
@@ -2447,6 +2447,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#CE82FF",
         "icon": "🎓",
         "vocab": [
+          {
+            "target": "принести",
+            "en": "bring",
+            "pinyin": "prinyesti"
+          },
           {
             "target": "секрет",
             "en": "secret",
@@ -2469,7 +2474,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "прекрасный",
-            "en": "excellent",
+            "en": "splendid",
             "pinyin": "pryekrasnyy"
           },
           {
@@ -2494,7 +2499,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мозг",
-            "en": "marrow",
+            "en": "brain",
             "pinyin": "mozg"
           },
           {
@@ -2531,11 +2536,6 @@ export const sections: SectionBlueprint[] = [
             "target": "писать",
             "en": "write",
             "pinyin": "pisat"
-          },
-          {
-            "target": "передать",
-            "en": "communicate",
-            "pinyin": "pyeryedat"
           },
           {
             "target": "войти",
@@ -2594,7 +2594,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "уничтожить",
-            "en": "annihilate",
+            "en": "destroy",
             "pinyin": "unichtozhit"
           },
           {
@@ -2636,6 +2636,11 @@ export const sections: SectionBlueprint[] = [
             "target": "обсудить",
             "en": "discuss",
             "pinyin": "obsudit"
+          },
+          {
+            "target": "принимать",
+            "en": "accept",
+            "pinyin": "prinimat"
           },
           {
             "target": "море",
@@ -2689,23 +2694,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вовремя",
-            "en": "on time",
+            "en": "in time",
             "pinyin": "vovryemya"
           },
           {
             "target": "расследование",
-            "en": "inquest",
+            "en": "investigation",
             "pinyin": "rasslyedovaniye"
           },
           {
             "target": "согласно",
             "en": "according to",
             "pinyin": "soglasno"
-          },
-          {
-            "target": "предложить",
-            "en": "offer",
-            "pinyin": "pryedlozhit"
           }
         ]
       },
@@ -2717,6 +2717,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#FF4B4B",
         "icon": "📚",
         "vocab": [
+          {
+            "target": "предложить",
+            "en": "offer",
+            "pinyin": "pryedlozhit"
+          },
           {
             "target": "уровень",
             "en": "level",
@@ -2759,12 +2764,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "супер",
-            "en": "awesome",
+            "en": "super",
             "pinyin": "supyer"
           },
           {
             "target": "неправда",
-            "en": "deception",
+            "en": "falsehood",
             "pinyin": "nyepravda"
           },
           {
@@ -2779,7 +2784,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "туалет",
-            "en": "attire",
+            "en": "toilet",
             "pinyin": "tualyet"
           },
           {
@@ -2789,7 +2794,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "слегка",
-            "en": "bit",
+            "en": "slightly",
             "pinyin": "slyegka"
           },
           {
@@ -2834,13 +2839,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "исправить",
-            "en": "amend",
+            "en": "correct",
             "pinyin": "ispravit"
-          },
-          {
-            "target": "желание",
-            "en": "desire",
-            "pinyin": "zhyelaniye"
           }
         ]
       },
@@ -2852,6 +2852,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#2B70C9",
         "icon": "🗣️",
         "vocab": [
+          {
+            "target": "желание",
+            "en": "wish",
+            "pinyin": "zhyelaniye"
+          },
           {
             "target": "книга",
             "en": "book",
@@ -2869,7 +2874,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Сила",
-            "en": "might",
+            "en": "power",
             "pinyin": "sila"
           },
           {
@@ -2971,11 +2976,6 @@ export const sections: SectionBlueprint[] = [
             "target": "решить",
             "en": "decide",
             "pinyin": "ryeshit"
-          },
-          {
-            "target": "солдат",
-            "en": "soldier",
-            "pinyin": "soldat"
           }
         ]
       },
@@ -2987,6 +2987,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#FFC800",
         "icon": "✍️",
         "vocab": [
+          {
+            "target": "солдат",
+            "en": "soldier",
+            "pinyin": "soldat"
+          },
           {
             "target": "дедушка",
             "en": "grandfather",
@@ -3024,7 +3029,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "удивительно",
-            "en": "astonishingly",
+            "en": "surprisingly",
             "pinyin": "udivityelno"
           },
           {
@@ -3034,7 +3039,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "случиться",
-            "en": "copulate",
+            "en": "happen",
             "pinyin": "sluchitsya"
           },
           {
@@ -3046,11 +3051,6 @@ export const sections: SectionBlueprint[] = [
             "target": "Мартин",
             "en": "Martin",
             "pinyin": "martin"
-          },
-          {
-            "target": "возвращаться",
-            "en": "return",
-            "pinyin": "vozvrashchatsya"
           },
           {
             "target": "инспектор",
@@ -3079,7 +3079,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "справиться",
-            "en": "manage",
+            "en": "cope",
             "pinyin": "spravitsya"
           },
           {
@@ -3149,7 +3149,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Мария",
-            "en": "Maria",
+            "en": "Mary",
             "pinyin": "mariya"
           },
           {
@@ -3228,9 +3228,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sudba"
           },
           {
-            "target": "любимый",
-            "en": "precious",
-            "pinyin": "lyubimyy"
+            "target": "папочка",
+            "en": "daddy",
+            "pinyin": "papochka"
           },
           {
             "target": "церковь",
@@ -3453,6 +3453,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kamyen"
           },
           {
+            "target": "звонить",
+            "en": "phone",
+            "pinyin": "zvonit"
+          },
+          {
             "target": "ура",
             "en": "hurrah",
             "pinyin": "ura"
@@ -3473,19 +3478,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vkusno"
           },
           {
-            "target": "правило",
-            "en": "law",
-            "pinyin": "pravilo"
-          },
-          {
             "target": "кровать",
             "en": "bed",
             "pinyin": "krovat"
-          },
-          {
-            "target": "кабинет",
-            "en": "cabinet",
-            "pinyin": "kabinyet"
           },
           {
             "target": "жениться",
@@ -3496,6 +3491,11 @@ export const sections: SectionBlueprint[] = [
             "target": "счастье",
             "en": "luck",
             "pinyin": "schastye"
+          },
+          {
+            "target": "давление",
+            "en": "pressure",
+            "pinyin": "davlyeniye"
           },
           {
             "target": "душа",
@@ -3529,7 +3529,7 @@ export const sections: SectionBlueprint[] = [
         "vocab": [
           {
             "target": "святой",
-            "en": "sacred",
+            "en": "holy",
             "pinyin": "svyatoy"
           },
           {
@@ -3544,12 +3544,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "несчастный",
-            "en": "damned",
+            "en": "unhappy",
             "pinyin": "nyeschastnyy"
           },
           {
             "target": "мамочка",
-            "en": "mommy",
+            "en": "mummy",
             "pinyin": "mamochka"
           },
           {
@@ -3588,8 +3588,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "tip"
           },
           {
+            "target": "признать",
+            "en": "admit",
+            "pinyin": "priznat"
+          },
+          {
             "target": "билет",
-            "en": "card",
+            "en": "note",
             "pinyin": "bilyet"
           },
           {
@@ -3604,23 +3609,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "название",
-            "en": "title",
+            "en": "name",
             "pinyin": "nazvaniye"
           },
           {
             "target": "вытащить",
-            "en": "purloin",
+            "en": "steal",
             "pinyin": "vytashchit"
           },
           {
             "target": "контролировать",
             "en": "control",
             "pinyin": "kontrolirovat"
-          },
-          {
-            "target": "власть",
-            "en": "power",
-            "pinyin": "vlast"
           },
           {
             "target": "волноваться",
@@ -3644,7 +3644,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "штаны",
-            "en": "trousers",
+            "en": "pants",
             "pinyin": "shtany"
           },
           {
@@ -3679,7 +3679,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сумасшедший",
-            "en": "crazy",
+            "en": "mad",
             "pinyin": "sumasshyedshiy"
           },
           {
@@ -3688,18 +3688,28 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "elis"
           },
           {
+            "target": "участок",
+            "en": "lot",
+            "pinyin": "uchastok"
+          },
+          {
+            "target": "классно",
+            "en": "awesome",
+            "pinyin": "klassno"
+          },
+          {
             "target": "странный",
             "en": "strange",
             "pinyin": "strannyy"
           },
           {
             "target": "как-нибудь",
-            "en": "anyhow",
+            "en": "somehow",
             "pinyin": "kak-nibud"
           },
           {
             "target": "грудь",
-            "en": "heart",
+            "en": "chest",
             "pinyin": "grud"
           },
           {
@@ -3709,7 +3719,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "наоборот",
-            "en": "conversely",
+            "en": "vice versa",
             "pinyin": "naoborot"
           },
           {
@@ -3753,6 +3763,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "avtobus"
           },
           {
+            "target": "придумать",
+            "en": "invent",
+            "pinyin": "pridumat"
+          },
+          {
             "target": "живой",
             "en": "alive",
             "pinyin": "zhivoy"
@@ -3771,7 +3786,17 @@ export const sections: SectionBlueprint[] = [
             "target": "скучно",
             "en": "boringly",
             "pinyin": "skuchno"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u29",
+        "title": "Common words 701–725",
+        "subtitle": "The 701–725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "проект",
             "en": "project",
@@ -3786,17 +3811,7 @@ export const sections: SectionBlueprint[] = [
             "target": "процесс",
             "en": "process",
             "pinyin": "protsyess"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u29",
-        "title": "Common words 701–725",
-        "subtitle": "The 701–725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "вызов",
             "en": "challenge",
@@ -3814,7 +3829,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "умный",
-            "en": "smart",
+            "en": "intelligent",
             "pinyin": "umnyy"
           },
           {
@@ -3826,11 +3841,6 @@ export const sections: SectionBlueprint[] = [
             "target": "кошмар",
             "en": "nightmare",
             "pinyin": "koshmar"
-          },
-          {
-            "target": "дорога",
-            "en": "road",
-            "pinyin": "doroga"
           },
           {
             "target": "очки",
@@ -3868,6 +3878,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "priglasit"
           },
           {
+            "target": "всякий",
+            "en": "every",
+            "pinyin": "vsyakiy"
+          },
+          {
             "target": "принц",
             "en": "prince",
             "pinyin": "prints"
@@ -3883,18 +3898,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "podnyat"
           },
           {
-            "target": "перестать",
-            "en": "quit",
-            "pinyin": "pyeryestat"
-          },
-          {
-            "target": "нелегко",
-            "en": "with difficulty",
-            "pinyin": "nyelyegko"
-          },
-          {
             "target": "оказаться",
-            "en": "find oneself",
+            "en": "turn out",
             "pinyin": "okazatsya"
           },
           {
@@ -3916,11 +3921,6 @@ export const sections: SectionBlueprint[] = [
             "target": "половина",
             "en": "half",
             "pinyin": "polovina"
-          },
-          {
-            "target": "заботиться",
-            "en": "look after",
-            "pinyin": "zabotitsya"
           }
         ]
       },
@@ -3932,6 +3932,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#2B70C9",
         "icon": "⭐",
         "vocab": [
+          {
+            "target": "заботиться",
+            "en": "be concerned",
+            "pinyin": "zabotitsya"
+          },
           {
             "target": "праздник",
             "en": "holiday",
@@ -3984,12 +3989,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Ангел",
-            "en": "darling",
+            "en": "Angel",
             "pinyin": "angyel"
           },
           {
             "target": "тренер",
-            "en": "coach",
+            "en": "trainer",
             "pinyin": "tryenyer"
           },
           {
@@ -4018,11 +4023,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "dolshye"
           },
           {
-            "target": "управлять",
-            "en": "govern",
-            "pinyin": "upravlyat"
-          },
-          {
             "target": "шум",
             "en": "noise",
             "pinyin": "shum"
@@ -4039,7 +4039,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "предупредить",
-            "en": "anticipate",
+            "en": "warn",
             "pinyin": "pryedupryedit"
           },
           {
@@ -4073,6 +4073,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "shlyukha"
           },
           {
+            "target": "Париж",
+            "en": "Paris",
+            "pinyin": "parizh"
+          },
+          {
             "target": "страна",
             "en": "country",
             "pinyin": "strana"
@@ -4098,7 +4103,7 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "chyek"
           },
           {
-            "target": "рак",
+            "target": "Рак",
             "en": "cancer",
             "pinyin": "rak"
           },
@@ -4114,7 +4119,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "кое-кто",
-            "en": "some people",
+            "en": "somebody",
             "pinyin": "koye-kto"
           },
           {
@@ -4173,6 +4178,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "povyedyeniye"
           },
           {
+            "target": "немножко",
+            "en": "bit",
+            "pinyin": "nyemnozhko"
+          },
+          {
             "target": "отпустить",
             "en": "let go",
             "pinyin": "otpustit"
@@ -4181,16 +4191,6 @@ export const sections: SectionBlueprint[] = [
             "target": "выходить",
             "en": "go out",
             "pinyin": "vykhodit"
-          },
-          {
-            "target": "сражаться",
-            "en": "battle",
-            "pinyin": "srazhatsya"
-          },
-          {
-            "target": "звезда",
-            "en": "star",
-            "pinyin": "zvyezda"
           }
         ]
       },
@@ -4202,6 +4202,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#00CD9C",
         "icon": "🗣️",
         "vocab": [
+          {
+            "target": "свадьба",
+            "en": "wedding",
+            "pinyin": "svadba"
+          },
+          {
+            "target": "звезда",
+            "en": "star",
+            "pinyin": "zvyezda"
+          },
           {
             "target": "лагерь",
             "en": "camp",
@@ -4268,6 +4278,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "myech"
           },
           {
+            "target": "одежда",
+            "en": "clothes",
+            "pinyin": "odyezhda"
+          },
+          {
             "target": "бомба",
             "en": "bomb",
             "pinyin": "bomba"
@@ -4294,7 +4309,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "палец",
-            "en": "cam",
+            "en": "finger",
             "pinyin": "palyets"
           },
           {
@@ -4308,24 +4323,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "uzhasnyy"
           },
           {
-            "target": "нигде",
-            "en": "nowhere",
-            "pinyin": "nigdye"
-          },
-          {
             "target": "Молли",
             "en": "Molly",
             "pinyin": "molli"
-          },
-          {
-            "target": "рисковать",
-            "en": "risk",
-            "pinyin": "riskovat"
-          },
-          {
-            "target": "след",
-            "en": "track",
-            "pinyin": "slyed"
           }
         ]
       },
@@ -4337,6 +4337,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#58CC02",
         "icon": "✍️",
         "vocab": [
+          {
+            "target": "рисковать",
+            "en": "risk",
+            "pinyin": "riskovat"
+          },
+          {
+            "target": "след",
+            "en": "trace",
+            "pinyin": "slyed"
+          },
           {
             "target": "золото",
             "en": "gold",
@@ -4428,11 +4438,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "dobitsya"
           },
           {
-            "target": "сперва",
-            "en": "firstly",
-            "pinyin": "spyerva"
-          },
-          {
             "target": "товарищ",
             "en": "mate",
             "pinyin": "tovarishch"
@@ -4456,11 +4461,6 @@ export const sections: SectionBlueprint[] = [
             "target": "гений",
             "en": "genius",
             "pinyin": "gyeniy"
-          },
-          {
-            "target": "Нил",
-            "en": "Neal",
-            "pinyin": "nil"
           }
         ]
       },
@@ -4473,6 +4473,11 @@ export const sections: SectionBlueprint[] = [
         "icon": "🌍",
         "vocab": [
           {
+            "target": "Нил",
+            "en": "Neal",
+            "pinyin": "nil"
+          },
+          {
             "target": "несомненно",
             "en": "undoubtedly",
             "pinyin": "nyesomnyenno"
@@ -4483,18 +4488,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "plakat"
           },
           {
-            "target": "украсть",
-            "en": "steal",
-            "pinyin": "ukrast"
-          },
-          {
             "target": "Лондон",
             "en": "London",
             "pinyin": "london"
           },
           {
             "target": "покончить",
-            "en": "be done",
+            "en": "finish off",
             "pinyin": "pokonchit"
           },
           {
@@ -4504,7 +4504,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сделка",
-            "en": "bargain",
+            "en": "deal",
             "pinyin": "sdyelka"
           },
           {
@@ -4524,7 +4524,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "круг",
-            "en": "range",
+            "en": "circle",
             "pinyin": "krug"
           },
           {
@@ -4533,9 +4533,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zlo"
           },
           {
-            "target": "наружу",
-            "en": "outside",
-            "pinyin": "naruzhu"
+            "target": "отправиться",
+            "en": "depart",
+            "pinyin": "otpravitsya"
           },
           {
             "target": "устройство",
@@ -4549,7 +4549,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вскоре",
-            "en": "before long",
+            "en": "shortly",
             "pinyin": "vskorye"
           },
           {
@@ -4559,13 +4559,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "наблюдать",
-            "en": "monitor",
+            "en": "watch",
             "pinyin": "nablyudat"
           },
           {
             "target": "силой",
             "en": "by force",
             "pinyin": "siloy"
+          },
+          {
+            "target": "бесплатно",
+            "en": "for free",
+            "pinyin": "byesplatno"
           },
           {
             "target": "собственный",
@@ -4584,18 +4589,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "важный",
-            "en": "big",
+            "en": "important",
             "pinyin": "vazhnyy"
           },
           {
             "target": "псих",
-            "en": "loony",
+            "en": "lunatic",
             "pinyin": "psikh"
-          },
-          {
-            "target": "хрен",
-            "en": "horseradish",
-            "pinyin": "khryen"
           }
         ]
       },
@@ -4607,6 +4607,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#CE82FF",
         "icon": "🍽️",
         "vocab": [
+          {
+            "target": "хрен",
+            "en": "horseradish",
+            "pinyin": "khryen"
+          },
           {
             "target": "снимать",
             "en": "lift",
@@ -4648,6 +4653,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "obmyen"
           },
           {
+            "target": "безусловно",
+            "en": "certainly",
+            "pinyin": "byezuslovno"
+          },
+          {
             "target": "торт",
             "en": "cake",
             "pinyin": "tort"
@@ -4673,9 +4683,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "krasavitsa"
           },
           {
+            "target": "участвовать",
+            "en": "sympathy",
+            "pinyin": "uchastvovat"
+          },
+          {
             "target": "добавить",
             "en": "add",
             "pinyin": "dobavit"
+          },
+          {
+            "target": "общаться",
+            "en": "communicate",
+            "pinyin": "obshchatsya"
           },
           {
             "target": "удобно",
@@ -4711,6 +4731,21 @@ export const sections: SectionBlueprint[] = [
             "target": "тратить",
             "en": "spend",
             "pinyin": "tratit"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u36",
+        "title": "Common words 876–900",
+        "subtitle": "The 876–900 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🏙️",
+        "vocab": [
+          {
+            "target": "молоко",
+            "en": "milk",
+            "pinyin": "moloko"
           },
           {
             "target": "служба",
@@ -4724,24 +4759,14 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "лечение",
-            "en": "cure",
+            "en": "treatment",
             "pinyin": "lyechyeniye"
           },
           {
             "target": "радость",
             "en": "joy",
             "pinyin": "radost"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u36",
-        "title": "Common words 876–900",
-        "subtitle": "The 876–900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "преступник",
             "en": "criminal",
@@ -4753,9 +4778,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pirog"
           },
           {
+            "target": "карта",
+            "en": "card",
+            "pinyin": "karta"
+          },
+          {
             "target": "лорд",
             "en": "lord",
             "pinyin": "lord"
+          },
+          {
+            "target": "сок",
+            "en": "juice",
+            "pinyin": "sok"
           },
           {
             "target": "модель",
@@ -4779,7 +4814,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "призрак",
-            "en": "spook",
+            "en": "ghost",
             "pinyin": "prizrak"
           },
           {
@@ -4803,6 +4838,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "prodavat"
           },
           {
+            "target": "точка",
+            "en": "dot",
+            "pinyin": "tochka"
+          },
+          {
             "target": "ворота",
             "en": "gate",
             "pinyin": "vorota"
@@ -4818,11 +4858,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "primyer"
           },
           {
-            "target": "пользоваться",
-            "en": "enjoy",
-            "pinyin": "polzovatsya"
-          },
-          {
             "target": "Роза",
             "en": "Rose",
             "pinyin": "roza"
@@ -4831,7 +4866,17 @@ export const sections: SectionBlueprint[] = [
             "target": "настроение",
             "en": "mood",
             "pinyin": "nastroyeniye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u37",
+        "title": "Common words 901–925",
+        "subtitle": "The 901–925 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "судить",
             "en": "try",
@@ -4863,24 +4908,29 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "dostavit"
           },
           {
+            "target": "задача",
+            "en": "problem",
+            "pinyin": "zadacha"
+          },
+          {
             "target": "фургон",
             "en": "van",
             "pinyin": "furgon"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u37",
-        "title": "Common words 901–925",
-        "subtitle": "The 901–925 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "арестовать",
             "en": "arrest",
             "pinyin": "aryestovat"
+          },
+          {
+            "target": "живот",
+            "en": "belly",
+            "pinyin": "zhivot"
+          },
+          {
+            "target": "образ",
+            "en": "image",
+            "pinyin": "obraz"
           },
           {
             "target": "вирус",
@@ -4909,7 +4959,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "безопасность",
-            "en": "safety",
+            "en": "security",
             "pinyin": "byezopasnost"
           },
           {
@@ -4951,7 +5001,17 @@ export const sections: SectionBlueprint[] = [
             "target": "Джесс",
             "en": "Jess",
             "pinyin": "dzhyess"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u38",
+        "title": "Common words 926–950",
+        "subtitle": "The 926–950 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "изо",
             "en": "from",
@@ -4959,7 +5019,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "скрывать",
-            "en": "conceal",
+            "en": "hide",
             "pinyin": "skryvat"
           },
           {
@@ -4993,6 +5053,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zashchita"
           },
           {
+            "target": "повод",
+            "en": "occasion",
+            "pinyin": "povod"
+          },
+          {
             "target": "столик",
             "en": "little table",
             "pinyin": "stolik"
@@ -5001,20 +5066,10 @@ export const sections: SectionBlueprint[] = [
             "target": "летом",
             "en": "in summer",
             "pinyin": "lyetom"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u38",
-        "title": "Common words 926–950",
-        "subtitle": "The 926–950 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "Вера",
-            "en": "Vera",
+            "en": "faith",
             "pinyin": "vyera"
           },
           {
@@ -5024,7 +5079,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "хлеб",
-            "en": "living",
+            "en": "bread",
             "pinyin": "khlyeb"
           },
           {
@@ -5039,18 +5094,23 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "должность",
-            "en": "appointment",
+            "en": "position",
             "pinyin": "dolzhnost"
           },
           {
             "target": "подняться",
-            "en": "ascend",
+            "en": "come up",
             "pinyin": "podnyatsya"
           },
           {
             "target": "расти",
             "en": "grow",
             "pinyin": "rasti"
+          },
+          {
+            "target": "дорого",
+            "en": "expensively",
+            "pinyin": "dorogo"
           },
           {
             "target": "прокурор",
@@ -5076,7 +5136,17 @@ export const sections: SectionBlueprint[] = [
             "target": "освободить",
             "en": "free",
             "pinyin": "osvobodit"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u39",
+        "title": "Common words 951–975",
+        "subtitle": "The 951–975 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "приглашение",
             "en": "invitation",
@@ -5088,9 +5158,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kerol"
           },
           {
-            "target": "вход",
-            "en": "entrance",
-            "pinyin": "vkhod"
+            "target": "журнал",
+            "en": "magazine",
+            "pinyin": "zhurnal"
           },
           {
             "target": "теория",
@@ -5136,17 +5206,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Членов",
             "en": "Chlenov",
             "pinyin": "chlyenov"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u39",
-        "title": "Common words 951–975",
-        "subtitle": "The 951–975 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "разрушить",
             "en": "demolish",
@@ -5156,11 +5216,6 @@ export const sections: SectionBlueprint[] = [
             "target": "заметить",
             "en": "notice",
             "pinyin": "zamyetit"
-          },
-          {
-            "target": "кусочек",
-            "en": "piece",
-            "pinyin": "kusochyek"
           },
           {
             "target": "суп",
@@ -5181,6 +5236,11 @@ export const sections: SectionBlueprint[] = [
             "target": "район",
             "en": "area",
             "pinyin": "rayon"
+          },
+          {
+            "target": "подряд",
+            "en": "outsourcing",
+            "pinyin": "podryad"
           },
           {
             "target": "неделя",
@@ -5209,9 +5269,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "майка",
-            "en": "shirt",
+            "en": "undershirt",
             "pinyin": "mayka"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u40",
+        "title": "Common words 976–1000",
+        "subtitle": "The 976–1000 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "газ",
             "en": "gas",
@@ -5224,7 +5294,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "высоко",
-            "en": "aloft",
+            "en": "high",
             "pinyin": "vysoko"
           },
           {
@@ -5236,11 +5306,6 @@ export const sections: SectionBlueprint[] = [
             "target": "вторник",
             "en": "Tuesday",
             "pinyin": "vtornik"
-          },
-          {
-            "target": "отличие",
-            "en": "distinction",
-            "pinyin": "otlichiye"
           },
           {
             "target": "зеркало",
@@ -5271,17 +5336,7 @@ export const sections: SectionBlueprint[] = [
             "target": "задница",
             "en": "butt",
             "pinyin": "zadnitsa"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u40",
-        "title": "Common words 976–1000",
-        "subtitle": "The 976–1000 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "грант",
             "en": "grant",
@@ -5314,12 +5369,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "хуй",
-            "en": "cock",
+            "en": "dick",
             "pinyin": "khuy"
           },
           {
             "target": "признание",
-            "en": "admission",
+            "en": "recognition",
             "pinyin": "priznaniye"
           },
           {
@@ -5351,7 +5406,17 @@ export const sections: SectionBlueprint[] = [
             "target": "ум",
             "en": "mind",
             "pinyin": "um"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u41",
+        "title": "Common words 1001–1025",
+        "subtitle": "The 1001–1025 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "сенатор",
             "en": "senator",
@@ -5394,7 +5459,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "тема",
-            "en": "subject",
+            "en": "theme",
             "pinyin": "tyema"
           },
           {
@@ -5406,17 +5471,7 @@ export const sections: SectionBlueprint[] = [
             "target": "кожа",
             "en": "skin",
             "pinyin": "kozha"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u41",
-        "title": "Common words 1001–1025",
-        "subtitle": "The 1001–1025 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "менеджер",
             "en": "manager",
@@ -5474,7 +5529,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "винить",
-            "en": "accuse",
+            "en": "blame",
             "pinyin": "vinit"
           },
           {
@@ -5486,7 +5541,17 @@ export const sections: SectionBlueprint[] = [
             "target": "засранец",
             "en": "asshole",
             "pinyin": "zasranyets"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u42",
+        "title": "Common words 1026–1050",
+        "subtitle": "The 1026–1050 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "восстановить",
             "en": "restore",
@@ -5528,11 +5593,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sad"
           },
           {
-            "target": "правильный",
-            "en": "correct",
-            "pinyin": "pravilnyy"
-          },
-          {
             "target": "отомстить",
             "en": "avenge",
             "pinyin": "otomstit"
@@ -5541,17 +5601,7 @@ export const sections: SectionBlueprint[] = [
             "target": "наиболее",
             "en": "most",
             "pinyin": "naibolyeye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u42",
-        "title": "Common words 1026–1050",
-        "subtitle": "The 1026–1050 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "стакан",
             "en": "glass",
@@ -5626,7 +5676,17 @@ export const sections: SectionBlueprint[] = [
             "target": "Санта",
             "en": "Santa",
             "pinyin": "santa"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u43",
+        "title": "Common words 1051–1075",
+        "subtitle": "The 1051–1075 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "курить",
             "en": "smoke",
@@ -5634,7 +5694,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "поездка",
-            "en": "journey",
+            "en": "trip",
             "pinyin": "poyezdka"
           },
           {
@@ -5676,17 +5736,7 @@ export const sections: SectionBlueprint[] = [
             "target": "север",
             "en": "north",
             "pinyin": "syevyer"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u43",
-        "title": "Common words 1051–1075",
-        "subtitle": "The 1051–1075 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "показаться",
             "en": "seem",
@@ -5708,11 +5758,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vor"
           },
           {
-            "target": "высокий",
-            "en": "high",
-            "pinyin": "vysokiy"
-          },
-          {
             "target": "метро",
             "en": "subway",
             "pinyin": "myetro"
@@ -5724,7 +5769,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "совершить",
-            "en": "perform",
+            "en": "commit",
             "pinyin": "sovyershit"
           },
           {
@@ -5759,14 +5804,24 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мешать",
-            "en": "stir",
+            "en": "mix",
             "pinyin": "myeshat"
           },
           {
             "target": "мороженое",
             "en": "ice cream",
             "pinyin": "morozhyenoye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u44",
+        "title": "Common words 1076–1100",
+        "subtitle": "The 1076–1100 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "автор",
             "en": "author",
@@ -5788,11 +5843,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "luna"
           },
           {
-            "target": "ездить",
-            "en": "drive",
-            "pinyin": "yezdit"
-          },
-          {
             "target": "научить",
             "en": "teach",
             "pinyin": "nauchit"
@@ -5811,20 +5861,10 @@ export const sections: SectionBlueprint[] = [
             "target": "поддержать",
             "en": "support",
             "pinyin": "poddyerzhat"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u44",
-        "title": "Common words 1076–1100",
-        "subtitle": "The 1076–1100 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "заменить",
-            "en": "substitute",
+            "en": "replace",
             "pinyin": "zamyenit"
           },
           {
@@ -5833,13 +5873,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "syr"
           },
           {
-            "target": "согласиться",
-            "en": "consent",
-            "pinyin": "soglasitsya"
-          },
-          {
             "target": "взрослый",
-            "en": "dult",
+            "en": "adult",
             "pinyin": "vzroslyy"
           },
           {
@@ -5911,7 +5946,17 @@ export const sections: SectionBlueprint[] = [
             "target": "шоссе",
             "en": "highway",
             "pinyin": "shossye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u45",
+        "title": "Common words 1101–1125",
+        "subtitle": "The 1101–1125 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "выступление",
             "en": "statement",
@@ -5946,17 +5991,7 @@ export const sections: SectionBlueprint[] = [
             "target": "привлечь",
             "en": "draw",
             "pinyin": "privlyech"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u45",
-        "title": "Common words 1101–1125",
-        "subtitle": "The 1101–1125 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "свобода",
             "en": "freedom",
@@ -5978,11 +6013,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nina"
           },
           {
-            "target": "рейс",
-            "en": "flight",
-            "pinyin": "ryeys"
-          },
-          {
             "target": "сорок",
             "en": "forty",
             "pinyin": "sorok"
@@ -5999,7 +6029,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "убежище",
-            "en": "asylum",
+            "en": "shelter",
             "pinyin": "ubyezhishchye"
           },
           {
@@ -6034,7 +6064,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "художник",
-            "en": "painter",
+            "en": "artist",
             "pinyin": "khudozhnik"
           },
           {
@@ -6051,7 +6081,17 @@ export const sections: SectionBlueprint[] = [
             "target": "сторона",
             "en": "side",
             "pinyin": "storona"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u46",
+        "title": "Common words 1126–1150",
+        "subtitle": "The 1126–1150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "жутко",
             "en": "awfully",
@@ -6081,26 +6121,11 @@ export const sections: SectionBlueprint[] = [
             "target": "берет",
             "en": "beret",
             "pinyin": "byeryet"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u46",
-        "title": "Common words 1126–1150",
-        "subtitle": "The 1126–1150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "Луиза",
             "en": "Louisa",
             "pinyin": "luiza"
-          },
-          {
-            "target": "порой",
-            "en": "eventually",
-            "pinyin": "poroy"
           },
           {
             "target": "реакция",
@@ -6109,7 +6134,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "картина",
-            "en": "film",
+            "en": "picture",
             "pinyin": "kartina"
           },
           {
@@ -6121,11 +6146,6 @@ export const sections: SectionBlueprint[] = [
             "target": "притворяться",
             "en": "feign",
             "pinyin": "pritvoryatsya"
-          },
-          {
-            "target": "тень",
-            "en": "ghost",
-            "pinyin": "tyen"
           },
           {
             "target": "выходной",
@@ -6144,7 +6164,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "тина",
-            "en": "ooze",
+            "en": "scum",
             "pinyin": "tina"
           },
           {
@@ -6161,6 +6181,11 @@ export const sections: SectionBlueprint[] = [
             "target": "двигатель",
             "en": "motive force",
             "pinyin": "dvigatyel"
+          },
+          {
+            "target": "вечность",
+            "en": "eternity",
+            "pinyin": "vyechnost"
           },
           {
             "target": "собственность",
@@ -6191,7 +6216,17 @@ export const sections: SectionBlueprint[] = [
             "target": "бут",
             "en": "rubble",
             "pinyin": "but"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u47",
+        "title": "Common words 1151–1175",
+        "subtitle": "The 1151–1175 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "Кристин",
             "en": "Christine",
@@ -6216,17 +6251,7 @@ export const sections: SectionBlueprint[] = [
             "target": "пульс",
             "en": "pulse",
             "pinyin": "puls"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u47",
-        "title": "Common words 1151–1175",
-        "subtitle": "The 1151–1175 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "пятьдесят",
             "en": "fifty",
@@ -6239,7 +6264,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "грубо",
-            "en": "harshly",
+            "en": "roughly",
             "pinyin": "grubo"
           },
           {
@@ -6256,11 +6281,6 @@ export const sections: SectionBlueprint[] = [
             "target": "линия",
             "en": "line",
             "pinyin": "liniya"
-          },
-          {
-            "target": "спасать",
-            "en": "rescue",
-            "pinyin": "spasat"
           },
           {
             "target": "покой",
@@ -6303,6 +6323,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "myu"
           },
           {
+            "target": "допустить",
+            "en": "allow",
+            "pinyin": "dopustit"
+          },
+          {
             "target": "выразить",
             "en": "express",
             "pinyin": "vyrazit"
@@ -6326,12 +6351,17 @@ export const sections: SectionBlueprint[] = [
             "target": "починить",
             "en": "fix",
             "pinyin": "pochinit"
-          },
-          {
-            "target": "крепко",
-            "en": "hard",
-            "pinyin": "kryepko"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u48",
+        "title": "Common words 1176–1200",
+        "subtitle": "The 1176–1200 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "спокойствие",
             "en": "calm",
@@ -6351,20 +6381,10 @@ export const sections: SectionBlueprint[] = [
             "target": "нанять",
             "en": "hire",
             "pinyin": "nanyat"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u48",
-        "title": "Common words 1176–1200",
-        "subtitle": "The 1176–1200 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "соль",
-            "en": "sol",
+            "en": "salt",
             "pinyin": "sol"
           },
           {
@@ -6454,7 +6474,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "тщательно",
-            "en": "carefully",
+            "en": "thoroughly",
             "pinyin": "tshchatyelno"
           },
           {
@@ -6462,6 +6482,21 @@ export const sections: SectionBlueprint[] = [
             "en": "weather",
             "pinyin": "pogoda"
           },
+          {
+            "target": "жених",
+            "en": "bridegroom",
+            "pinyin": "zhyenikh"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u49",
+        "title": "Common words 1201–1225",
+        "subtitle": "The 1201–1225 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "председатель",
             "en": "chairman",
@@ -6486,17 +6521,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Моника",
             "en": "Monica",
             "pinyin": "monika"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u49",
-        "title": "Common words 1201–1225",
-        "subtitle": "The 1201–1225 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "трусы",
             "en": "underpants",
@@ -6506,6 +6531,11 @@ export const sections: SectionBlueprint[] = [
             "target": "иск",
             "en": "action",
             "pinyin": "isk"
+          },
+          {
+            "target": "рассчитывать",
+            "en": "rely",
+            "pinyin": "rasschityvat"
           },
           {
             "target": "эксперт",
@@ -6523,8 +6553,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "igrok"
           },
           {
+            "target": "лодка",
+            "en": "boat",
+            "pinyin": "lodka"
+          },
+          {
             "target": "театр",
-            "en": "theater",
+            "en": "theatre",
             "pinyin": "tyeatr"
           },
           {
@@ -6549,7 +6584,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "открыто",
-            "en": "avowedly",
+            "en": "frankly",
             "pinyin": "otkryto"
           },
           {
@@ -6586,6 +6621,21 @@ export const sections: SectionBlueprint[] = [
             "target": "болван",
             "en": "booby",
             "pinyin": "bolvan"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u50",
+        "title": "Common words 1226–1250",
+        "subtitle": "The 1226–1250 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
+          {
+            "target": "тишина",
+            "en": "silence",
+            "pinyin": "tishina"
           },
           {
             "target": "Филипп",
@@ -6594,7 +6644,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "бедняжка",
-            "en": "poor one",
+            "en": "poor thing",
             "pinyin": "byednyazhka"
           },
           {
@@ -6614,24 +6664,14 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "войска",
-            "en": "force",
+            "en": "troops",
             "pinyin": "voyska"
           },
           {
             "target": "бассейн",
             "en": "swimming pool",
             "pinyin": "bassyeyn"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u50",
-        "title": "Common words 1226–1250",
-        "subtitle": "The 1226–1250 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "Шарлотта",
             "en": "Charlotte",
@@ -6646,11 +6686,6 @@ export const sections: SectionBlueprint[] = [
             "target": "Стефан",
             "en": "Stephen",
             "pinyin": "styefan"
-          },
-          {
-            "target": "водить",
-            "en": "conduct",
-            "pinyin": "vodit"
           },
           {
             "target": "планета",
@@ -6694,7 +6729,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "временно",
-            "en": "provisionally",
+            "en": "temporarily",
             "pinyin": "vryemyenno"
           },
           {
@@ -6713,20 +6748,25 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "milyedi"
           },
           {
-            "target": "молчание",
-            "en": "silence",
-            "pinyin": "molchaniye"
-          },
-          {
-            "target": "длинный",
-            "en": "long",
-            "pinyin": "dlinnyy"
+            "target": "помешать",
+            "en": "prevent",
+            "pinyin": "pomyeshat"
           },
           {
             "target": "Феликс",
             "en": "Felix",
             "pinyin": "fyeliks"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u51",
+        "title": "Common words 1251–1275",
+        "subtitle": "The 1251–1275 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "чемодан",
             "en": "suitcase",
@@ -6739,8 +6779,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "захватить",
-            "en": "grasp",
+            "en": "seize",
             "pinyin": "zakhvatit"
+          },
+          {
+            "target": "спасение",
+            "en": "rescue",
+            "pinyin": "spasyeniye"
           },
           {
             "target": "пароль",
@@ -6756,21 +6801,6 @@ export const sections: SectionBlueprint[] = [
             "target": "ухо",
             "en": "ear",
             "pinyin": "ukho"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u51",
-        "title": "Common words 1251–1275",
-        "subtitle": "The 1251–1275 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "симпатичный",
-            "en": "attractive",
-            "pinyin": "simpatichnyy"
           },
           {
             "target": "молока",
@@ -6779,7 +6809,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сдаться",
-            "en": "give in",
+            "en": "give up",
             "pinyin": "sdatsya"
           },
           {
@@ -6796,6 +6826,11 @@ export const sections: SectionBlueprint[] = [
             "target": "потеря",
             "en": "loss",
             "pinyin": "potyerya"
+          },
+          {
+            "target": "битва",
+            "en": "battle",
+            "pinyin": "bitva"
           },
           {
             "target": "темно",
@@ -6843,13 +6878,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "slabost"
           },
           {
-            "target": "просьба",
-            "en": "petition",
-            "pinyin": "prosba"
-          },
-          {
             "target": "хранилище",
-            "en": "depot",
+            "en": "warehouse",
             "pinyin": "khranilishchye"
           },
           {
@@ -6861,10 +6891,20 @@ export const sections: SectionBlueprint[] = [
             "target": "средство",
             "en": "means",
             "pinyin": "sryedstvo"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u52",
+        "title": "Common words 1276–1300",
+        "subtitle": "The 1276–1300 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "синий",
-            "en": "deep blue",
+            "en": "blue",
             "pinyin": "siniy"
           },
           {
@@ -6891,17 +6931,7 @@ export const sections: SectionBlueprint[] = [
             "target": "наручники",
             "en": "handcuffs",
             "pinyin": "naruchniki"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u52",
-        "title": "Common words 1276–1300",
-        "subtitle": "The 1276–1300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "приз",
             "en": "prize",
@@ -6914,7 +6944,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "политика",
-            "en": "policy",
+            "en": "politics",
             "pinyin": "politika"
           },
           {
@@ -6926,6 +6956,11 @@ export const sections: SectionBlueprint[] = [
             "target": "пункт",
             "en": "point",
             "pinyin": "punkt"
+          },
+          {
+            "target": "выступать",
+            "en": "perform",
+            "pinyin": "vystupat"
           },
           {
             "target": "убраться",
@@ -6991,7 +7026,17 @@ export const sections: SectionBlueprint[] = [
             "target": "Александр",
             "en": "Alexander",
             "pinyin": "alyeksandr"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u53",
+        "title": "Common words 1301–1325",
+        "subtitle": "The 1301–1325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "коллега",
             "en": "colleague",
@@ -7013,11 +7058,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "metyu"
           },
           {
-            "target": "спрятать",
-            "en": "hide",
-            "pinyin": "spryatat"
-          },
-          {
             "target": "минута",
             "en": "minute",
             "pinyin": "minuta"
@@ -7026,17 +7066,7 @@ export const sections: SectionBlueprint[] = [
             "target": "вмешиваться",
             "en": "intervene",
             "pinyin": "vmyeshivatsya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u53",
-        "title": "Common words 1301–1325",
-        "subtitle": "The 1301–1325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "Ада",
             "en": "Ada",
@@ -7079,7 +7109,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "собирать",
-            "en": "collect",
+            "en": "gather",
             "pinyin": "sobirat"
           },
           {
@@ -7089,7 +7119,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "галстук",
-            "en": "tie",
+            "en": "necktie",
             "pinyin": "galstuk"
           },
           {
@@ -7131,7 +7161,17 @@ export const sections: SectionBlueprint[] = [
             "target": "Майя",
             "en": "Maya",
             "pinyin": "mayya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u54",
+        "title": "Common words 1326–1350",
+        "subtitle": "The 1326–1350 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "организовать",
             "en": "organize",
@@ -7154,24 +7194,14 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "не-а",
-            "en": "nah",
+            "en": "nope",
             "pinyin": "nye-a"
           },
           {
             "target": "писатель",
             "en": "writer",
             "pinyin": "pisatyel"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u54",
-        "title": "Common words 1326–1350",
-        "subtitle": "The 1326–1350 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "чистый",
             "en": "clean",
@@ -7181,11 +7211,6 @@ export const sections: SectionBlueprint[] = [
             "target": "толпа",
             "en": "crowd",
             "pinyin": "tolpa"
-          },
-          {
-            "target": "склад",
-            "en": "constitution",
-            "pinyin": "sklad"
           },
           {
             "target": "прощайте",
@@ -7204,7 +7229,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "рост",
-            "en": "increase",
+            "en": "height",
             "pinyin": "rost"
           },
           {
@@ -7268,6 +7293,21 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pryedatyel"
           },
           {
+            "target": "словом",
+            "en": "in short",
+            "pinyin": "slovom"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u55",
+        "title": "Common words 1351–1375",
+        "subtitle": "The 1351–1375 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🍽️",
+        "vocab": [
+          {
             "target": "старое",
             "en": "old thing",
             "pinyin": "staroye"
@@ -7296,17 +7336,7 @@ export const sections: SectionBlueprint[] = [
             "target": "леса",
             "en": "scaffold",
             "pinyin": "lyesa"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u55",
-        "title": "Common words 1351–1375",
-        "subtitle": "The 1351–1375 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "союз",
             "en": "union",
@@ -7324,7 +7354,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "веселье",
-            "en": "celebration",
+            "en": "glee",
             "pinyin": "vyesyelye"
           },
           {
@@ -7359,7 +7389,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "отчёт",
-            "en": "account",
+            "en": "report",
             "pinyin": "otchyot"
           },
           {
@@ -7393,19 +7423,29 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "dostich"
           },
           {
+            "target": "потрясающий",
+            "en": "incredible",
+            "pinyin": "potryasayushchiy"
+          },
+          {
             "target": "округа",
             "en": "neighborhood",
             "pinyin": "okruga"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u56",
+        "title": "Common words 1376–1400",
+        "subtitle": "The 1376–1400 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "электричество",
             "en": "electricity",
             "pinyin": "elyektrichyestvo"
-          },
-          {
-            "target": "предотвратить",
-            "en": "prevent",
-            "pinyin": "pryedotvratit"
           },
           {
             "target": "пожениться",
@@ -7429,19 +7469,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "русский",
-            "en": "Russians",
+            "en": "Russian",
             "pinyin": "russkiy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u56",
-        "title": "Common words 1376–1400",
-        "subtitle": "The 1376–1400 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "пляж",
             "en": "beach",
@@ -7471,6 +7501,11 @@ export const sections: SectionBlueprint[] = [
             "target": "фонд",
             "en": "stock",
             "pinyin": "fond"
+          },
+          {
+            "target": "целиком",
+            "en": "entirely",
+            "pinyin": "tsyelikom"
           },
           {
             "target": "кормить",
@@ -7514,7 +7549,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "детский",
-            "en": "child's",
+            "en": "childish",
             "pinyin": "dyetskiy"
           },
           {
@@ -7531,41 +7566,6 @@ export const sections: SectionBlueprint[] = [
             "target": "подход",
             "en": "approach",
             "pinyin": "podkhod"
-          },
-          {
-            "target": "матч",
-            "en": "match",
-            "pinyin": "match"
-          },
-          {
-            "target": "травма",
-            "en": "trauma",
-            "pinyin": "travma"
-          },
-          {
-            "target": "борьба",
-            "en": "struggle",
-            "pinyin": "borba"
-          },
-          {
-            "target": "вслух",
-            "en": "aloud",
-            "pinyin": "vslukh"
-          },
-          {
-            "target": "впрочем",
-            "en": "however",
-            "pinyin": "vprochyem"
-          },
-          {
-            "target": "конкурс",
-            "en": "competition",
-            "pinyin": "konkurs"
-          },
-          {
-            "target": "Пак",
-            "en": "Bak",
-            "pinyin": "pak"
           }
         ]
       },
@@ -7578,14 +7578,39 @@ export const sections: SectionBlueprint[] = [
         "icon": "🧭",
         "vocab": [
           {
+            "target": "матч",
+            "en": "match",
+            "pinyin": "match"
+          },
+          {
+            "target": "травма",
+            "en": "trauma",
+            "pinyin": "travma"
+          },
+          {
+            "target": "вслух",
+            "en": "aloud",
+            "pinyin": "vslukh"
+          },
+          {
+            "target": "конкурс",
+            "en": "competition",
+            "pinyin": "konkurs"
+          },
+          {
+            "target": "Пак",
+            "en": "Bak",
+            "pinyin": "pak"
+          },
+          {
             "target": "хотеть",
             "en": "want",
             "pinyin": "khotyet"
           },
           {
-            "target": "шар",
-            "en": "balloon",
-            "pinyin": "shar"
+            "target": "обвинить",
+            "en": "accuse",
+            "pinyin": "obvinit"
           },
           {
             "target": "Чхве",
@@ -7639,7 +7664,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "нора",
-            "en": "hole",
+            "en": "burrow",
             "pinyin": "nora"
           },
           {
@@ -7674,9 +7699,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "милость",
-            "en": "charity",
+            "en": "grace",
             "pinyin": "milost"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u58",
+        "title": "Common words 1426–1450",
+        "subtitle": "The 1426–1450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "фирма",
             "en": "firm",
@@ -7698,20 +7733,15 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "udalit"
           },
           {
+            "target": "быстрый",
+            "en": "quick",
+            "pinyin": "bystryy"
+          },
+          {
             "target": "сжечь",
             "en": "burn",
             "pinyin": "szhyech"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u58",
-        "title": "Common words 1426–1450",
-        "subtitle": "The 1426–1450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "Эмм",
             "en": "Emm",
@@ -7744,7 +7774,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "подвал",
-            "en": "cellar",
+            "en": "basement",
             "pinyin": "podval"
           },
           {
@@ -7753,13 +7783,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ulybka"
           },
           {
-            "target": "немало",
-            "en": "great deal",
-            "pinyin": "nyemalo"
-          },
-          {
             "target": "одолжить",
-            "en": "borrow",
+            "en": "lend",
             "pinyin": "odolzhit"
           },
           {
@@ -7768,9 +7793,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "gyektor"
           },
           {
-            "target": "братишка",
-            "en": "bro",
-            "pinyin": "bratishka"
+            "target": "бензин",
+            "en": "gasoline",
+            "pinyin": "byenzin"
+          },
+          {
+            "target": "представлять",
+            "en": "imagine",
+            "pinyin": "pryedstavlyat"
           },
           {
             "target": "Воля",
@@ -7806,7 +7836,17 @@ export const sections: SectionBlueprint[] = [
             "target": "выпускной",
             "en": "outlet",
             "pinyin": "vypusknoy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u59",
+        "title": "Common words 1451–1475",
+        "subtitle": "The 1451–1475 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "строго",
             "en": "rigorously",
@@ -7828,25 +7868,10 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nyenavist"
           },
           {
-            "target": "перевести",
-            "en": "transfer",
-            "pinyin": "pyeryevyesti"
-          },
-          {
             "target": "свалить",
             "en": "dump",
             "pinyin": "svalit"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u59",
-        "title": "Common words 1451–1475",
-        "subtitle": "The 1451–1475 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "протокол",
             "en": "protocol",
@@ -7861,6 +7886,11 @@ export const sections: SectionBlueprint[] = [
             "target": "восток",
             "en": "east",
             "pinyin": "vostok"
+          },
+          {
+            "target": "холодильник",
+            "en": "refrigerator",
+            "pinyin": "kholodilnik"
           },
           {
             "target": "полдень",
@@ -7903,6 +7933,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pyl"
           },
           {
+            "target": "связать",
+            "en": "tie",
+            "pinyin": "svyazat"
+          },
+          {
             "target": "молиться",
             "en": "pray",
             "pinyin": "molitsya"
@@ -7916,11 +7951,6 @@ export const sections: SectionBlueprint[] = [
             "target": "извращенец",
             "en": "pervert",
             "pinyin": "izvrashchyenyets"
-          },
-          {
-            "target": "заключить",
-            "en": "commit",
-            "pinyin": "zaklyuchit"
           },
           {
             "target": "двенадцать",
@@ -7941,7 +7971,17 @@ export const sections: SectionBlueprint[] = [
             "target": "трагедия",
             "en": "tragedy",
             "pinyin": "tragyediya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u60",
+        "title": "Common words 1476–1500",
+        "subtitle": "The 1476–1500 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "смешной",
             "en": "funny",
@@ -7971,20 +8011,10 @@ export const sections: SectionBlueprint[] = [
             "target": "забота",
             "en": "care",
             "pinyin": "zabota"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u60",
-        "title": "Common words 1476–1500",
-        "subtitle": "The 1476–1500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "отказ",
-            "en": "breakdown",
+            "en": "failure",
             "pinyin": "otkaz"
           },
           {
@@ -8076,12 +8106,17 @@ export const sections: SectionBlueprint[] = [
             "target": "охранник",
             "en": "bodyguard",
             "pinyin": "okhrannik"
-          },
-          {
-            "target": "стараться",
-            "en": "seek",
-            "pinyin": "staratsya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u61",
+        "title": "Common words 1501–1525",
+        "subtitle": "The 1501–1525 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "агентство",
             "en": "agency",
@@ -8106,17 +8141,7 @@ export const sections: SectionBlueprint[] = [
             "target": "курок",
             "en": "trigger",
             "pinyin": "kurok"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u61",
-        "title": "Common words 1501–1525",
-        "subtitle": "The 1501–1525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "охота",
             "en": "hunt",
@@ -8124,7 +8149,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "похищение",
-            "en": "abduction",
+            "en": "kidnapping",
             "pinyin": "pokhishchyeniye"
           },
           {
@@ -8159,7 +8184,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "недоразумение",
-            "en": "misapprehension",
+            "en": "misunderstanding",
             "pinyin": "nyedorazumyeniye"
           },
           {
@@ -8194,7 +8219,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "обман",
-            "en": "cheat",
+            "en": "deception",
             "pinyin": "obman"
           },
           {
@@ -8216,7 +8241,17 @@ export const sections: SectionBlueprint[] = [
             "target": "пар",
             "en": "steam",
             "pinyin": "par"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u62",
+        "title": "Common words 1526–1550",
+        "subtitle": "The 1526–1550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "авария",
             "en": "accident",
@@ -8241,17 +8276,7 @@ export const sections: SectionBlueprint[] = [
             "target": "спешить",
             "en": "hurry",
             "pinyin": "spyeshit"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u62",
-        "title": "Common words 1526–1550",
-        "subtitle": "The 1526–1550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "мебель",
             "en": "furniture",
@@ -8328,6 +8353,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ton"
           },
           {
+            "target": "брюки",
+            "en": "trousers",
+            "pinyin": "bryuki"
+          },
+          {
             "target": "необычно",
             "en": "unusually",
             "pinyin": "nyeobychno"
@@ -8346,7 +8376,17 @@ export const sections: SectionBlueprint[] = [
             "target": "эль",
             "en": "ale",
             "pinyin": "el"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u63",
+        "title": "Common words 1551–1575",
+        "subtitle": "The 1551–1575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "кен",
             "en": "ken",
@@ -8354,7 +8394,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "верный",
-            "en": "true",
+            "en": "sure",
             "pinyin": "vyernyy"
           },
           {
@@ -8376,17 +8416,7 @@ export const sections: SectionBlueprint[] = [
             "target": "запрос",
             "en": "inquiry",
             "pinyin": "zapros"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u63",
-        "title": "Common words 1551–1575",
-        "subtitle": "The 1551–1575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "пообедать",
             "en": "eat lunch",
@@ -8404,7 +8434,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "наблюдение",
-            "en": "finding",
+            "en": "observation",
             "pinyin": "nablyudyeniye"
           },
           {
@@ -8481,20 +8511,25 @@ export const sections: SectionBlueprint[] = [
             "target": "приготовиться",
             "en": "get ready",
             "pinyin": "prigotovitsya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u64",
+        "title": "Common words 1576–1600",
+        "subtitle": "The 1576–1600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "посол",
             "en": "ambassador",
             "pinyin": "posol"
           },
           {
-            "target": "запустить",
-            "en": "launch",
-            "pinyin": "zapustit"
-          },
-          {
             "target": "уверенность",
-            "en": "assurance",
+            "en": "certainty",
             "pinyin": "uvyeryennost"
           },
           {
@@ -8511,17 +8546,7 @@ export const sections: SectionBlueprint[] = [
             "target": "крест",
             "en": "cross",
             "pinyin": "kryest"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u64",
-        "title": "Common words 1576–1600",
-        "subtitle": "The 1576–1600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "печень",
             "en": "liver",
@@ -8529,13 +8554,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "исключительно",
-            "en": "exceptionally",
+            "en": "exclusively",
             "pinyin": "isklyuchityelno"
           },
           {
             "target": "Божий",
             "en": "divine",
             "pinyin": "bozhiy"
+          },
+          {
+            "target": "произвести",
+            "en": "promote",
+            "pinyin": "proizvyesti"
           },
           {
             "target": "существование",
@@ -8548,9 +8578,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "fon"
           },
           {
-            "target": "откровенно",
-            "en": "candidly",
-            "pinyin": "otkrovyenno"
+            "target": "заставлять",
+            "en": "force",
+            "pinyin": "zastavlyat"
           },
           {
             "target": "мотоцикл",
@@ -8566,6 +8596,11 @@ export const sections: SectionBlueprint[] = [
             "target": "путём",
             "en": "all right",
             "pinyin": "putyom"
+          },
+          {
+            "target": "актриса",
+            "en": "actress",
+            "pinyin": "aktrisa"
           },
           {
             "target": "приют",
@@ -8611,7 +8646,17 @@ export const sections: SectionBlueprint[] = [
             "target": "бак",
             "en": "buck",
             "pinyin": "bak"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u65",
+        "title": "Common words 1601–1625",
+        "subtitle": "The 1601–1625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "сложный",
             "en": "complicated",
@@ -8644,19 +8689,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "горячо",
-            "en": "ardently",
+            "en": "passionately",
             "pinyin": "goryacho"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u65",
-        "title": "Common words 1601–1625",
-        "subtitle": "The 1601–1625 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "кролик",
             "en": "rabbit",
@@ -8674,7 +8709,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "обнаружить",
-            "en": "spot",
+            "en": "discover",
             "pinyin": "obnaruzhit"
           },
           {
@@ -8739,14 +8774,24 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "прибыль",
-            "en": "benefit",
+            "en": "gain",
             "pinyin": "pribyl"
           },
           {
             "target": "честный",
             "en": "honest",
             "pinyin": "chyestnyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u66",
+        "title": "Common words 1626–1650",
+        "subtitle": "The 1626–1650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "пицца",
             "en": "pizza",
@@ -8756,11 +8801,6 @@ export const sections: SectionBlueprint[] = [
             "target": "корова",
             "en": "cow",
             "pinyin": "korova"
-          },
-          {
-            "target": "избегать",
-            "en": "shun",
-            "pinyin": "izbyegat"
           },
           {
             "target": "жалеть",
@@ -8781,17 +8821,7 @@ export const sections: SectionBlueprint[] = [
             "target": "текст",
             "en": "text",
             "pinyin": "tyekst"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u66",
-        "title": "Common words 1626–1650",
-        "subtitle": "The 1626–1650 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "почерк",
             "en": "handwriting",
@@ -8836,11 +8866,6 @@ export const sections: SectionBlueprint[] = [
             "target": "фокус",
             "en": "trick",
             "pinyin": "fokus"
-          },
-          {
-            "target": "страшный",
-            "en": "dreadful",
-            "pinyin": "strashnyy"
           },
           {
             "target": "гора",
@@ -8888,6 +8913,21 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zapolnit"
           },
           {
+            "target": "заместитель",
+            "en": "deputy",
+            "pinyin": "zamyestityel"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u67",
+        "title": "Common words 1651–1675",
+        "subtitle": "The 1651–1675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
+          {
             "target": "опасный",
             "en": "dangerous",
             "pinyin": "opasnyy"
@@ -8908,6 +8948,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vykinut"
           },
           {
+            "target": "вылечить",
+            "en": "cure",
+            "pinyin": "vylyechit"
+          },
+          {
             "target": "выпуск",
             "en": "cut",
             "pinyin": "vypusk"
@@ -8916,17 +8961,12 @@ export const sections: SectionBlueprint[] = [
             "target": "чип",
             "en": "chip",
             "pinyin": "chip"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u67",
-        "title": "Common words 1651–1675",
-        "subtitle": "The 1651–1675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
+          },
+          {
+            "target": "ужинать",
+            "en": "dine",
+            "pinyin": "uzhinat"
+          },
           {
             "target": "маршал",
             "en": "marshal",
@@ -8973,11 +9013,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "opoznat"
           },
           {
-            "target": "напасть",
-            "en": "assault",
-            "pinyin": "napast"
-          },
-          {
             "target": "Ванесса",
             "en": "Vanessa",
             "pinyin": "vanyessa"
@@ -8991,6 +9026,11 @@ export const sections: SectionBlueprint[] = [
             "target": "парка",
             "en": "steaming",
             "pinyin": "parka"
+          },
+          {
+            "target": "шутить",
+            "en": "joke",
+            "pinyin": "shutit"
           },
           {
             "target": "прыгать",
@@ -9011,7 +9051,17 @@ export const sections: SectionBlueprint[] = [
             "target": "медовый",
             "en": "honeyed",
             "pinyin": "myedovyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u68",
+        "title": "Common words 1676–1700",
+        "subtitle": "The 1676–1700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "Зубов",
             "en": "Zubov",
@@ -9019,7 +9069,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "взломать",
-            "en": "break into",
+            "en": "hack",
             "pinyin": "vzlomat"
           },
           {
@@ -9029,13 +9079,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "основной",
-            "en": "basic",
+            "en": "fundamental",
             "pinyin": "osnovnoy"
-          },
-          {
-            "target": "рисовать",
-            "en": "picture",
-            "pinyin": "risovat"
           },
           {
             "target": "персонал",
@@ -9051,17 +9096,12 @@ export const sections: SectionBlueprint[] = [
             "target": "кандидат",
             "en": "candidate",
             "pinyin": "kandidat"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u68",
-        "title": "Common words 1676–1700",
-        "subtitle": "The 1676–1700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
+          {
+            "target": "дыра",
+            "en": "hole",
+            "pinyin": "dyra"
+          },
           {
             "target": "минус",
             "en": "minus",
@@ -9069,7 +9109,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "спор",
-            "en": "argument",
+            "en": "dispute",
             "pinyin": "spor"
           },
           {
@@ -9091,6 +9131,11 @@ export const sections: SectionBlueprint[] = [
             "target": "реклама",
             "en": "advertising",
             "pinyin": "ryeklama"
+          },
+          {
+            "target": "ручка",
+            "en": "handle",
+            "pinyin": "ruchka"
           },
           {
             "target": "сомневаться",
@@ -9124,7 +9169,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "отпечаток",
-            "en": "impress",
+            "en": "imprint",
             "pinyin": "otpyechatok"
           },
           {
@@ -9141,16 +9186,21 @@ export const sections: SectionBlueprint[] = [
             "target": "род",
             "en": "kind",
             "pinyin": "rod"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u69",
+        "title": "Common words 1701–1725",
+        "subtitle": "The 1701–1725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "говнюк",
-            "en": "bugger",
+            "en": "dipshit",
             "pinyin": "govnyuk"
-          },
-          {
-            "target": "юрист",
-            "en": "jurist",
-            "pinyin": "yurist"
           },
           {
             "target": "шестой",
@@ -9186,17 +9236,7 @@ export const sections: SectionBlueprint[] = [
             "target": "мышь",
             "en": "mouse",
             "pinyin": "mysh"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u69",
-        "title": "Common words 1701–1725",
-        "subtitle": "The 1701–1725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "пятый",
             "en": "fifth",
@@ -9234,7 +9274,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "разбираться",
-            "en": "examine",
+            "en": "sort out",
             "pinyin": "razbiratsya"
           },
           {
@@ -9259,7 +9299,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "еле",
-            "en": "barely",
+            "en": "hardly",
             "pinyin": "yelye"
           },
           {
@@ -9273,15 +9313,25 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sotrudnik"
           },
           {
-            "target": "заседание",
-            "en": "session",
-            "pinyin": "zasyedaniye"
+            "target": "проход",
+            "en": "passage",
+            "pinyin": "prokhod"
           },
           {
             "target": "наличные",
             "en": "cash",
             "pinyin": "nalichnyye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u70",
+        "title": "Common words 1726–1750",
+        "subtitle": "The 1726–1750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "шлем",
             "en": "helmet",
@@ -9294,7 +9344,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "организация",
-            "en": "organisation",
+            "en": "organization",
             "pinyin": "organizatsiya"
           },
           {
@@ -9319,19 +9369,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "благо",
-            "en": "blessing",
+            "en": "boon",
             "pinyin": "blago"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u70",
-        "title": "Common words 1726–1750",
-        "subtitle": "The 1726–1750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "слуга",
             "en": "servant",
@@ -9368,6 +9408,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pozdorovatsya"
           },
           {
+            "target": "великолепный",
+            "en": "excellent",
+            "pinyin": "vyelikolyepnyy"
+          },
+          {
             "target": "исключение",
             "en": "exception",
             "pinyin": "isklyuchyeniye"
@@ -9388,11 +9433,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ritm"
           },
           {
-            "target": "наряд",
-            "en": "dress",
-            "pinyin": "naryad"
-          },
-          {
             "target": "непонятно",
             "en": "unintelligible",
             "pinyin": "nyeponyatno"
@@ -9401,11 +9441,6 @@ export const sections: SectionBlueprint[] = [
             "target": "подтверждение",
             "en": "confirmation",
             "pinyin": "podtvyerzhdyeniye"
-          },
-          {
-            "target": "славный",
-            "en": "lovely",
-            "pinyin": "slavnyy"
           },
           {
             "target": "бедняга",
@@ -9421,7 +9456,17 @@ export const sections: SectionBlueprint[] = [
             "target": "карман",
             "en": "pocket",
             "pinyin": "karman"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u71",
+        "title": "Common words 1751–1775",
+        "subtitle": "The 1751–1775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "Яблоко",
             "en": "Yabloko",
@@ -9443,11 +9488,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "grob"
           },
           {
-            "target": "положиться",
-            "en": "rely",
-            "pinyin": "polozhitsya"
-          },
-          {
             "target": "ноутбук",
             "en": "laptop",
             "pinyin": "noutbuk"
@@ -9456,17 +9496,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Хью",
             "en": "Hugh",
             "pinyin": "khyu"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u71",
-        "title": "Common words 1751–1775",
-        "subtitle": "The 1751–1775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "йоу",
             "en": "yo",
@@ -9508,11 +9538,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "mikrofon"
           },
           {
-            "target": "иной",
-            "en": "some",
-            "pinyin": "inoy"
-          },
-          {
             "target": "Конни",
             "en": "Connie",
             "pinyin": "konni"
@@ -9531,11 +9556,6 @@ export const sections: SectionBlueprint[] = [
             "target": "незачем",
             "en": "no need",
             "pinyin": "nyezachyem"
-          },
-          {
-            "target": "значительно",
-            "en": "considerably",
-            "pinyin": "znachityelno"
           },
           {
             "target": "блондинка",
@@ -9558,6 +9578,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "tolstyy"
           },
           {
+            "target": "птичка",
+            "en": "tick",
+            "pinyin": "ptichka"
+          },
+          {
             "target": "свидетельство",
             "en": "evidence",
             "pinyin": "svidyetyelstvo"
@@ -9566,7 +9591,17 @@ export const sections: SectionBlueprint[] = [
             "target": "серийный",
             "en": "batch",
             "pinyin": "syeriynyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u72",
+        "title": "Common words 1776–1800",
+        "subtitle": "The 1776–1800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "вице-президент",
             "en": "vice president",
@@ -9589,19 +9624,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "царь",
-            "en": "czar",
+            "en": "tsar",
             "pinyin": "tsar"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u72",
-        "title": "Common words 1776–1800",
-        "subtitle": "The 1776–1800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "лист",
             "en": "leaf",
@@ -9636,6 +9661,11 @@ export const sections: SectionBlueprint[] = [
             "target": "шона",
             "en": "Shona",
             "pinyin": "shona"
+          },
+          {
+            "target": "изначально",
+            "en": "initially",
+            "pinyin": "iznachalno"
           },
           {
             "target": "Палмер",
@@ -9674,7 +9704,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "обморок",
-            "en": "faint",
+            "en": "syncope",
             "pinyin": "obmorok"
           },
           {
@@ -9696,7 +9726,17 @@ export const sections: SectionBlueprint[] = [
             "target": "нервничать",
             "en": "be nervous",
             "pinyin": "nyervnichat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u73",
+        "title": "Common words 1801–1825",
+        "subtitle": "The 1801–1825 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "ремень",
             "en": "belt",
@@ -9704,7 +9744,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "местонахождение",
-            "en": "whereabouts",
+            "en": "location",
             "pinyin": "myestonakhozhdyeniye"
           },
           {
@@ -9726,17 +9766,7 @@ export const sections: SectionBlueprint[] = [
             "target": "пламя",
             "en": "flame",
             "pinyin": "plamya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u73",
-        "title": "Common words 1801–1825",
-        "subtitle": "The 1801–1825 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "повидать",
             "en": "to see",
@@ -9756,11 +9786,6 @@ export const sections: SectionBlueprint[] = [
             "target": "кучка",
             "en": "heap",
             "pinyin": "kuchka"
-          },
-          {
-            "target": "область",
-            "en": "region",
-            "pinyin": "oblast"
           },
           {
             "target": "пушка",
@@ -9783,6 +9808,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "okrug"
           },
           {
+            "target": "вдвое",
+            "en": "twofold",
+            "pinyin": "vdvoye"
+          },
+          {
             "target": "заговор",
             "en": "conspiracy",
             "pinyin": "zagovor"
@@ -9791,6 +9821,11 @@ export const sections: SectionBlueprint[] = [
             "target": "Аллен",
             "en": "Allen",
             "pinyin": "allyen"
+          },
+          {
+            "target": "поторопиться",
+            "en": "hasten",
+            "pinyin": "potoropitsya"
           },
           {
             "target": "смирно",
@@ -9826,7 +9861,17 @@ export const sections: SectionBlueprint[] = [
             "target": "скотина",
             "en": "brute",
             "pinyin": "skotina"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u74",
+        "title": "Common words 1826–1850",
+        "subtitle": "The 1826–1850 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "провал",
             "en": "collapse",
@@ -9839,7 +9884,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "барбекю",
-            "en": "BBQ",
+            "en": "barbecue",
             "pinyin": "barbyekyu"
           },
           {
@@ -9849,29 +9894,14 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "упасть",
-            "en": "drop",
-            "pinyin": "upast"
-          },
-          {
-            "target": "пасть",
             "en": "fall",
-            "pinyin": "past"
+            "pinyin": "upast"
           },
           {
             "target": "проститутка",
             "en": "prostitute",
             "pinyin": "prostitutka"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u74",
-        "title": "Common words 1826–1850",
-        "subtitle": "The 1826–1850 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "низко",
             "en": "low",
@@ -9888,9 +9918,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "meg"
           },
           {
-            "target": "отчего",
-            "en": "why",
-            "pinyin": "otchyego"
+            "target": "поначалу",
+            "en": "at first",
+            "pinyin": "ponachalu"
           },
           {
             "target": "поменьше",
@@ -9901,6 +9931,11 @@ export const sections: SectionBlueprint[] = [
             "target": "гражданин",
             "en": "citizen",
             "pinyin": "grazhdanin"
+          },
+          {
+            "target": "воин",
+            "en": "warrior",
+            "pinyin": "voin"
           },
           {
             "target": "поток",
@@ -9961,6 +9996,21 @@ export const sections: SectionBlueprint[] = [
             "target": "Сьюзи",
             "en": "Susie",
             "pinyin": "syuzi"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u75",
+        "title": "Common words 1851–1875",
+        "subtitle": "The 1851–1875 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🍽️",
+        "vocab": [
+          {
+            "target": "портить",
+            "en": "spoil",
+            "pinyin": "portit"
           },
           {
             "target": "пятница",
@@ -9983,6 +10033,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "baba"
           },
           {
+            "target": "убегать",
+            "en": "flee",
+            "pinyin": "ubyegat"
+          },
+          {
             "target": "понимание",
             "en": "conception",
             "pinyin": "ponimaniye"
@@ -9996,17 +10051,7 @@ export const sections: SectionBlueprint[] = [
             "target": "финал",
             "en": "final",
             "pinyin": "final"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u75",
-        "title": "Common words 1851–1875",
-        "subtitle": "The 1851–1875 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "сирена",
             "en": "siren",
@@ -10019,7 +10064,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "разбудить",
-            "en": "awaken",
+            "en": "wake up",
             "pinyin": "razbudit"
           },
           {
@@ -10058,6 +10103,16 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kislorod"
           },
           {
+            "target": "усы",
+            "en": "moustache",
+            "pinyin": "usy"
+          },
+          {
+            "target": "сдаваться",
+            "en": "give in",
+            "pinyin": "sdavatsya"
+          },
+          {
             "target": "угрожать",
             "en": "menace",
             "pinyin": "ugrozhat"
@@ -10073,15 +10128,20 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "tron"
           },
           {
-            "target": "похоронить",
-            "en": "give up",
-            "pinyin": "pokhoronit"
-          },
-          {
             "target": "козёл",
             "en": "billygoat",
             "pinyin": "kozyol"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u76",
+        "title": "Common words 1876–1900",
+        "subtitle": "The 1876–1900 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "деталь",
             "en": "detail",
@@ -10094,7 +10154,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Эвелин",
-            "en": "Eveline",
+            "en": "Evelyn",
             "pinyin": "evyelin"
           },
           {
@@ -10131,21 +10191,16 @@ export const sections: SectionBlueprint[] = [
             "target": "сотрудничество",
             "en": "contribution",
             "pinyin": "sotrudnichyestvo"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u76",
-        "title": "Common words 1876–1900",
-        "subtitle": "The 1876–1900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "ярость",
             "en": "rage",
             "pinyin": "yarost"
+          },
+          {
+            "target": "вкусный",
+            "en": "delicious",
+            "pinyin": "vkusnyy"
           },
           {
             "target": "рюкзак",
@@ -10173,11 +10228,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "david"
           },
           {
-            "target": "бывать",
-            "en": "happen",
-            "pinyin": "byvat"
-          },
-          {
             "target": "дюк",
             "en": "duke",
             "pinyin": "dyuk"
@@ -10191,11 +10241,6 @@ export const sections: SectionBlueprint[] = [
             "target": "всерьёз",
             "en": "in earnest",
             "pinyin": "vsyeryoz"
-          },
-          {
-            "target": "уговор",
-            "en": "arrangement",
-            "pinyin": "ugovor"
           },
           {
             "target": "поверхность",
@@ -10213,10 +10258,25 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zavyedyeniye"
           },
           {
+            "target": "завершить",
+            "en": "complete",
+            "pinyin": "zavyershit"
+          },
+          {
             "target": "радоваться",
             "en": "rejoice",
             "pinyin": "radovatsya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u77",
+        "title": "Common words 1901–1925",
+        "subtitle": "The 1901–1925 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "поздравить",
             "en": "congratulate",
@@ -10244,7 +10304,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "смесь",
-            "en": "mix",
+            "en": "mixture",
             "pinyin": "smyes"
           },
           {
@@ -10266,17 +10326,12 @@ export const sections: SectionBlueprint[] = [
             "target": "продукт",
             "en": "eatables",
             "pinyin": "produkt"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u77",
-        "title": "Common words 1901–1925",
-        "subtitle": "The 1901–1925 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🧭",
-        "vocab": [
+          },
+          {
+            "target": "отдельно",
+            "en": "separately",
+            "pinyin": "otdyelno"
+          },
           {
             "target": "королевство",
             "en": "kingdom",
@@ -10299,7 +10354,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вероника",
-            "en": "veronica",
+            "en": "speedwell",
             "pinyin": "vyeronika"
           },
           {
@@ -10346,7 +10401,17 @@ export const sections: SectionBlueprint[] = [
             "target": "перси",
             "en": "breast",
             "pinyin": "pyersi"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u78",
+        "title": "Common words 1926–1950",
+        "subtitle": "The 1926–1950 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "обезьяна",
             "en": "monkey",
@@ -10388,6 +10453,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vyernost"
           },
           {
+            "target": "насладиться",
+            "en": "enjoy",
+            "pinyin": "nasladitsya"
+          },
+          {
             "target": "хватать",
             "en": "grab",
             "pinyin": "khvatat"
@@ -10401,17 +10471,7 @@ export const sections: SectionBlueprint[] = [
             "target": "казнь",
             "en": "execution",
             "pinyin": "kazn"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u78",
-        "title": "Common words 1926–1950",
-        "subtitle": "The 1926–1950 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "знаменитый",
             "en": "famous",
@@ -10449,7 +10509,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вначале",
-            "en": "at first",
+            "en": "originally",
             "pinyin": "vnachalye"
           },
           {
@@ -10463,6 +10523,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vdali"
           },
           {
+            "target": "мобильник",
+            "en": "mobile phone",
+            "pinyin": "mobilnik"
+          },
+          {
             "target": "багажник",
             "en": "carrier",
             "pinyin": "bagazhnik"
@@ -10471,7 +10536,17 @@ export const sections: SectionBlueprint[] = [
             "target": "игрушка",
             "en": "toy",
             "pinyin": "igrushka"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u79",
+        "title": "Common words 1951–1975",
+        "subtitle": "The 1951–1975 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "одеть",
             "en": "clothe",
@@ -10483,19 +10558,24 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "maska"
           },
           {
+            "target": "крупный",
+            "en": "big",
+            "pinyin": "krupnyy"
+          },
+          {
             "target": "послезавтра",
             "en": "overmorrow",
             "pinyin": "poslyezavtra"
           },
           {
+            "target": "подразделение",
+            "en": "division",
+            "pinyin": "podrazdyelyeniye"
+          },
+          {
             "target": "ниоткуда",
             "en": "from nowhere",
             "pinyin": "niotkuda"
-          },
-          {
-            "target": "несчастье",
-            "en": "adversity",
-            "pinyin": "nyeschastye"
           },
           {
             "target": "космический",
@@ -10511,11 +10591,6 @@ export const sections: SectionBlueprint[] = [
             "target": "одиннадцать",
             "en": "eleven",
             "pinyin": "odinnadtsat"
-          },
-          {
-            "target": "желать",
-            "en": "wish",
-            "pinyin": "zhyelat"
           },
           {
             "target": "приключение",
@@ -10536,31 +10611,11 @@ export const sections: SectionBlueprint[] = [
             "target": "необходимость",
             "en": "necessity",
             "pinyin": "nyeobkhodimost"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u79",
-        "title": "Common words 1951–1975",
-        "subtitle": "The 1951–1975 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "питание",
             "en": "nutrition",
             "pinyin": "pitaniye"
-          },
-          {
-            "target": "наладить",
-            "en": "adjust",
-            "pinyin": "naladit"
-          },
-          {
-            "target": "покидать",
-            "en": "abandon",
-            "pinyin": "pokidat"
           },
           {
             "target": "аборт",
@@ -10616,7 +10671,17 @@ export const sections: SectionBlueprint[] = [
             "target": "незаметно",
             "en": "imperceptibly",
             "pinyin": "nyezamyetno"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u80",
+        "title": "Common words 1976–2000",
+        "subtitle": "The 1976–2000 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "ведро",
             "en": "bucket",
@@ -10626,16 +10691,6 @@ export const sections: SectionBlueprint[] = [
             "target": "психиатр",
             "en": "psychiatrist",
             "pinyin": "psikhiatr"
-          },
-          {
-            "target": "позиция",
-            "en": "position",
-            "pinyin": "pozitsiya"
-          },
-          {
-            "target": "нынче",
-            "en": "today",
-            "pinyin": "nynchye"
           },
           {
             "target": "ритуал",
@@ -10668,21 +10723,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "opustit"
           },
           {
-            "target": "аль",
-            "en": "or",
-            "pinyin": "al"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u80",
-        "title": "Common words 1976–2000",
-        "subtitle": "The 1976–2000 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "⭐",
-        "vocab": [
-          {
             "target": "спутник",
             "en": "satellite",
             "pinyin": "sputnik"
@@ -10693,9 +10733,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "padrye"
           },
           {
-            "target": "записка",
-            "en": "chit",
-            "pinyin": "zapiska"
+            "target": "лоб",
+            "en": "forehead",
+            "pinyin": "lob"
           },
           {
             "target": "штаб",
@@ -10719,7 +10759,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "внешность",
-            "en": "exterior",
+            "en": "appearance",
             "pinyin": "vnyeshnost"
           },
           {
@@ -10733,19 +10773,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "dina"
           },
           {
-            "target": "разряд",
-            "en": "category",
-            "pinyin": "razryad"
-          },
-          {
             "target": "организм",
             "en": "organism",
             "pinyin": "organizm"
           },
           {
-            "target": "доклад",
-            "en": "report",
-            "pinyin": "doklad"
+            "target": "истинный",
+            "en": "true",
+            "pinyin": "istinnyy"
           },
           {
             "target": "убирать",
@@ -10771,7 +10806,17 @@ export const sections: SectionBlueprint[] = [
             "target": "одинокий",
             "en": "single",
             "pinyin": "odinokiy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u81",
+        "title": "Common words 2001–2025",
+        "subtitle": "The 2001–2025 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "прислать",
             "en": "send deliver",
@@ -10798,25 +10843,15 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "chyelovyechyeskiy"
           },
           {
-            "target": "следовательно",
-            "en": "consequently",
-            "pinyin": "slyedovatyelno"
+            "target": "править",
+            "en": "drive",
+            "pinyin": "pravit"
           },
           {
             "target": "достойно",
             "en": "adequately",
             "pinyin": "dostoyno"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u81",
-        "title": "Common words 2001–2025",
-        "subtitle": "The 2001–2025 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "смело",
             "en": "courageously",
@@ -10849,7 +10884,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "предательство",
-            "en": "betrayal",
+            "en": "treason",
             "pinyin": "pryedatyelstvo"
           },
           {
@@ -10878,11 +10913,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "solnyechnyy"
           },
           {
-            "target": "пугать",
-            "en": "alert",
-            "pinyin": "pugat"
-          },
-          {
             "target": "брик",
             "en": "brig",
             "pinyin": "brik"
@@ -10909,9 +10939,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "орать",
-            "en": "plough",
+            "en": "yell",
             "pinyin": "orat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u82",
+        "title": "Common words 2026–2050",
+        "subtitle": "The 2026–2050 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "лета",
             "en": "years",
@@ -10941,17 +10981,7 @@ export const sections: SectionBlueprint[] = [
             "target": "синхронизация",
             "en": "synchronization",
             "pinyin": "sinkhronizatsiya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u82",
-        "title": "Common words 2026–2050",
-        "subtitle": "The 2026–2050 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "родственник",
             "en": "kinsman",
@@ -10978,11 +11008,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pyeryezvonit"
           },
           {
-            "target": "проснуться",
-            "en": "wake up",
-            "pinyin": "prosnutsya"
-          },
-          {
             "target": "деятельность",
             "en": "activity",
             "pinyin": "dyeyatyelnost"
@@ -10991,11 +11016,6 @@ export const sections: SectionBlueprint[] = [
             "target": "указывать",
             "en": "indicate",
             "pinyin": "ukazyvat"
-          },
-          {
-            "target": "обслуживание",
-            "en": "maintenance",
-            "pinyin": "obsluzhivaniye"
           },
           {
             "target": "транспорт",
@@ -11014,7 +11034,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мягко",
-            "en": "mildly",
+            "en": "softly",
             "pinyin": "myagko"
           },
           {
@@ -11056,26 +11076,6 @@ export const sections: SectionBlueprint[] = [
             "target": "утечка",
             "en": "leak",
             "pinyin": "utyechka"
-          },
-          {
-            "target": "Саманта",
-            "en": "Samantha",
-            "pinyin": "samanta"
-          },
-          {
-            "target": "ранение",
-            "en": "injury",
-            "pinyin": "ranyeniye"
-          },
-          {
-            "target": "наследство",
-            "en": "heritage",
-            "pinyin": "naslyedstvo"
-          },
-          {
-            "target": "умник",
-            "en": "know-all",
-            "pinyin": "umnik"
           }
         ]
       },
@@ -11087,6 +11087,31 @@ export const sections: SectionBlueprint[] = [
         "color": "#CE82FF",
         "icon": "✍️",
         "vocab": [
+          {
+            "target": "Саманта",
+            "en": "Samantha",
+            "pinyin": "samanta"
+          },
+          {
+            "target": "ранение",
+            "en": "injury",
+            "pinyin": "ranyeniye"
+          },
+          {
+            "target": "тянуть",
+            "en": "pull",
+            "pinyin": "tyanut"
+          },
+          {
+            "target": "наследство",
+            "en": "inheritance",
+            "pinyin": "naslyedstvo"
+          },
+          {
+            "target": "умник",
+            "en": "clever person",
+            "pinyin": "umnik"
+          },
           {
             "target": "луч",
             "en": "ray",
@@ -11109,7 +11134,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Сильвия",
-            "en": "Sylvia",
+            "en": "Silvia",
             "pinyin": "silviya"
           },
           {
@@ -11129,7 +11154,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "рождение",
-            "en": "birthday",
+            "en": "birth",
             "pinyin": "rozhdyeniye"
           },
           {
@@ -11183,15 +11208,20 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kayf"
           },
           {
-            "target": "сообщать",
-            "en": "inform",
-            "pinyin": "soobshchat"
-          },
-          {
             "target": "инженер",
-            "en": "e ngineer",
+            "en": "engineer",
             "pinyin": "inzhyenyer"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u84",
+        "title": "Common words 2076–2100",
+        "subtitle": "The 2076–2100 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "ковбой",
             "en": "cowboy",
@@ -11209,19 +11239,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "содержание",
-            "en": "keeping",
+            "en": "content",
             "pinyin": "sodyerzhaniye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u84",
-        "title": "Common words 2076–2100",
-        "subtitle": "The 2076–2100 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "Шерил",
             "en": "Cheryl",
@@ -11234,12 +11254,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "аромат",
-            "en": "flavor",
+            "en": "flavour",
             "pinyin": "aromat"
           },
           {
             "target": "фи",
-            "en": "ew",
+            "en": "yuck",
             "pinyin": "fi"
           },
           {
@@ -11263,9 +11283,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "absurd"
           },
           {
-            "target": "мероприятие",
-            "en": "measure",
-            "pinyin": "myeropriyatiye"
+            "target": "сектор",
+            "en": "sector",
+            "pinyin": "syektor"
           },
           {
             "target": "обещать",
@@ -11279,8 +11299,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "гнездо",
-            "en": "bezel",
+            "en": "nest",
             "pinyin": "gnyezdo"
+          },
+          {
+            "target": "вещество",
+            "en": "substance",
+            "pinyin": "vyeshchyestvo"
           },
           {
             "target": "депрессия",
@@ -11304,13 +11329,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ебать",
-            "en": "fuck off",
+            "en": "fuck",
             "pinyin": "yebat"
-          },
-          {
-            "target": "глухой",
-            "en": "deaf",
-            "pinyin": "glukhoy"
           },
           {
             "target": "Бостон",
@@ -11326,7 +11346,17 @@ export const sections: SectionBlueprint[] = [
             "target": "регулярно",
             "en": "regularly",
             "pinyin": "ryegulyarno"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u85",
+        "title": "Common words 2101–2125",
+        "subtitle": "The 2101–2125 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "подросток",
             "en": "teenager",
@@ -11346,17 +11376,7 @@ export const sections: SectionBlueprint[] = [
             "target": "стратегия",
             "en": "strategy",
             "pinyin": "stratyegiya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u85",
-        "title": "Common words 2101–2125",
-        "subtitle": "The 2101–2125 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "кража",
             "en": "theft",
@@ -11366,6 +11386,11 @@ export const sections: SectionBlueprint[] = [
             "target": "среда",
             "en": "environment",
             "pinyin": "sryeda"
+          },
+          {
+            "target": "уметь",
+            "en": "can",
+            "pinyin": "umyet"
           },
           {
             "target": "куртка",
@@ -11379,7 +11404,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "благословение",
-            "en": "benediction",
+            "en": "blessing",
             "pinyin": "blagoslovyeniye"
           },
           {
@@ -11394,7 +11419,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "городок",
-            "en": "small town",
+            "en": "town",
             "pinyin": "gorodok"
           },
           {
@@ -11439,7 +11464,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "улучшить",
-            "en": "ameliorate",
+            "en": "improve",
             "pinyin": "uluchshit"
           },
           {
@@ -11456,7 +11481,17 @@ export const sections: SectionBlueprint[] = [
             "target": "рекс",
             "en": "rex",
             "pinyin": "ryeks"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u86",
+        "title": "Common words 2126–2150",
+        "subtitle": "The 2126–2150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "лишний",
             "en": "unnecessary",
@@ -11477,21 +11512,6 @@ export const sections: SectionBlueprint[] = [
             "en": "command",
             "pinyin": "komandovaniye"
           },
-          {
-            "target": "соблюдать",
-            "en": "observe",
-            "pinyin": "soblyudat"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u86",
-        "title": "Common words 2126–2150",
-        "subtitle": "The 2126–2150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
           {
             "target": "притвориться",
             "en": "pretend",
@@ -11523,19 +11543,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zadolgo"
           },
           {
-            "target": "лук",
-            "en": "appearance",
-            "pinyin": "luk"
-          },
-          {
             "target": "пастор",
             "en": "pastor",
             "pinyin": "pastor"
           },
           {
-            "target": "ля",
-            "en": "la",
-            "pinyin": "lya"
+            "target": "титул",
+            "en": "title",
+            "pinyin": "titul"
           },
           {
             "target": "выгнать",
@@ -11544,8 +11559,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "исследовать",
-            "en": "research",
+            "en": "examine",
             "pinyin": "isslyedovat"
+          },
+          {
+            "target": "субъект",
+            "en": "subject",
+            "pinyin": "subyekt"
           },
           {
             "target": "одеваться",
@@ -11593,29 +11613,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sharf"
           },
           {
-            "target": "сущность",
-            "en": "substance",
-            "pinyin": "sushchnost"
-          },
-          {
             "target": "жуткий",
             "en": "creepy",
             "pinyin": "zhutkiy"
-          },
-          {
-            "target": "строительство",
-            "en": "construction",
-            "pinyin": "stroityelstvo"
-          },
-          {
-            "target": "прорыв",
-            "en": "breakthrough",
-            "pinyin": "proryv"
-          },
-          {
-            "target": "хранение",
-            "en": "storage",
-            "pinyin": "khranyeniye"
           }
         ]
       },
@@ -11627,6 +11627,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#FFC800",
         "icon": "🧭",
         "vocab": [
+          {
+            "target": "прорыв",
+            "en": "breakthrough",
+            "pinyin": "proryv"
+          },
+          {
+            "target": "хранение",
+            "en": "storage",
+            "pinyin": "khranyeniye"
+          },
           {
             "target": "ферма",
             "en": "farm",
@@ -11708,11 +11718,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zoopark"
           },
           {
-            "target": "ссориться",
-            "en": "fall out",
-            "pinyin": "ssoritsya"
-          },
-          {
             "target": "стейк",
             "en": "steak",
             "pinyin": "styeyk"
@@ -11744,13 +11749,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "старушка",
-            "en": "old lady",
+            "en": "old woman",
             "pinyin": "starushka"
-          },
-          {
-            "target": "пикник",
-            "en": "pycnic",
-            "pinyin": "piknik"
           }
         ]
       },
@@ -11762,6 +11762,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#00CD9C",
         "icon": "💬",
         "vocab": [
+          {
+            "target": "пикник",
+            "en": "pycnic",
+            "pinyin": "piknik"
+          },
           {
             "target": "музыкальный",
             "en": "musical",
@@ -11809,7 +11814,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "оркестр",
-            "en": "orchestra pit",
+            "en": "orchestra",
             "pinyin": "orkyestr"
           },
           {
@@ -11859,7 +11864,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "зануда",
-            "en": "drip",
+            "en": "bore",
             "pinyin": "zanuda"
           },
           {
@@ -11878,14 +11883,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sovyershat"
           },
           {
-            "target": "баскетбол",
-            "en": "basketball",
-            "pinyin": "baskyetbol"
-          },
-          {
-            "target": "широко",
-            "en": "widely",
-            "pinyin": "shiroko"
+            "target": "мощь",
+            "en": "might",
+            "pinyin": "moshch"
           }
         ]
       },
@@ -11897,6 +11897,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#58CC02",
         "icon": "🎓",
         "vocab": [
+          {
+            "target": "баскетбол",
+            "en": "basketball",
+            "pinyin": "baskyetbol"
+          },
+          {
+            "target": "широко",
+            "en": "widely",
+            "pinyin": "shiroko"
+          },
           {
             "target": "форт",
             "en": "fort",
@@ -11934,7 +11944,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сраный",
-            "en": "goddamn",
+            "en": "shitty",
             "pinyin": "sranyy"
           },
           {
@@ -11951,6 +11961,11 @@ export const sections: SectionBlueprint[] = [
             "target": "зарплата",
             "en": "salary",
             "pinyin": "zarplata"
+          },
+          {
+            "target": "благотворительность",
+            "en": "charity",
+            "pinyin": "blagotvorityelnost"
           },
           {
             "target": "платок",
@@ -11983,6 +11998,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "korolyevskiy"
           },
           {
+            "target": "фигура",
+            "en": "piece",
+            "pinyin": "figura"
+          },
+          {
             "target": "издалека",
             "en": "afar off",
             "pinyin": "izdalyeka"
@@ -12001,7 +12021,17 @@ export const sections: SectionBlueprint[] = [
             "target": "борода",
             "en": "beard",
             "pinyin": "boroda"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u90",
+        "title": "Common words 2226–2250",
+        "subtitle": "The 2226–2250 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "спальня",
             "en": "bedroom",
@@ -12021,17 +12051,7 @@ export const sections: SectionBlueprint[] = [
             "target": "молоток",
             "en": "hammer",
             "pinyin": "molotok"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u90",
-        "title": "Common words 2226–2250",
-        "subtitle": "The 2226–2250 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "ария",
             "en": "aria",
@@ -12078,6 +12098,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "stavka"
           },
           {
+            "target": "империя",
+            "en": "empire",
+            "pinyin": "impyeriya"
+          },
+          {
             "target": "одеться",
             "en": "get dressed",
             "pinyin": "odyetsya"
@@ -12096,11 +12121,6 @@ export const sections: SectionBlueprint[] = [
             "target": "вплоть",
             "en": "up to",
             "pinyin": "vplot"
-          },
-          {
-            "target": "картинка",
-            "en": "image",
-            "pinyin": "kartinka"
           },
           {
             "target": "упомянуть",
@@ -12136,7 +12156,17 @@ export const sections: SectionBlueprint[] = [
             "target": "мел",
             "en": "chalk",
             "pinyin": "myel"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u91",
+        "title": "Common words 2251–2275",
+        "subtitle": "The 2251–2275 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "серебро",
             "en": "silver",
@@ -12156,21 +12186,16 @@ export const sections: SectionBlueprint[] = [
             "target": "звание",
             "en": "rank",
             "pinyin": "zvaniye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u91",
-        "title": "Common words 2251–2275",
-        "subtitle": "The 2251–2275 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "лестница",
             "en": "ladder",
             "pinyin": "lyestnitsa"
+          },
+          {
+            "target": "гром",
+            "en": "thunder",
+            "pinyin": "grom"
           },
           {
             "target": "диктор",
@@ -12233,6 +12258,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "byesyeda"
           },
           {
+            "target": "супруга",
+            "en": "spouse",
+            "pinyin": "supruga"
+          },
+          {
             "target": "Дева",
             "en": "Virgin",
             "pinyin": "dyeva"
@@ -12248,11 +12278,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nyemyetskiy"
           },
           {
-            "target": "расположение",
-            "en": "favour",
-            "pinyin": "raspolozhyeniye"
-          },
-          {
             "target": "заманчиво",
             "en": "invitingly",
             "pinyin": "zamanchivo"
@@ -12266,7 +12291,17 @@ export const sections: SectionBlueprint[] = [
             "target": "забор",
             "en": "fence",
             "pinyin": "zabor"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u92",
+        "title": "Common words 2276–2300",
+        "subtitle": "The 2276–2300 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "глоток",
             "en": "sip",
@@ -12288,20 +12323,15 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "atmosfyera"
           },
           {
+            "target": "наследие",
+            "en": "heritage",
+            "pinyin": "naslyediye"
+          },
+          {
             "target": "всемогущий",
-            "en": "omnipotent",
+            "en": "almighty",
             "pinyin": "vsyemogushchiy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u92",
-        "title": "Common words 2276–2300",
-        "subtitle": "The 2276–2300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "бизнесмен",
             "en": "businessman",
@@ -12339,7 +12369,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сканирование",
-            "en": "scanning",
+            "en": "scan",
             "pinyin": "skanirovaniye"
           },
           {
@@ -12383,25 +12413,30 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nyeznakomyets"
           },
           {
-            "target": "захват",
-            "en": "capture",
-            "pinyin": "zakhvat"
-          },
-          {
             "target": "Англия",
             "en": "England",
             "pinyin": "angliya"
           },
           {
             "target": "торчать",
-            "en": "protrude",
+            "en": "stick",
             "pinyin": "torchat"
           },
           {
             "target": "толк",
             "en": "sense",
             "pinyin": "tolk"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u93",
+        "title": "Common words 2301–2325",
+        "subtitle": "The 2301–2325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "вырваться",
             "en": "outpace",
@@ -12423,21 +12458,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "gonka"
           },
           {
-            "target": "следствие",
-            "en": "investigation",
-            "pinyin": "slyedstviye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u93",
-        "title": "Common words 2301–2325",
-        "subtitle": "The 2301–2325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
-          {
             "target": "соло",
             "en": "solo",
             "pinyin": "solo"
@@ -12446,6 +12466,16 @@ export const sections: SectionBlueprint[] = [
             "target": "мудрость",
             "en": "wisdom",
             "pinyin": "mudrost"
+          },
+          {
+            "target": "вмешаться",
+            "en": "interfere",
+            "pinyin": "vmyeshatsya"
+          },
+          {
+            "target": "обратный",
+            "en": "opposite",
+            "pinyin": "obratnyy"
           },
           {
             "target": "кулак",
@@ -12499,7 +12529,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "осуждать",
-            "en": "blame",
+            "en": "condemn",
             "pinyin": "osuzhdat"
           },
           {
@@ -12531,36 +12561,6 @@ export const sections: SectionBlueprint[] = [
             "target": "дельта",
             "en": "delta",
             "pinyin": "dyelta"
-          },
-          {
-            "target": "сдавать",
-            "en": "deal",
-            "pinyin": "sdavat"
-          },
-          {
-            "target": "заслужить",
-            "en": "deserve",
-            "pinyin": "zasluzhit"
-          },
-          {
-            "target": "почтовый",
-            "en": "postal",
-            "pinyin": "pochtovyy"
-          },
-          {
-            "target": "навечно",
-            "en": "for eternity",
-            "pinyin": "navyechno"
-          },
-          {
-            "target": "щенок",
-            "en": "puppy",
-            "pinyin": "shchyenok"
-          },
-          {
-            "target": "шестьдесят",
-            "en": "sixty",
-            "pinyin": "shyestdyesyat"
           }
         ]
       },
@@ -12572,6 +12572,31 @@ export const sections: SectionBlueprint[] = [
         "color": "#2B70C9",
         "icon": "🌍",
         "vocab": [
+          {
+            "target": "заслужить",
+            "en": "deserve",
+            "pinyin": "zasluzhit"
+          },
+          {
+            "target": "почтовый",
+            "en": "postal",
+            "pinyin": "pochtovyy"
+          },
+          {
+            "target": "щенок",
+            "en": "puppy",
+            "pinyin": "shchyenok"
+          },
+          {
+            "target": "шестьдесят",
+            "en": "sixty",
+            "pinyin": "shyestdyesyat"
+          },
+          {
+            "target": "назначение",
+            "en": "appointment",
+            "pinyin": "naznachyeniye"
+          },
           {
             "target": "сухой",
             "en": "dry",
@@ -12599,7 +12624,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мерзкий",
-            "en": "abominable",
+            "en": "nasty",
             "pinyin": "myerzkiy"
           },
           {
@@ -12638,9 +12663,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "bolyet"
           },
           {
-            "target": "вопреки",
-            "en": "notwithstanding",
-            "pinyin": "vopryeki"
+            "target": "рассматривать",
+            "en": "consider",
+            "pinyin": "rassmatrivat"
           },
           {
             "target": "отказываться",
@@ -12651,6 +12676,11 @@ export const sections: SectionBlueprint[] = [
             "target": "парад",
             "en": "parade",
             "pinyin": "parad"
+          },
+          {
+            "target": "будить",
+            "en": "awaken",
+            "pinyin": "budit"
           },
           {
             "target": "выкуп",
@@ -12666,7 +12696,17 @@ export const sections: SectionBlueprint[] = [
             "target": "следователь",
             "en": "investigator",
             "pinyin": "slyedovatyel"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u95",
+        "title": "Common words 2351–2375",
+        "subtitle": "The 2351–2375 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "официальный",
             "en": "official",
@@ -12696,17 +12736,7 @@ export const sections: SectionBlueprint[] = [
             "target": "интрижка",
             "en": "flirtation",
             "pinyin": "intrizhka"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u95",
-        "title": "Common words 2351–2375",
-        "subtitle": "The 2351–2375 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "музыкант",
             "en": "musician",
@@ -12734,7 +12764,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "урожай",
-            "en": "crop",
+            "en": "harvest",
             "pinyin": "urozhay"
           },
           {
@@ -12764,7 +12794,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вонь",
-            "en": "stench",
+            "en": "stink",
             "pinyin": "von"
           },
           {
@@ -12779,7 +12809,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "прервать",
-            "en": "break in",
+            "en": "interrupt",
             "pinyin": "pryervat"
           },
           {
@@ -12801,7 +12831,17 @@ export const sections: SectionBlueprint[] = [
             "target": "население",
             "en": "population",
             "pinyin": "nasyelyeniye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u96",
+        "title": "Common words 2376–2400",
+        "subtitle": "The 2376–2400 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "происходить",
             "en": "occur",
@@ -12831,17 +12871,7 @@ export const sections: SectionBlueprint[] = [
             "target": "впредь",
             "en": "henceforth",
             "pinyin": "vpryed"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u96",
-        "title": "Common words 2376–2400",
-        "subtitle": "The 2376–2400 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "требовать",
             "en": "demand",
@@ -12929,14 +12959,24 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "завязать",
-            "en": "knot",
+            "en": "tie up",
             "pinyin": "zavyazat"
           },
           {
             "target": "пузырь",
             "en": "bubble",
             "pinyin": "puzyr"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u97",
+        "title": "Common words 2401–2425",
+        "subtitle": "The 2401–2425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "чума",
             "en": "plague",
@@ -12964,19 +13004,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "отвратительный",
-            "en": "detestable",
+            "en": "abominable",
             "pinyin": "otvratityelnyy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u97",
-        "title": "Common words 2401–2425",
-        "subtitle": "The 2401–2425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "слабо",
             "en": "feebly",
@@ -13014,7 +13044,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "отобрать",
-            "en": "select",
+            "en": "single out",
             "pinyin": "otobrat"
           },
           {
@@ -13026,11 +13056,6 @@ export const sections: SectionBlueprint[] = [
             "target": "Эдгар",
             "en": "Edgar",
             "pinyin": "edgar"
-          },
-          {
-            "target": "удивление",
-            "en": "astonishment",
-            "pinyin": "udivlyeniye"
           },
           {
             "target": "сердцебиение",
@@ -13074,9 +13099,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "похожий",
-            "en": "alike",
+            "en": "similar",
             "pinyin": "pokhozhiy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u98",
+        "title": "Common words 2426–2450",
+        "subtitle": "The 2426–2450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "омлет",
             "en": "omelette",
@@ -13084,7 +13119,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "тайком",
-            "en": "furtively",
+            "en": "secretly",
             "pinyin": "taykom"
           },
           {
@@ -13101,17 +13136,7 @@ export const sections: SectionBlueprint[] = [
             "target": "ошибаться",
             "en": "err",
             "pinyin": "oshibatsya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u98",
-        "title": "Common words 2426–2450",
-        "subtitle": "The 2426–2450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "южный",
             "en": "southern",
@@ -13121,6 +13146,11 @@ export const sections: SectionBlueprint[] = [
             "target": "выживание",
             "en": "survival",
             "pinyin": "vyzhivaniye"
+          },
+          {
+            "target": "запуск",
+            "en": "launch",
+            "pinyin": "zapusk"
           },
           {
             "target": "кодекс",
@@ -13143,11 +13173,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "khyelyena"
           },
           {
-            "target": "неизвестный",
-            "en": "stranger",
-            "pinyin": "nyeizvyestnyy"
-          },
-          {
             "target": "задержаться",
             "en": "linger",
             "pinyin": "zadyerzhatsya"
@@ -13161,6 +13186,11 @@ export const sections: SectionBlueprint[] = [
             "target": "вини",
             "en": "spades",
             "pinyin": "vini"
+          },
+          {
+            "target": "сократить",
+            "en": "shorten",
+            "pinyin": "sokratit"
           },
           {
             "target": "джаз",
@@ -13206,7 +13236,17 @@ export const sections: SectionBlueprint[] = [
             "target": "выпускать",
             "en": "publish",
             "pinyin": "vypuskat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u99",
+        "title": "Common words 2451–2475",
+        "subtitle": "The 2451–2475 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "мягкий",
             "en": "soft",
@@ -13236,17 +13276,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Труди",
             "en": "Trudy",
             "pinyin": "trudi"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u99",
-        "title": "Common words 2451–2475",
-        "subtitle": "The 2451–2475 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "содержимое",
             "en": "contents",
@@ -13254,7 +13284,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "восстановление",
-            "en": "reduction",
+            "en": "restoration",
             "pinyin": "vosstanovlyeniye"
           },
           {
@@ -13269,13 +13299,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "пялиться",
-            "en": "gaze",
+            "en": "stare",
             "pinyin": "pyalitsya"
           },
           {
             "target": "торговец",
             "en": "salesman",
             "pinyin": "torgovyets"
+          },
+          {
+            "target": "актёр",
+            "en": "actor",
+            "pinyin": "aktyor"
           },
           {
             "target": "му",
@@ -13336,7 +13371,17 @@ export const sections: SectionBlueprint[] = [
             "target": "международный",
             "en": "international",
             "pinyin": "myezhdunarodnyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u100",
+        "title": "Common words 2476–2500",
+        "subtitle": "The 2476–2500 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "грязно",
             "en": "dirtily",
@@ -13364,24 +13409,14 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "внешний",
-            "en": "superficial",
+            "en": "external",
             "pinyin": "vnyeshniy"
           },
           {
             "target": "турнир",
             "en": "tournament",
             "pinyin": "turnir"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u100",
-        "title": "Common words 2476–2500",
-        "subtitle": "The 2476–2500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "побывать",
             "en": "have been",
@@ -13394,7 +13429,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "хлопья",
-            "en": "cereals",
+            "en": "flake",
             "pinyin": "khlopya"
           },
           {
@@ -13413,14 +13448,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nyeumyestno"
           },
           {
-            "target": "признавать",
-            "en": "admit",
-            "pinyin": "priznavat"
-          },
-          {
             "target": "футболка",
             "en": "T-shirt",
             "pinyin": "futbolka"
+          },
+          {
+            "target": "сарай",
+            "en": "shed",
+            "pinyin": "saray"
           },
           {
             "target": "Элла",
@@ -13468,6 +13503,21 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "dryevniy"
           },
           {
+            "target": "капля",
+            "en": "drop",
+            "pinyin": "kaplya"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u101",
+        "title": "Common words 2501–2525",
+        "subtitle": "The 2501–2525 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "📚",
+        "vocab": [
+          {
             "target": "предназначение",
             "en": "destiny",
             "pinyin": "pryednaznachyeniye"
@@ -13493,6 +13543,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "truba"
           },
           {
+            "target": "пособие",
+            "en": "manual",
+            "pinyin": "posobiye"
+          },
+          {
             "target": "переводчик",
             "en": "translator",
             "pinyin": "pyeryevodchik"
@@ -13504,19 +13559,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сдерживать",
-            "en": "bound",
+            "en": "hold back",
             "pinyin": "sdyerzhivat"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u101",
-        "title": "Common words 2501–2525",
-        "subtitle": "The 2501–2525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "букет",
             "en": "bouquet",
@@ -13529,7 +13574,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вмешательство",
-            "en": "interference",
+            "en": "intervention",
             "pinyin": "vmyeshatyelstvo"
           },
           {
@@ -13541,6 +13586,11 @@ export const sections: SectionBlueprint[] = [
             "target": "тори",
             "en": "Tory",
             "pinyin": "tori"
+          },
+          {
+            "target": "старуха",
+            "en": "old lady",
+            "pinyin": "starukha"
           },
           {
             "target": "аукцион",
@@ -13578,11 +13628,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "mogila"
           },
           {
-            "target": "карандаш",
-            "en": "stick",
-            "pinyin": "karandash"
-          },
-          {
             "target": "лиса",
             "en": "fox",
             "pinyin": "lisa"
@@ -13596,7 +13641,17 @@ export const sections: SectionBlueprint[] = [
             "target": "клиника",
             "en": "clinic",
             "pinyin": "klinika"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u102",
+        "title": "Common words 2526–2550",
+        "subtitle": "The 2526–2550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "вырезать",
             "en": "snip",
@@ -13628,11 +13683,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "mirno"
           },
           {
-            "target": "переход",
-            "en": "passage",
-            "pinyin": "pyeryekhod"
-          },
-          {
             "target": "краска",
             "en": "paint",
             "pinyin": "kraska"
@@ -13641,17 +13691,7 @@ export const sections: SectionBlueprint[] = [
             "target": "иллюзия",
             "en": "illusion",
             "pinyin": "illyuziya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u102",
-        "title": "Common words 2526–2550",
-        "subtitle": "The 2526–2550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "посадка",
             "en": "landing",
@@ -13736,7 +13776,17 @@ export const sections: SectionBlueprint[] = [
             "target": "яркий",
             "en": "brilliant",
             "pinyin": "yarkiy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u103",
+        "title": "Common words 2551–2575",
+        "subtitle": "The 2551–2575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "бриллиант",
             "en": "diamond",
@@ -13776,17 +13826,7 @@ export const sections: SectionBlueprint[] = [
             "target": "пик",
             "en": "cusp",
             "pinyin": "pik"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u103",
-        "title": "Common words 2551–2575",
-        "subtitle": "The 2551–2575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "француз",
             "en": "Frenchman",
@@ -13806,6 +13846,11 @@ export const sections: SectionBlueprint[] = [
             "target": "жасмин",
             "en": "jasmine",
             "pinyin": "zhasmin"
+          },
+          {
+            "target": "дурной",
+            "en": "crazy",
+            "pinyin": "durnoy"
           },
           {
             "target": "кристалл",
@@ -13844,8 +13889,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "храбрость",
-            "en": "boldness",
+            "en": "courage",
             "pinyin": "khrabrost"
+          },
+          {
+            "target": "уменьшить",
+            "en": "decrease",
+            "pinyin": "umyenshit"
           },
           {
             "target": "забить",
@@ -13859,9 +13909,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "издеваться",
-            "en": "haze",
+            "en": "jeer",
             "pinyin": "izdyevatsya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u104",
+        "title": "Common words 2576–2600",
+        "subtitle": "The 2576–2600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "рычаг",
             "en": "lever",
@@ -13879,7 +13939,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мучить",
-            "en": "torture",
+            "en": "torment",
             "pinyin": "muchit"
           },
           {
@@ -13889,7 +13949,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "восстание",
-            "en": "uprising",
+            "en": "rebellion",
             "pinyin": "vosstaniye"
           },
           {
@@ -13911,17 +13971,7 @@ export const sections: SectionBlueprint[] = [
             "target": "гражданский",
             "en": "civil",
             "pinyin": "grazhdanskiy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u104",
-        "title": "Common words 2576–2600",
-        "subtitle": "The 2576–2600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "ба",
             "en": "grandma",
@@ -13936,11 +13986,6 @@ export const sections: SectionBlueprint[] = [
             "target": "снайпер",
             "en": "sniper",
             "pinyin": "snaypyer"
-          },
-          {
-            "target": "ныне",
-            "en": "at present",
-            "pinyin": "nynye"
           },
           {
             "target": "вручную",
@@ -13973,8 +14018,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "smyertyelnyy"
           },
           {
+            "target": "приглядывать",
+            "en": "look after",
+            "pinyin": "priglyadyvat"
+          },
+          {
             "target": "превратиться",
-            "en": "change into",
+            "en": "turn into",
             "pinyin": "pryevratitsya"
           },
           {
@@ -13984,7 +14034,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "удачный",
-            "en": "fortunate",
+            "en": "successful",
             "pinyin": "udachnyy"
           },
           {
@@ -13996,6 +14046,21 @@ export const sections: SectionBlueprint[] = [
             "target": "цикл",
             "en": "cycle",
             "pinyin": "tsikl"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u105",
+        "title": "Common words 2601–2625",
+        "subtitle": "The 2601–2625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
+          {
+            "target": "знакомство",
+            "en": "acquaintance",
+            "pinyin": "znakomstvo"
           },
           {
             "target": "милосердие",
@@ -14043,24 +14108,24 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "grustnyy"
           },
           {
+            "target": "привлекательный",
+            "en": "attractive",
+            "pinyin": "privlyekatyelnyy"
+          },
+          {
             "target": "метр",
             "en": "metre",
             "pinyin": "myetr"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u105",
-        "title": "Common words 2601–2625",
-        "subtitle": "The 2601–2625 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "кампания",
             "en": "campaign",
             "pinyin": "kampaniya"
+          },
+          {
+            "target": "стадо",
+            "en": "mob",
+            "pinyin": "stado"
           },
           {
             "target": "преследование",
@@ -14078,9 +14143,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "syergyey"
           },
           {
-            "target": "прерывать",
-            "en": "interrupt",
-            "pinyin": "pryeryvat"
+            "target": "ружьё",
+            "en": "rifle",
+            "pinyin": "ruzhyo"
           },
           {
             "target": "собачка",
@@ -14094,7 +14159,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "польза",
-            "en": "usefulness",
+            "en": "benefit",
             "pinyin": "polza"
           },
           {
@@ -14116,7 +14181,17 @@ export const sections: SectionBlueprint[] = [
             "target": "грабитель",
             "en": "robber",
             "pinyin": "grabityel"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u106",
+        "title": "Common words 2626–2650",
+        "subtitle": "The 2626–2650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "металл",
             "en": "metal",
@@ -14181,17 +14256,7 @@ export const sections: SectionBlueprint[] = [
             "target": "больший",
             "en": "bigger",
             "pinyin": "bolshiy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u106",
-        "title": "Common words 2626–2650",
-        "subtitle": "The 2626–2650 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "перец",
             "en": "pepper",
@@ -14244,14 +14309,24 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "учёный",
-            "en": "academic",
+            "en": "learned",
             "pinyin": "uchyonyy"
           },
           {
             "target": "запретить",
             "en": "forbid",
             "pinyin": "zapryetit"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u107",
+        "title": "Common words 2651–2675",
+        "subtitle": "The 2651–2675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "шикарный",
             "en": "chic",
@@ -14284,7 +14359,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "бродяга",
-            "en": "hobo",
+            "en": "vagabond",
             "pinyin": "brodyaga"
           },
           {
@@ -14303,11 +14378,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "bridzhit"
           },
           {
-            "target": "мертвец",
-            "en": "cadaver",
-            "pinyin": "myertvyets"
-          },
-          {
             "target": "стучать",
             "en": "knock",
             "pinyin": "stuchat"
@@ -14316,17 +14386,12 @@ export const sections: SectionBlueprint[] = [
             "target": "Розали",
             "en": "Rosalie",
             "pinyin": "rozali"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u107",
-        "title": "Common words 2651–2675",
-        "subtitle": "The 2651–2675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
+          },
+          {
+            "target": "пытка",
+            "en": "torture",
+            "pinyin": "pytka"
+          },
           {
             "target": "Даллас",
             "en": "Dallas",
@@ -14386,7 +14451,17 @@ export const sections: SectionBlueprint[] = [
             "target": "семьдесят",
             "en": "seventy",
             "pinyin": "syemdyesyat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u108",
+        "title": "Common words 2676–2700",
+        "subtitle": "The 2676–2700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "фила",
             "en": "phyle",
@@ -14451,17 +14526,7 @@ export const sections: SectionBlueprint[] = [
             "target": "приобрести",
             "en": "obtain",
             "pinyin": "priobryesti"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u108",
-        "title": "Common words 2676–2700",
-        "subtitle": "The 2676–2700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "итальянский",
             "en": "Italian",
@@ -14469,7 +14534,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "забеременеть",
-            "en": "be impregnated",
+            "en": "conceive",
             "pinyin": "zabyeryemyenyet"
           },
           {
@@ -14481,6 +14546,11 @@ export const sections: SectionBlueprint[] = [
             "target": "танго",
             "en": "tango",
             "pinyin": "tango"
+          },
+          {
+            "target": "изменять",
+            "en": "cheat",
+            "pinyin": "izmyenyat"
           },
           {
             "target": "компромисс",
@@ -14508,13 +14578,28 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "tornado"
           },
           {
+            "target": "воспитание",
+            "en": "breeding",
+            "pinyin": "vospitaniye"
+          },
+          {
             "target": "шедевр",
             "en": "masterpiece",
             "pinyin": "shyedyevr"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u109",
+        "title": "Common words 2701–2725",
+        "subtitle": "The 2701–2725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "вольно",
-            "en": "at ease",
+            "en": "freely",
             "pinyin": "volno"
           },
           {
@@ -14539,7 +14624,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "лимонад",
-            "en": "lemonade",
+            "en": "soda",
             "pinyin": "limonad"
           },
           {
@@ -14569,8 +14654,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "воспринимать",
-            "en": "apprehend",
+            "en": "perceive",
             "pinyin": "vosprinimat"
+          },
+          {
+            "target": "привыкать",
+            "en": "get used",
+            "pinyin": "privykat"
           },
           {
             "target": "Павел",
@@ -14586,17 +14676,7 @@ export const sections: SectionBlueprint[] = [
             "target": "очаровательный",
             "en": "charming",
             "pinyin": "ocharovatyelnyy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u109",
-        "title": "Common words 2701–2725",
-        "subtitle": "The 2701–2725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "граница",
             "en": "border",
@@ -14614,7 +14694,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "обманщик",
-            "en": "fraud",
+            "en": "deceiver",
             "pinyin": "obmanshchik"
           },
           {
@@ -14638,15 +14718,20 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "noel"
           },
           {
-            "target": "служанка",
-            "en": "housemaid",
-            "pinyin": "sluzhanka"
-          },
-          {
             "target": "командор",
             "en": "commodore",
             "pinyin": "komandor"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u110",
+        "title": "Common words 2726–2750",
+        "subtitle": "The 2726–2750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "англичанин",
             "en": "Englishman",
@@ -14721,17 +14806,7 @@ export const sections: SectionBlueprint[] = [
             "target": "опытный",
             "en": "experienced",
             "pinyin": "opytnyy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u110",
-        "title": "Common words 2726–2750",
-        "subtitle": "The 2726–2750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "талантливый",
             "en": "talented",
@@ -14768,6 +14843,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nyechasto"
           },
           {
+            "target": "занимать",
+            "en": "borrow",
+            "pinyin": "zanimat"
+          },
+          {
             "target": "шестнадцать",
             "en": "sixteen",
             "pinyin": "shyestnadtsat"
@@ -14776,7 +14856,17 @@ export const sections: SectionBlueprint[] = [
             "target": "утешение",
             "en": "consolation",
             "pinyin": "utyeshyeniye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u111",
+        "title": "Common words 2751–2775",
+        "subtitle": "The 2751–2775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "благотворительный",
             "en": "charitable",
@@ -14813,6 +14903,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pyeryedyelat"
           },
           {
+            "target": "вагон",
+            "en": "carriage",
+            "pinyin": "vagon"
+          },
+          {
             "target": "подлец",
             "en": "villain",
             "pinyin": "podlyets"
@@ -14828,19 +14923,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "poluchiv"
           },
           {
-            "target": "основа",
-            "en": "basis",
-            "pinyin": "osnova"
-          },
-          {
             "target": "стадия",
             "en": "stage",
             "pinyin": "stadiya"
-          },
-          {
-            "target": "подобный",
-            "en": "similar",
-            "pinyin": "podobnyy"
           },
           {
             "target": "интеллект",
@@ -14849,27 +14934,22 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "уха",
-            "en": "fish soup",
+            "en": "ukha",
             "pinyin": "ukha"
+          },
+          {
+            "target": "узел",
+            "en": "knot",
+            "pinyin": "uzyel"
           },
           {
             "target": "замолчать",
             "en": "suppress",
             "pinyin": "zamolchat"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u111",
-        "title": "Common words 2751–2775",
-        "subtitle": "The 2751–2775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "ледяной",
-            "en": "glacial",
+            "en": "icy",
             "pinyin": "lyedyanoy"
           },
           {
@@ -14909,9 +14989,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "волновать",
-            "en": "ruffle",
+            "en": "excite",
             "pinyin": "volnovat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u112",
+        "title": "Common words 2776–2800",
+        "subtitle": "The 2776–2800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "моча",
             "en": "urine",
@@ -14958,18 +15048,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vyerkhniy"
           },
           {
-            "target": "выигрыш",
-            "en": "winning",
-            "pinyin": "vyigrysh"
-          },
-          {
             "target": "сообщник",
             "en": "accomplice",
             "pinyin": "soobshchnik"
           },
           {
             "target": "ошибиться",
-            "en": "be mistaken",
+            "en": "be wrong",
             "pinyin": "oshibitsya"
           },
           {
@@ -14991,17 +15076,7 @@ export const sections: SectionBlueprint[] = [
             "target": "родиться",
             "en": "thrive",
             "pinyin": "roditsya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u112",
-        "title": "Common words 2776–2800",
-        "subtitle": "The 2776–2800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "наступление",
             "en": "offensive",
@@ -15009,7 +15084,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Наташа",
-            "en": "Natalie",
+            "en": "Natasha",
             "pinyin": "natasha"
           },
           {
@@ -15043,11 +15118,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vonyuchiy"
           },
           {
-            "target": "получение",
-            "en": "reception",
-            "pinyin": "poluchyeniye"
-          },
-          {
             "target": "моряк",
             "en": "sailor",
             "pinyin": "moryak"
@@ -15056,7 +15126,17 @@ export const sections: SectionBlueprint[] = [
             "target": "столкновение",
             "en": "collision",
             "pinyin": "stolknovyeniye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u113",
+        "title": "Common words 2801–2825",
+        "subtitle": "The 2801–2825 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "воплощение",
             "en": "implementation",
@@ -15089,12 +15169,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "торговля",
-            "en": "trade",
+            "en": "commerce",
             "pinyin": "torgovlya"
           },
           {
             "target": "умение",
-            "en": "ability",
+            "en": "skill",
             "pinyin": "umyeniye"
           },
           {
@@ -15123,21 +15203,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sloy"
           },
           {
-            "target": "происхождение",
-            "en": "birth",
-            "pinyin": "proiskhozhdyeniye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u113",
-        "title": "Common words 2801–2825",
-        "subtitle": "The 2801–2825 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "✍️",
-        "vocab": [
-          {
             "target": "скальпель",
             "en": "scalpel",
             "pinyin": "skalpyel"
@@ -15154,12 +15219,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "включать",
-            "en": "turn on",
+            "en": "include",
             "pinyin": "vklyuchat"
           },
           {
             "target": "перо",
-            "en": "pen",
+            "en": "feather",
             "pinyin": "pyero"
           },
           {
@@ -15193,15 +15258,20 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "merion"
           },
           {
-            "target": "спокойный",
-            "en": "quiet",
-            "pinyin": "spokoynyy"
-          },
-          {
             "target": "тринадцать",
             "en": "thirteen",
             "pinyin": "trinadtsat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u114",
+        "title": "Common words 2826–2850",
+        "subtitle": "The 2826–2850 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "райдер",
             "en": "rider",
@@ -15239,7 +15309,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "подружиться",
-            "en": "befriend",
+            "en": "make friends",
             "pinyin": "podruzhitsya"
           },
           {
@@ -15253,25 +15323,10 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "stikhotvoryeniye"
           },
           {
-            "target": "разрушать",
-            "en": "destroy",
-            "pinyin": "razrushat"
-          },
-          {
             "target": "ген",
             "en": "gene",
             "pinyin": "gyen"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u114",
-        "title": "Common words 2826–2850",
-        "subtitle": "The 2826–2850 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "исчезновение",
             "en": "disappearance",
@@ -15284,7 +15339,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Николай",
-            "en": "Nicolas",
+            "en": "Nicholas",
             "pinyin": "nikolay"
           },
           {
@@ -15338,24 +15393,24 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "mara"
           },
           {
-            "target": "артист",
-            "en": "artist",
-            "pinyin": "artist"
-          },
-          {
             "target": "участник",
             "en": "participant",
             "pinyin": "uchastnik"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u115",
+        "title": "Common words 2851–2875",
+        "subtitle": "The 2851–2875 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "бонус",
             "en": "bonus",
             "pinyin": "bonus"
-          },
-          {
-            "target": "сбой",
-            "en": "failure",
-            "pinyin": "sboy"
           },
           {
             "target": "яхта",
@@ -15371,11 +15426,6 @@ export const sections: SectionBlueprint[] = [
             "target": "предлог",
             "en": "pretext",
             "pinyin": "pryedlog"
-          },
-          {
-            "target": "страстно",
-            "en": "passionately",
-            "pinyin": "strastno"
           },
           {
             "target": "неудачный",
@@ -15396,21 +15446,6 @@ export const sections: SectionBlueprint[] = [
             "target": "порох",
             "en": "gunpowder",
             "pinyin": "porokh"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u115",
-        "title": "Common words 2851–2875",
-        "subtitle": "The 2851–2875 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🍽️",
-        "vocab": [
-          {
-            "target": "участь",
-            "en": "fortune",
-            "pinyin": "uchast"
           },
           {
             "target": "жрать",
@@ -15438,19 +15473,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "byedro"
           },
           {
-            "target": "инсульт",
-            "en": "stroke",
-            "pinyin": "insult"
-          },
-          {
             "target": "зять",
             "en": "son-in-law",
             "pinyin": "zyat"
-          },
-          {
-            "target": "дополнение",
-            "en": "addition",
-            "pinyin": "dopolnyeniye"
           },
           {
             "target": "ноты",
@@ -15464,7 +15489,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "одобрение",
-            "en": "approbation",
+            "en": "approval",
             "pinyin": "odobryeniye"
           },
           {
@@ -15476,11 +15501,6 @@ export const sections: SectionBlueprint[] = [
             "target": "колокол",
             "en": "bell",
             "pinyin": "kolokol"
-          },
-          {
-            "target": "вообразить",
-            "en": "imagine",
-            "pinyin": "voobrazit"
           },
           {
             "target": "поп",
@@ -15511,7 +15531,17 @@ export const sections: SectionBlueprint[] = [
             "target": "разумный",
             "en": "wise",
             "pinyin": "razumnyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u116",
+        "title": "Common words 2876–2900",
+        "subtitle": "The 2876–2900 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "олень",
             "en": "deer",
@@ -15531,20 +15561,10 @@ export const sections: SectionBlueprint[] = [
             "target": "курьер",
             "en": "courier",
             "pinyin": "kuryer"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u116",
-        "title": "Common words 2876–2900",
-        "subtitle": "The 2876–2900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "унизить",
-            "en": "disgrace",
+            "en": "humiliate",
             "pinyin": "unizit"
           },
           {
@@ -15563,11 +15583,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "podzhog"
           },
           {
-            "target": "комплект",
-            "en": "complement",
-            "pinyin": "komplyekt"
-          },
-          {
             "target": "статуя",
             "en": "statue",
             "pinyin": "statuya"
@@ -15579,7 +15594,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "штуковина",
-            "en": "kajigger",
+            "en": "thingamajig",
             "pinyin": "shtukovina"
           },
           {
@@ -15613,11 +15628,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "lampa"
           },
           {
-            "target": "Мери",
-            "en": "Mary",
-            "pinyin": "myeri"
-          },
-          {
             "target": "уголок",
             "en": "nook",
             "pinyin": "ugolok"
@@ -15631,11 +15641,6 @@ export const sections: SectionBlueprint[] = [
             "target": "толкать",
             "en": "push",
             "pinyin": "tolkat"
-          },
-          {
-            "target": "кинуть",
-            "en": "cast",
-            "pinyin": "kinut"
           },
           {
             "target": "коротко",
@@ -15661,11 +15666,6 @@ export const sections: SectionBlueprint[] = [
             "target": "дюйм",
             "en": "inch",
             "pinyin": "dyuym"
-          },
-          {
-            "target": "наушники",
-            "en": "headphones",
-            "pinyin": "naushniki"
           }
         ]
       },
@@ -15678,6 +15678,11 @@ export const sections: SectionBlueprint[] = [
         "icon": "🧭",
         "vocab": [
           {
+            "target": "наушники",
+            "en": "headphones",
+            "pinyin": "naushniki"
+          },
+          {
             "target": "кабель",
             "en": "cable",
             "pinyin": "kabyel"
@@ -15689,7 +15694,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "шмотки",
-            "en": "belongings",
+            "en": "duds",
             "pinyin": "shmotki"
           },
           {
@@ -15779,7 +15784,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сущий",
-            "en": "existing",
+            "en": "sheer",
             "pinyin": "sushchiy"
           },
           {
@@ -15788,19 +15793,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "shprits"
           },
           {
+            "target": "преподаватель",
+            "en": "lecturer",
+            "pinyin": "pryepodavatyel"
+          },
+          {
             "target": "неожиданный",
             "en": "unexpected",
             "pinyin": "nyeozhidannyy"
-          },
-          {
-            "target": "четырнадцать",
-            "en": "fourteen",
-            "pinyin": "chyetyrnadtsat"
-          },
-          {
-            "target": "разоблачить",
-            "en": "reveal",
-            "pinyin": "razoblachit"
           }
         ]
       },
@@ -15813,14 +15813,19 @@ export const sections: SectionBlueprint[] = [
         "icon": "💬",
         "vocab": [
           {
+            "target": "четырнадцать",
+            "en": "fourteen",
+            "pinyin": "chyetyrnadtsat"
+          },
+          {
+            "target": "разоблачить",
+            "en": "unmask",
+            "pinyin": "razoblachit"
+          },
+          {
             "target": "сударыня",
             "en": "madam",
             "pinyin": "sudarynya"
-          },
-          {
-            "target": "останавливать",
-            "en": "hold down",
-            "pinyin": "ostanavlivat"
           },
           {
             "target": "Ванда",
@@ -15831,6 +15836,11 @@ export const sections: SectionBlueprint[] = [
             "target": "месячные",
             "en": "menstruation",
             "pinyin": "myesyachnyye"
+          },
+          {
+            "target": "продажа",
+            "en": "trade",
+            "pinyin": "prodazha"
           },
           {
             "target": "полка",
@@ -15859,7 +15869,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "проявление",
-            "en": "display",
+            "en": "manifestation",
             "pinyin": "proyavlyeniye"
           },
           {
@@ -15883,11 +15893,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ostorozhnost"
           },
           {
-            "target": "точный",
-            "en": "exact",
-            "pinyin": "tochnyy"
-          },
-          {
             "target": "Белоснежка",
             "en": "Snow White",
             "pinyin": "byelosnyezhka"
@@ -15904,7 +15909,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мастерство",
-            "en": "craftsmanship",
+            "en": "mastery",
             "pinyin": "mastyerstvo"
           },
           {
@@ -15928,14 +15933,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "tyemp"
           },
           {
-            "target": "матча",
-            "en": "matcha",
-            "pinyin": "matcha"
-          },
-          {
-            "target": "нежный",
-            "en": "fond",
-            "pinyin": "nyezhnyy"
+            "target": "современный",
+            "en": "modern",
+            "pinyin": "sovryemyennyy"
           }
         ]
       },
@@ -15947,6 +15947,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#FFC800",
         "icon": "🎓",
         "vocab": [
+          {
+            "target": "матча",
+            "en": "matcha",
+            "pinyin": "matcha"
+          },
+          {
+            "target": "нежный",
+            "en": "fond",
+            "pinyin": "nyezhnyy"
+          },
           {
             "target": "Дмитрий",
             "en": "Demetrius",
@@ -15961,11 +15971,6 @@ export const sections: SectionBlueprint[] = [
             "target": "родина",
             "en": "homeland",
             "pinyin": "rodina"
-          },
-          {
-            "target": "механик",
-            "en": "engineer",
-            "pinyin": "myekhanik"
           },
           {
             "target": "корпорация",
@@ -16018,6 +16023,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zhyelyeza"
           },
           {
+            "target": "шерсть",
+            "en": "wool",
+            "pinyin": "shyerst"
+          },
+          {
             "target": "стремление",
             "en": "aspiration",
             "pinyin": "stryemlyeniye"
@@ -16061,16 +16071,6 @@ export const sections: SectionBlueprint[] = [
             "target": "неприятный",
             "en": "unpleasant",
             "pinyin": "nyepriyatnyy"
-          },
-          {
-            "target": "аванс",
-            "en": "advance",
-            "pinyin": "avans"
-          },
-          {
-            "target": "подключить",
-            "en": "attach",
-            "pinyin": "podklyuchit"
           }
         ]
       },
@@ -16083,6 +16083,16 @@ export const sections: SectionBlueprint[] = [
         "icon": "⭐",
         "vocab": [
           {
+            "target": "аванс",
+            "en": "advance",
+            "pinyin": "avans"
+          },
+          {
+            "target": "подключить",
+            "en": "connect",
+            "pinyin": "podklyuchit"
+          },
+          {
             "target": "фактор",
             "en": "factor",
             "pinyin": "faktor"
@@ -16094,18 +16104,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сплошной",
-            "en": "compact",
+            "en": "solid",
             "pinyin": "sploshnoy"
           },
           {
             "target": "восемнадцать",
             "en": "eighteen",
             "pinyin": "vosyemnadtsat"
-          },
-          {
-            "target": "кружок",
-            "en": "circle",
-            "pinyin": "kruzhok"
           },
           {
             "target": "пират",
@@ -16129,7 +16134,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "пидор",
-            "en": "sod",
+            "en": "fag",
             "pinyin": "pidor"
           },
           {
@@ -16189,7 +16194,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "лабиринт",
-            "en": "maze",
+            "en": "labyrinth",
             "pinyin": "labirint"
           },
           {
@@ -16201,11 +16206,6 @@ export const sections: SectionBlueprint[] = [
             "target": "экономика",
             "en": "economy",
             "pinyin": "ekonomika"
-          },
-          {
-            "target": "возиться",
-            "en": "tinker",
-            "pinyin": "vozitsya"
           }
         ]
       },
@@ -16217,6 +16217,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#58CC02",
         "icon": "📚",
         "vocab": [
+          {
+            "target": "возиться",
+            "en": "tinker",
+            "pinyin": "vozitsya"
+          },
           {
             "target": "кэп",
             "en": "cap",
@@ -16236,6 +16241,11 @@ export const sections: SectionBlueprint[] = [
             "target": "комбинация",
             "en": "combinations",
             "pinyin": "kombinatsiya"
+          },
+          {
+            "target": "предлагать",
+            "en": "propose",
+            "pinyin": "pryedlagat"
           },
           {
             "target": "шуметь",
@@ -16273,13 +16283,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "konfyeryentsiya"
           },
           {
-            "target": "успешный",
-            "en": "successful",
-            "pinyin": "uspyeshnyy"
-          },
-          {
             "target": "пришелец",
-            "en": "arrival",
+            "en": "newcomer",
             "pinyin": "prishyelyets"
           },
           {
@@ -16296,6 +16301,11 @@ export const sections: SectionBlueprint[] = [
             "target": "яблочный",
             "en": "apple",
             "pinyin": "yablochnyy"
+          },
+          {
+            "target": "увеличение",
+            "en": "increase",
+            "pinyin": "uvyelichyeniye"
           },
           {
             "target": "отчим",
@@ -16331,16 +16341,6 @@ export const sections: SectionBlueprint[] = [
             "target": "Владимир",
             "en": "Vladimir",
             "pinyin": "vladimir"
-          },
-          {
-            "target": "сдохнуть",
-            "en": "croak",
-            "pinyin": "sdokhnut"
-          },
-          {
-            "target": "паниковать",
-            "en": "panic",
-            "pinyin": "panikovat"
           }
         ]
       },
@@ -16352,6 +16352,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#1CB0F6",
         "icon": "🗣️",
         "vocab": [
+          {
+            "target": "сдохнуть",
+            "en": "croak",
+            "pinyin": "sdokhnut"
+          },
+          {
+            "target": "паниковать",
+            "en": "panic",
+            "pinyin": "panikovat"
+          },
           {
             "target": "мокрый",
             "en": "wet",
@@ -16376,6 +16386,11 @@ export const sections: SectionBlueprint[] = [
             "target": "готовый",
             "en": "ready",
             "pinyin": "gotovyy"
+          },
+          {
+            "target": "полёт",
+            "en": "flight",
+            "pinyin": "polyot"
           },
           {
             "target": "роскошь",
@@ -16423,11 +16438,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "skyelyet"
           },
           {
-            "target": "папка",
-            "en": "daddy",
-            "pinyin": "papka"
-          },
-          {
             "target": "плавание",
             "en": "swimming",
             "pinyin": "plavaniye"
@@ -16454,7 +16464,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вытаскивать",
-            "en": "drag out",
+            "en": "pull out",
             "pinyin": "vytaskivat"
           },
           {
@@ -16463,19 +16473,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "chuvstvityelnyy"
           },
           {
-            "target": "кошелёк",
-            "en": "purse",
-            "pinyin": "koshyelyok"
-          },
-          {
             "target": "скука",
             "en": "boredom",
             "pinyin": "skuka"
-          },
-          {
-            "target": "смыть",
-            "en": "flush",
-            "pinyin": "smyt"
           }
         ]
       },
@@ -16488,9 +16488,9 @@ export const sections: SectionBlueprint[] = [
         "icon": "✍️",
         "vocab": [
           {
-            "target": "свидетельствовать",
-            "en": "to testify",
-            "pinyin": "svidyetyelstvovat"
+            "target": "смыть",
+            "en": "flush",
+            "pinyin": "smyt"
           },
           {
             "target": "Ольга",
@@ -16563,13 +16563,23 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "frits"
           },
           {
+            "target": "трек",
+            "en": "track",
+            "pinyin": "tryek"
+          },
+          {
+            "target": "фейерверк",
+            "en": "firework",
+            "pinyin": "fyeyyervyerk"
+          },
+          {
             "target": "поистине",
-            "en": "truly",
+            "en": "certes",
             "pinyin": "poistinye"
           },
           {
             "target": "здравый",
-            "en": "conscious",
+            "en": "sensible",
             "pinyin": "zdravyy"
           },
           {
@@ -16589,7 +16599,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "временный",
-            "en": "draft",
+            "en": "temporary",
             "pinyin": "vryemyennyy"
           },
           {
@@ -16601,16 +16611,6 @@ export const sections: SectionBlueprint[] = [
             "target": "вручить",
             "en": "entrust",
             "pinyin": "vruchit"
-          },
-          {
-            "target": "садовник",
-            "en": "gardener",
-            "pinyin": "sadovnik"
-          },
-          {
-            "target": "подушка",
-            "en": "pillow",
-            "pinyin": "podushka"
           }
         ]
       },
@@ -16623,8 +16623,18 @@ export const sections: SectionBlueprint[] = [
         "icon": "🌍",
         "vocab": [
           {
+            "target": "садовник",
+            "en": "gardener",
+            "pinyin": "sadovnik"
+          },
+          {
+            "target": "подушка",
+            "en": "pillow",
+            "pinyin": "podushka"
+          },
+          {
             "target": "почтальон",
-            "en": "letter carrier",
+            "en": "postman",
             "pinyin": "pochtalon"
           },
           {
@@ -16646,6 +16656,11 @@ export const sections: SectionBlueprint[] = [
             "target": "стрижка",
             "en": "haircut",
             "pinyin": "strizhka"
+          },
+          {
+            "target": "кашель",
+            "en": "cough",
+            "pinyin": "kashyel"
           },
           {
             "target": "орешек",
@@ -16731,21 +16746,6 @@ export const sections: SectionBlueprint[] = [
             "target": "совать",
             "en": "slip",
             "pinyin": "sovat"
-          },
-          {
-            "target": "гордо",
-            "en": "proudly",
-            "pinyin": "gordo"
-          },
-          {
-            "target": "девятый",
-            "en": "ninth",
-            "pinyin": "dyevyatyy"
-          },
-          {
-            "target": "наслаждение",
-            "en": "enjoyment",
-            "pinyin": "naslazhdyeniye"
           }
         ]
       },
@@ -16757,6 +16757,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#FF4B4B",
         "icon": "🍽️",
         "vocab": [
+          {
+            "target": "гордо",
+            "en": "proudly",
+            "pinyin": "gordo"
+          },
+          {
+            "target": "девятый",
+            "en": "ninth",
+            "pinyin": "dyevyatyy"
+          },
           {
             "target": "эпидемия",
             "en": "epidemic",
@@ -16781,6 +16791,11 @@ export const sections: SectionBlueprint[] = [
             "target": "Джози",
             "en": "Jozy",
             "pinyin": "dzhozi"
+          },
+          {
+            "target": "жизненный",
+            "en": "vital",
+            "pinyin": "zhiznyennyy"
           },
           {
             "target": "влезть",
@@ -16866,7 +16881,17 @@ export const sections: SectionBlueprint[] = [
             "target": "называемый",
             "en": "called",
             "pinyin": "nazyvayemyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u126",
+        "title": "Common words 3126–3150",
+        "subtitle": "The 3126–3150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "производить",
             "en": "produce",
@@ -16881,17 +16906,7 @@ export const sections: SectionBlueprint[] = [
             "target": "трофей",
             "en": "trophy",
             "pinyin": "trofyey"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u126",
-        "title": "Common words 3126–3150",
-        "subtitle": "The 3126–3150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "Паскаль",
             "en": "Pascal",
@@ -16953,14 +16968,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pyanitsa"
           },
           {
+            "target": "завладеть",
+            "en": "capture",
+            "pinyin": "zavladyet"
+          },
+          {
             "target": "сценарист",
             "en": "screenwriter",
             "pinyin": "stsyenarist"
-          },
-          {
-            "target": "май",
-            "en": "May",
-            "pinyin": "may"
           },
           {
             "target": "Нелли",
@@ -16979,7 +16994,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "выдающийся",
-            "en": "eminent",
+            "en": "outstanding",
             "pinyin": "vydayushchiysya"
           },
           {
@@ -17001,7 +17016,17 @@ export const sections: SectionBlueprint[] = [
             "target": "прототип",
             "en": "prototype",
             "pinyin": "prototip"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u127",
+        "title": "Common words 3151–3175",
+        "subtitle": "The 3151–3175 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "датчик",
             "en": "sensor",
@@ -17016,17 +17041,7 @@ export const sections: SectionBlueprint[] = [
             "target": "клапан",
             "en": "vent",
             "pinyin": "klapan"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u127",
-        "title": "Common words 3151–3175",
-        "subtitle": "The 3151–3175 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "законный",
             "en": "legal",
@@ -17051,6 +17066,11 @@ export const sections: SectionBlueprint[] = [
             "target": "комендантский",
             "en": "commandant's",
             "pinyin": "komyendantskiy"
+          },
+          {
+            "target": "воистину",
+            "en": "truly",
+            "pinyin": "voistinu"
           },
           {
             "target": "реалити-шоу",
@@ -17131,7 +17151,17 @@ export const sections: SectionBlueprint[] = [
             "target": "приветствие",
             "en": "salutation",
             "pinyin": "privyetstviye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u128",
+        "title": "Common words 3176–3200",
+        "subtitle": "The 3176–3200 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "осёл",
             "en": "donkey",
@@ -17151,17 +17181,7 @@ export const sections: SectionBlueprint[] = [
             "target": "ковчег",
             "en": "ark",
             "pinyin": "kovchyeg"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u128",
-        "title": "Common words 3176–3200",
-        "subtitle": "The 3176–3200 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "поправка",
             "en": "amendment",
@@ -17181,11 +17201,6 @@ export const sections: SectionBlueprint[] = [
             "target": "сук",
             "en": "limb",
             "pinyin": "suk"
-          },
-          {
-            "target": "владыка",
-            "en": "overlord",
-            "pinyin": "vladyka"
           },
           {
             "target": "виноград",
@@ -17243,11 +17258,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zhyelatyelno"
           },
           {
-            "target": "утверждение",
-            "en": "approval",
-            "pinyin": "utvyerzhdyeniye"
-          },
-          {
             "target": "Мамин",
             "en": "Mamin",
             "pinyin": "mamin"
@@ -17276,16 +17286,6 @@ export const sections: SectionBlueprint[] = [
             "target": "формальность",
             "en": "formality",
             "pinyin": "formalnost"
-          },
-          {
-            "target": "слияние",
-            "en": "fusion",
-            "pinyin": "sliyaniye"
-          },
-          {
-            "target": "молитва",
-            "en": "prayer",
-            "pinyin": "molitva"
           }
         ]
       },
@@ -17297,6 +17297,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#58CC02",
         "icon": "🎓",
         "vocab": [
+          {
+            "target": "слияние",
+            "en": "fusion",
+            "pinyin": "sliyaniye"
+          },
+          {
+            "target": "молитва",
+            "en": "prayer",
+            "pinyin": "molitva"
+          },
           {
             "target": "развиваться",
             "en": "come uncurled",
@@ -17314,7 +17324,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "хвастаться",
-            "en": "brag",
+            "en": "boast",
             "pinyin": "khvastatsya"
           },
           {
@@ -17336,11 +17346,6 @@ export const sections: SectionBlueprint[] = [
             "target": "разочаровывать",
             "en": "disappoint",
             "pinyin": "razocharovyvat"
-          },
-          {
-            "target": "зачастую",
-            "en": "frequently",
-            "pinyin": "zachastuyu"
           },
           {
             "target": "невинный",
@@ -17383,13 +17388,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kolokolchik"
           },
           {
-            "target": "втягивать",
-            "en": "pull",
-            "pinyin": "vtyagivat"
-          },
-          {
             "target": "попка",
-            "en": "arse",
+            "en": "ass",
             "pinyin": "popka"
           },
           {
@@ -17554,7 +17554,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Марианна",
-            "en": "Marianna",
+            "en": "Marianne",
             "pinyin": "marianna"
           }
         ]
@@ -17618,6 +17618,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "instruktor"
           },
           {
+            "target": "учитывать",
+            "en": "take stock",
+            "pinyin": "uchityvat"
+          },
+          {
             "target": "вылет",
             "en": "overhang",
             "pinyin": "vylyet"
@@ -17626,6 +17631,11 @@ export const sections: SectionBlueprint[] = [
             "target": "житель",
             "en": "inhabitant",
             "pinyin": "zhityel"
+          },
+          {
+            "target": "гардероб",
+            "en": "wardrobe",
+            "pinyin": "gardyerob"
           },
           {
             "target": "аватар",
@@ -17649,18 +17659,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "последовательность",
-            "en": "succession",
+            "en": "sequence",
             "pinyin": "poslyedovatyelnost"
           },
           {
             "target": "занавес",
             "en": "curtain",
             "pinyin": "zanavyes"
-          },
-          {
-            "target": "сундук",
-            "en": "chest",
-            "pinyin": "sunduk"
           },
           {
             "target": "преосвященство",
@@ -17673,24 +17678,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "spyetsialnost"
           },
           {
+            "target": "жеребец",
+            "en": "stallion",
+            "pinyin": "zhyeryebyets"
+          },
+          {
             "target": "комментарий",
             "en": "comment",
             "pinyin": "kommyentariy"
           },
           {
             "target": "подсказка",
-            "en": "clue",
+            "en": "hint",
             "pinyin": "podskazka"
-          },
-          {
-            "target": "пробка",
-            "en": "plug",
-            "pinyin": "probka"
-          },
-          {
-            "target": "выдох",
-            "en": "expiration",
-            "pinyin": "vydokh"
           }
         ]
       },
@@ -17703,14 +17703,19 @@ export const sections: SectionBlueprint[] = [
         "icon": "🗣️",
         "vocab": [
           {
-            "target": "влечение",
-            "en": "inclination",
-            "pinyin": "vlyechyeniye"
+            "target": "пробка",
+            "en": "plug",
+            "pinyin": "probka"
           },
           {
-            "target": "войско",
-            "en": "troop",
-            "pinyin": "voysko"
+            "target": "выдох",
+            "en": "expiration",
+            "pinyin": "vydokh"
+          },
+          {
+            "target": "влечение",
+            "en": "bent",
+            "pinyin": "vlyechyeniye"
           },
           {
             "target": "хищник",
@@ -17726,6 +17731,11 @@ export const sections: SectionBlueprint[] = [
             "target": "демонстрация",
             "en": "demonstration",
             "pinyin": "dyemonstratsiya"
+          },
+          {
+            "target": "празднование",
+            "en": "celebration",
+            "pinyin": "prazdnovaniye"
           },
           {
             "target": "паста",
@@ -17754,7 +17764,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "телик",
-            "en": "TV",
+            "en": "telly",
             "pinyin": "tyelik"
           },
           {
@@ -17769,7 +17779,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "мера",
-            "en": "degree",
+            "en": "measure",
             "pinyin": "myera"
           },
           {
@@ -17798,9 +17808,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "privyazannost"
           },
           {
-            "target": "поджечь",
-            "en": "conflagrate",
-            "pinyin": "podzhyech"
+            "target": "жилище",
+            "en": "dwelling",
+            "pinyin": "zhilishchye"
           },
           {
             "target": "расист",
@@ -17814,18 +17824,8 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "маг",
-            "en": "mage",
+            "en": "sorcerer",
             "pinyin": "mag"
-          },
-          {
-            "target": "героиня",
-            "en": "heroine",
-            "pinyin": "gyeroinya"
-          },
-          {
-            "target": "мяу",
-            "en": "meow",
-            "pinyin": "myau"
           }
         ]
       },
@@ -17837,6 +17837,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#FF4B4B",
         "icon": "✍️",
         "vocab": [
+          {
+            "target": "героиня",
+            "en": "heroine",
+            "pinyin": "gyeroinya"
+          },
+          {
+            "target": "мяу",
+            "en": "meow",
+            "pinyin": "myau"
+          },
           {
             "target": "гоняться",
             "en": "chase",
@@ -17889,23 +17899,23 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "перестрелка",
-            "en": "firefight",
+            "en": "shootout",
             "pinyin": "pyeryestryelka"
           },
           {
-            "target": "фанатка",
-            "en": "fangirl",
-            "pinyin": "fanatka"
-          },
-          {
             "target": "деревенщина",
-            "en": "bumpkin",
+            "en": "hick",
             "pinyin": "dyeryevyenshchina"
           },
           {
             "target": "пожилой",
             "en": "elderly",
             "pinyin": "pozhiloy"
+          },
+          {
+            "target": "выплатить",
+            "en": "pay off",
+            "pinyin": "vyplatit"
           },
           {
             "target": "стандартный",
@@ -17939,7 +17949,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "возобновить",
-            "en": "recommence",
+            "en": "renew",
             "pinyin": "vozobnovit"
           },
           {
@@ -17951,16 +17961,6 @@ export const sections: SectionBlueprint[] = [
             "target": "брачный",
             "en": "conjugal",
             "pinyin": "brachnyy"
-          },
-          {
-            "target": "кружка",
-            "en": "mug",
-            "pinyin": "kruzhka"
-          },
-          {
-            "target": "гарантия",
-            "en": "guarantee",
-            "pinyin": "garantiya"
           }
         ]
       },
@@ -17972,6 +17972,16 @@ export const sections: SectionBlueprint[] = [
         "color": "#2B70C9",
         "icon": "🌍",
         "vocab": [
+          {
+            "target": "кружка",
+            "en": "mug",
+            "pinyin": "kruzhka"
+          },
+          {
+            "target": "гарантия",
+            "en": "warranty",
+            "pinyin": "garantiya"
+          },
           {
             "target": "настоятельно",
             "en": "insistently",
@@ -18024,13 +18034,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "спортсмен",
-            "en": "sportsman",
+            "en": "athlete",
             "pinyin": "sportsmyen"
           },
           {
-            "target": "надоедать",
-            "en": "bore",
-            "pinyin": "nadoyedat"
+            "target": "Москва",
+            "en": "Moscow",
+            "pinyin": "moskva"
           },
           {
             "target": "вылезти",
@@ -18051,11 +18061,6 @@ export const sections: SectionBlueprint[] = [
             "target": "случайный",
             "en": "random",
             "pinyin": "sluchaynyy"
-          },
-          {
-            "target": "винтовка",
-            "en": "rifle",
-            "pinyin": "vintovka"
           },
           {
             "target": "буррито",
@@ -18091,11 +18096,6 @@ export const sections: SectionBlueprint[] = [
             "target": "аппетитно",
             "en": "appetizingly",
             "pinyin": "appyetitno"
-          },
-          {
-            "target": "угощение",
-            "en": "treat",
-            "pinyin": "ugoshchyeniye"
           }
         ]
       },
@@ -18107,6 +18107,11 @@ export const sections: SectionBlueprint[] = [
         "color": "#FFC800",
         "icon": "🍽️",
         "vocab": [
+          {
+            "target": "угощение",
+            "en": "treat",
+            "pinyin": "ugoshchyeniye"
+          },
           {
             "target": "расплата",
             "en": "atonement",
@@ -18183,6 +18188,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nablyudatyel"
           },
           {
+            "target": "бабло",
+            "en": "dough",
+            "pinyin": "bablo"
+          },
+          {
             "target": "локоть",
             "en": "elbow",
             "pinyin": "lokot"
@@ -18221,16 +18231,6 @@ export const sections: SectionBlueprint[] = [
             "target": "кливер",
             "en": "cleaver",
             "pinyin": "klivyer"
-          },
-          {
-            "target": "безработный",
-            "en": "unemployed",
-            "pinyin": "byezrabotnyy"
-          },
-          {
-            "target": "видимость",
-            "en": "visibility",
-            "pinyin": "vidimost"
           }
         ]
       },
@@ -18243,8 +18243,23 @@ export const sections: SectionBlueprint[] = [
         "icon": "🏙️",
         "vocab": [
           {
+            "target": "безработный",
+            "en": "unemployed",
+            "pinyin": "byezrabotnyy"
+          },
+          {
+            "target": "видимость",
+            "en": "visibility",
+            "pinyin": "vidimost"
+          },
+          {
+            "target": "монитор",
+            "en": "monitor",
+            "pinyin": "monitor"
+          },
+          {
             "target": "издание",
-            "en": "issue",
+            "en": "edition",
             "pinyin": "izdaniye"
           },
           {
@@ -18256,6 +18271,11 @@ export const sections: SectionBlueprint[] = [
             "target": "расставание",
             "en": "parting",
             "pinyin": "rasstavaniye"
+          },
+          {
+            "target": "порядочный",
+            "en": "fair",
+            "pinyin": "poryadochnyy"
           },
           {
             "target": "симптом",
@@ -18273,8 +18293,18 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "baronyessa"
           },
           {
+            "target": "мышление",
+            "en": "thinking",
+            "pinyin": "myshlyeniye"
+          },
+          {
+            "target": "пристально",
+            "en": "hard",
+            "pinyin": "pristalno"
+          },
+          {
             "target": "жвачка",
-            "en": "gum",
+            "en": "cud",
             "pinyin": "zhvachka"
           },
           {
@@ -18324,7 +18354,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "залив",
-            "en": "gulf",
+            "en": "bay",
             "pinyin": "zaliv"
           },
           {
@@ -18336,12 +18366,17 @@ export const sections: SectionBlueprint[] = [
             "target": "искушение",
             "en": "temptation",
             "pinyin": "iskushyeniye"
-          },
-          {
-            "target": "прикосновение",
-            "en": "contact",
-            "pinyin": "prikosnovyeniye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u137",
+        "title": "Common words 3401–3425",
+        "subtitle": "The 3401–3425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "зажигалка",
             "en": "lighter",
@@ -18366,20 +18401,10 @@ export const sections: SectionBlueprint[] = [
             "target": "эмоциональный",
             "en": "emotional",
             "pinyin": "emotsionalnyy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u137",
-        "title": "Common words 3401–3425",
-        "subtitle": "The 3401–3425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "монтаж",
-            "en": "assembling",
+            "en": "assembly",
             "pinyin": "montazh"
           },
           {
@@ -18399,7 +18424,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "жесть",
-            "en": "tin",
+            "en": "sheet metal",
             "pinyin": "zhyest"
           },
           {
@@ -18416,11 +18441,6 @@ export const sections: SectionBlueprint[] = [
             "target": "доброта",
             "en": "goodness",
             "pinyin": "dobrota"
-          },
-          {
-            "target": "аудитория",
-            "en": "auditorium",
-            "pinyin": "auditoriya"
           },
           {
             "target": "римский",
@@ -18478,15 +18498,20 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "donor"
           },
           {
-            "target": "тик",
-            "en": "tick",
-            "pinyin": "tik"
-          },
-          {
             "target": "опера",
             "en": "opera",
             "pinyin": "opyera"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u138",
+        "title": "Common words 3426–3450",
+        "subtitle": "The 3426–3450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "пожалеть",
             "en": "take pity",
@@ -18501,17 +18526,7 @@ export const sections: SectionBlueprint[] = [
             "target": "жук",
             "en": "crook",
             "pinyin": "zhuk"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u138",
-        "title": "Common words 3426–3450",
-        "subtitle": "The 3426–3450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "изолировать",
             "en": "isolate",
@@ -18621,21 +18636,6 @@ export const sections: SectionBlueprint[] = [
             "target": "хоронить",
             "en": "inter",
             "pinyin": "khoronit"
-          },
-          {
-            "target": "жёстко",
-            "en": "stiffly",
-            "pinyin": "zhyostko"
-          },
-          {
-            "target": "обезболивающее",
-            "en": "analgesic",
-            "pinyin": "obyezbolivayushchyeye"
-          },
-          {
-            "target": "экскурсия",
-            "en": "excursion",
-            "pinyin": "ekskursiya"
           }
         ]
       },
@@ -18648,6 +18648,21 @@ export const sections: SectionBlueprint[] = [
         "icon": "🎓",
         "vocab": [
           {
+            "target": "жёстко",
+            "en": "stiffly",
+            "pinyin": "zhyostko"
+          },
+          {
+            "target": "обезболивающее",
+            "en": "painkiller",
+            "pinyin": "obyezbolivayushchyeye"
+          },
+          {
+            "target": "экскурсия",
+            "en": "excursion",
+            "pinyin": "ekskursiya"
+          },
+          {
             "target": "обязательство",
             "en": "obligation",
             "pinyin": "obyazatyelstvo"
@@ -18659,7 +18674,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "щедрость",
-            "en": "largesse",
+            "en": "generosity",
             "pinyin": "shchyedrost"
           },
           {
@@ -18728,11 +18743,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "gordyy"
           },
           {
-            "target": "увольнять",
-            "en": "dismiss",
-            "pinyin": "uvolnyat"
-          },
-          {
             "target": "выгода",
             "en": "advantage",
             "pinyin": "vygoda"
@@ -18754,23 +18764,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "утонуть",
-            "en": "go down",
+            "en": "sink",
             "pinyin": "utonut"
           },
           {
             "target": "Талия",
             "en": "waist",
             "pinyin": "taliya"
-          },
-          {
-            "target": "глянуть",
-            "en": "glance",
-            "pinyin": "glyanut"
-          },
-          {
-            "target": "Бриттани",
-            "en": "Brittany",
-            "pinyin": "brittani"
           }
         ]
       },
@@ -18783,6 +18783,21 @@ export const sections: SectionBlueprint[] = [
         "icon": "⭐",
         "vocab": [
           {
+            "target": "драгоценный",
+            "en": "precious",
+            "pinyin": "dragotsyennyy"
+          },
+          {
+            "target": "глянуть",
+            "en": "glance",
+            "pinyin": "glyanut"
+          },
+          {
+            "target": "Бриттани",
+            "en": "Brittany",
+            "pinyin": "brittani"
+          },
+          {
             "target": "западный",
             "en": "western",
             "pinyin": "zapadnyy"
@@ -18794,7 +18809,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "оглянуться",
-            "en": "glance back",
+            "en": "look back",
             "pinyin": "oglyanutsya"
           },
           {
@@ -18891,21 +18906,6 @@ export const sections: SectionBlueprint[] = [
             "target": "ку-ку",
             "en": "cuckoo",
             "pinyin": "ku-ku"
-          },
-          {
-            "target": "Теодор",
-            "en": "Teddy",
-            "pinyin": "tyeodor"
-          },
-          {
-            "target": "поговорка",
-            "en": "proverb",
-            "pinyin": "pogovorka"
-          },
-          {
-            "target": "парашют",
-            "en": "parachute",
-            "pinyin": "parashyut"
           }
         ]
       },
@@ -18917,6 +18917,21 @@ export const sections: SectionBlueprint[] = [
         "color": "#FF4B4B",
         "icon": "📚",
         "vocab": [
+          {
+            "target": "Теодор",
+            "en": "Theodore",
+            "pinyin": "tyeodor"
+          },
+          {
+            "target": "поговорка",
+            "en": "saying",
+            "pinyin": "pogovorka"
+          },
+          {
+            "target": "парашют",
+            "en": "parachute",
+            "pinyin": "parashyut"
+          },
           {
             "target": "пожать",
             "en": "reap",
@@ -18948,14 +18963,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "arab"
           },
           {
-            "target": "сообща",
-            "en": "jointly",
-            "pinyin": "soobshcha"
+            "target": "осколок",
+            "en": "shard",
+            "pinyin": "oskolok"
           },
           {
             "target": "Сэди",
             "en": "Sadie",
             "pinyin": "sedi"
+          },
+          {
+            "target": "петух",
+            "en": "cock",
+            "pinyin": "pyetukh"
           },
           {
             "target": "узы",
@@ -19021,26 +19041,6 @@ export const sections: SectionBlueprint[] = [
             "target": "спрос",
             "en": "asking",
             "pinyin": "spros"
-          },
-          {
-            "target": "экстрасенс",
-            "en": "extrasensory individual",
-            "pinyin": "ekstrasyens"
-          },
-          {
-            "target": "долина",
-            "en": "vale",
-            "pinyin": "dolina"
-          },
-          {
-            "target": "белки",
-            "en": "proteins",
-            "pinyin": "byelki"
-          },
-          {
-            "target": "возражение",
-            "en": "objection",
-            "pinyin": "vozrazhyeniye"
           }
         ]
       },
@@ -19053,8 +19053,28 @@ export const sections: SectionBlueprint[] = [
         "icon": "🗣️",
         "vocab": [
           {
+            "target": "экстрасенс",
+            "en": "extrasensory individual",
+            "pinyin": "ekstrasyens"
+          },
+          {
+            "target": "долина",
+            "en": "valley",
+            "pinyin": "dolina"
+          },
+          {
+            "target": "белки",
+            "en": "proteins",
+            "pinyin": "byelki"
+          },
+          {
+            "target": "возражение",
+            "en": "objection",
+            "pinyin": "vozrazhyeniye"
+          },
+          {
             "target": "американка",
-            "en": "pool",
+            "en": "snooker",
             "pinyin": "amyerikanka"
           },
           {
@@ -19091,6 +19111,11 @@ export const sections: SectionBlueprint[] = [
             "target": "исповедь",
             "en": "confession",
             "pinyin": "ispovyed"
+          },
+          {
+            "target": "неподходящий",
+            "en": "unsuitable",
+            "pinyin": "nyepodkhodyashchiy"
           },
           {
             "target": "крах",
@@ -19143,10 +19168,25 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "indyeyets"
           },
           {
+            "target": "торговаться",
+            "en": "haggle",
+            "pinyin": "torgovatsya"
+          },
+          {
             "target": "принятие",
             "en": "acceptance",
             "pinyin": "prinyatiye"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u143",
+        "title": "Common words 3551–3575",
+        "subtitle": "The 3551–3575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "Ирина",
             "en": "Irene",
@@ -19163,6 +19203,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "konsultatsiya"
           },
           {
+            "target": "вдалеке",
+            "en": "afar",
+            "pinyin": "vdalyekye"
+          },
+          {
             "target": "коронер",
             "en": "coroner",
             "pinyin": "koronyer"
@@ -19176,17 +19221,7 @@ export const sections: SectionBlueprint[] = [
             "target": "маникюр",
             "en": "manicure",
             "pinyin": "manikyur"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u143",
-        "title": "Common words 3551–3575",
-        "subtitle": "The 3551–3575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "тройной",
             "en": "triple",
@@ -19239,7 +19274,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "плесень",
-            "en": "mould",
+            "en": "mold",
             "pinyin": "plyesyen"
           },
           {
@@ -19253,9 +19288,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "blansh"
           },
           {
+            "target": "помеха",
+            "en": "interference",
+            "pinyin": "pomyekha"
+          },
+          {
             "target": "измерение",
             "en": "dimension",
             "pinyin": "izmyeryeniye"
+          },
+          {
+            "target": "радостно",
+            "en": "joyfully",
+            "pinyin": "radostno"
           },
           {
             "target": "цыган",
@@ -19266,7 +19311,17 @@ export const sections: SectionBlueprint[] = [
             "target": "кольт",
             "en": "Colt",
             "pinyin": "kolt"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u144",
+        "title": "Common words 3576–3600",
+        "subtitle": "The 3576–3600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "ленивый",
             "en": "lazy",
@@ -19293,11 +19348,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pryess-konfyeryentsiya"
           },
           {
-            "target": "намёк",
-            "en": "hint",
-            "pinyin": "namyok"
-          },
-          {
             "target": "кола",
             "en": "cola",
             "pinyin": "kola"
@@ -19311,17 +19361,7 @@ export const sections: SectionBlueprint[] = [
             "target": "генетически",
             "en": "genetically",
             "pinyin": "gyenyetichyeski"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u144",
-        "title": "Common words 3576–3600",
-        "subtitle": "The 3576–3600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "физика",
             "en": "physics",
@@ -19373,11 +19413,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "altyernativa"
           },
           {
-            "target": "втайне",
-            "en": "in secret",
-            "pinyin": "vtaynye"
-          },
-          {
             "target": "развязать",
             "en": "unleash",
             "pinyin": "razvyazat"
@@ -19411,7 +19446,17 @@ export const sections: SectionBlueprint[] = [
             "target": "скидка",
             "en": "dropping",
             "pinyin": "skidka"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u145",
+        "title": "Common words 3601–3625",
+        "subtitle": "The 3601–3625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "учебник",
             "en": "textbook",
@@ -19446,17 +19491,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Юпитер",
             "en": "Jupiter",
             "pinyin": "yupityer"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u145",
-        "title": "Common words 3601–3625",
-        "subtitle": "The 3601–3625 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "страдание",
             "en": "suffering",
@@ -19483,6 +19518,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zabastovka"
           },
           {
+            "target": "особенность",
+            "en": "feature",
+            "pinyin": "osobyennost"
+          },
+          {
             "target": "диета",
             "en": "diet",
             "pinyin": "diyeta"
@@ -19494,7 +19534,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "уток",
-            "en": "abb",
+            "en": "weft",
             "pinyin": "utok"
           },
           {
@@ -19541,7 +19581,17 @@ export const sections: SectionBlueprint[] = [
             "target": "трона",
             "en": "trona",
             "pinyin": "trona"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u146",
+        "title": "Common words 3626–3650",
+        "subtitle": "The 3626–3650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "абсолютный",
             "en": "absolute",
@@ -19553,14 +19603,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zhaloba"
           },
           {
+            "target": "бешенство",
+            "en": "rabies",
+            "pinyin": "byeshyenstvo"
+          },
+          {
             "target": "шить",
             "en": "sew",
             "pinyin": "shit"
-          },
-          {
-            "target": "бешеный",
-            "en": "mad",
-            "pinyin": "byeshyenyy"
           },
           {
             "target": "опровергнуть",
@@ -19581,17 +19631,7 @@ export const sections: SectionBlueprint[] = [
             "target": "передозировка",
             "en": "overdose",
             "pinyin": "pyeryedozirovka"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u146",
-        "title": "Common words 3626–3650",
-        "subtitle": "The 3626–3650 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "Гаити",
             "en": "Haiti",
@@ -19618,11 +19658,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "soyuznik"
           },
           {
-            "target": "колдун",
-            "en": "warlock",
-            "pinyin": "koldun"
-          },
-          {
             "target": "лечиться",
             "en": "receive treatment",
             "pinyin": "lyechitsya"
@@ -19633,9 +19668,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "porshye"
           },
           {
+            "target": "скользкий",
+            "en": "slippery",
+            "pinyin": "skolzkiy"
+          },
+          {
             "target": "развлекать",
             "en": "amuse",
             "pinyin": "razvlyekat"
+          },
+          {
+            "target": "Мадрид",
+            "en": "Madrid",
+            "pinyin": "madrid"
           },
           {
             "target": "периодически",
@@ -19646,6 +19691,11 @@ export const sections: SectionBlueprint[] = [
             "target": "дружеский",
             "en": "friendly",
             "pinyin": "druzhyeskiy"
+          },
+          {
+            "target": "установка",
+            "en": "policy",
+            "pinyin": "ustanovka"
           },
           {
             "target": "широкий",
@@ -19666,7 +19716,17 @@ export const sections: SectionBlueprint[] = [
             "target": "цивилизация",
             "en": "civilization",
             "pinyin": "tsivilizatsiya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u147",
+        "title": "Common words 3651–3675",
+        "subtitle": "The 3651–3675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "протянуть",
             "en": "stretch out",
@@ -19713,23 +19773,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sova"
           },
           {
-            "target": "отделить",
-            "en": "detach",
-            "pinyin": "otdyelit"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u147",
-        "title": "Common words 3651–3675",
-        "subtitle": "The 3651–3675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
-          {
             "target": "связанный",
-            "en": "associated",
+            "en": "bound",
             "pinyin": "svyazannyy"
           },
           {
@@ -19799,19 +19844,24 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "фокусник",
-            "en": "magician",
+            "en": "trickster",
             "pinyin": "fokusnik"
           },
           {
             "target": "винчестер",
             "en": "Winchester",
             "pinyin": "vinchyestyer"
-          },
-          {
-            "target": "унижать",
-            "en": "humiliate",
-            "pinyin": "unizhat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u148",
+        "title": "Common words 3676–3700",
+        "subtitle": "The 3676–3700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "гостиная",
             "en": "living room",
@@ -19851,17 +19901,7 @@ export const sections: SectionBlueprint[] = [
             "target": "монета",
             "en": "coin",
             "pinyin": "monyeta"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u148",
-        "title": "Common words 3676–3700",
-        "subtitle": "The 3676–3700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "ракель",
             "en": "squeegee blade",
@@ -19913,6 +19953,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vypusknik"
           },
           {
+            "target": "загвоздка",
+            "en": "difficulty",
+            "pinyin": "zagvozdka"
+          },
+          {
             "target": "байк",
             "en": "bike",
             "pinyin": "bayk"
@@ -19933,25 +19978,25 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "macho"
           },
           {
-            "target": "оценивать",
-            "en": "estimate",
-            "pinyin": "otsyenivat"
-          },
-          {
             "target": "замедлить",
             "en": "slow down",
             "pinyin": "zamyedlit"
           },
           {
-            "target": "смешивать",
-            "en": "blend",
-            "pinyin": "smyeshivat"
-          },
-          {
             "target": "отзыв",
             "en": "recall",
             "pinyin": "otzyv"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u149",
+        "title": "Common words 3701–3725",
+        "subtitle": "The 3701–3725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "литра",
             "en": "litra",
@@ -19974,7 +20019,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "рвота",
-            "en": "vomiting",
+            "en": "vomit",
             "pinyin": "rvota"
           },
           {
@@ -19986,31 +20031,11 @@ export const sections: SectionBlueprint[] = [
             "target": "трибунал",
             "en": "tribunal",
             "pinyin": "tribunal"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u149",
-        "title": "Common words 3701–3725",
-        "subtitle": "The 3701–3725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
-          {
-            "target": "подземелье",
-            "en": "dungeon",
-            "pinyin": "podzyemyelye"
           },
           {
             "target": "вольт",
             "en": "volt",
             "pinyin": "volt"
-          },
-          {
-            "target": "мрачный",
-            "en": "bleak",
-            "pinyin": "mrachnyy"
           },
           {
             "target": "удобный",
@@ -20021,11 +20046,6 @@ export const sections: SectionBlueprint[] = [
             "target": "криста",
             "en": "crista",
             "pinyin": "krista"
-          },
-          {
-            "target": "хак",
-            "en": "hack",
-            "pinyin": "khak"
           },
           {
             "target": "Испания",
@@ -20043,9 +20063,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "toshnota"
           },
           {
-            "target": "молочный",
-            "en": "milk",
-            "pinyin": "molochnyy"
+            "target": "пул",
+            "en": "pool",
+            "pinyin": "pul"
           },
           {
             "target": "ястреб",
@@ -20088,9 +20108,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "napokaz"
           },
           {
-            "target": "мёд",
-            "en": "mead",
-            "pinyin": "myod"
+            "target": "прибытие",
+            "en": "arrival",
+            "pinyin": "pribytiye"
           },
           {
             "target": "жёсткий",
@@ -20101,26 +20121,6 @@ export const sections: SectionBlueprint[] = [
             "target": "алхимик",
             "en": "alchemist",
             "pinyin": "alkhimik"
-          },
-          {
-            "target": "радиация",
-            "en": "radiation",
-            "pinyin": "radiatsiya"
-          },
-          {
-            "target": "привилегия",
-            "en": "charter",
-            "pinyin": "privilyegiya"
-          },
-          {
-            "target": "излишне",
-            "en": "excessively",
-            "pinyin": "izlishnye"
-          },
-          {
-            "target": "чистилище",
-            "en": "purgatory",
-            "pinyin": "chistilishchye"
           }
         ]
       },
@@ -20132,6 +20132,36 @@ export const sections: SectionBlueprint[] = [
         "color": "#2B70C9",
         "icon": "⭐",
         "vocab": [
+          {
+            "target": "радиация",
+            "en": "radiation",
+            "pinyin": "radiatsiya"
+          },
+          {
+            "target": "привилегия",
+            "en": "privilege",
+            "pinyin": "privilyegiya"
+          },
+          {
+            "target": "подобие",
+            "en": "similarity",
+            "pinyin": "podobiye"
+          },
+          {
+            "target": "впоследствии",
+            "en": "afterwards",
+            "pinyin": "vposlyedstvii"
+          },
+          {
+            "target": "излишне",
+            "en": "overly",
+            "pinyin": "izlishnye"
+          },
+          {
+            "target": "чистилище",
+            "en": "purgatory",
+            "pinyin": "chistilishchye"
+          },
           {
             "target": "модуль",
             "en": "module",
@@ -20178,6 +20208,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ryegbi"
           },
           {
+            "target": "предохранитель",
+            "en": "safety",
+            "pinyin": "pryedokhranityel"
+          },
+          {
             "target": "капот",
             "en": "bonnet",
             "pinyin": "kapot"
@@ -20186,6 +20221,11 @@ export const sections: SectionBlueprint[] = [
             "target": "закрытый",
             "en": "private",
             "pinyin": "zakrytyy"
+          },
+          {
+            "target": "вакцина",
+            "en": "vaccine",
+            "pinyin": "vaktsina"
           },
           {
             "target": "радиус",
@@ -20216,7 +20256,17 @@ export const sections: SectionBlueprint[] = [
             "target": "Конго",
             "en": "Congo",
             "pinyin": "kongo"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u151",
+        "title": "Common words 3751–3775",
+        "subtitle": "The 3751–3775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "эскорт",
             "en": "escort",
@@ -20238,6 +20288,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "poza"
           },
           {
+            "target": "парикмахер",
+            "en": "barber",
+            "pinyin": "parikmakhyer"
+          },
+          {
             "target": "дрон",
             "en": "drone",
             "pinyin": "dron"
@@ -20256,26 +20311,6 @@ export const sections: SectionBlueprint[] = [
             "target": "хлопок",
             "en": "cotton",
             "pinyin": "khlopok"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u151",
-        "title": "Common words 3751–3775",
-        "subtitle": "The 3751–3775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "неприкосновенность",
-            "en": "inviolability",
-            "pinyin": "nyeprikosnovyennost"
-          },
-          {
-            "target": "человечность",
-            "en": "humaneness",
-            "pinyin": "chyelovyechnost"
           },
           {
             "target": "вредить",
@@ -20289,12 +20324,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "обогнать",
-            "en": "surpass",
+            "en": "overtake",
             "pinyin": "obognat"
           },
           {
             "target": "содействие",
-            "en": "aid",
+            "en": "assistance",
             "pinyin": "sodyeystviye"
           },
           {
@@ -20304,18 +20339,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "конвой",
-            "en": "autocade",
+            "en": "convoy",
             "pinyin": "konvoy"
           },
           {
             "target": "винил",
             "en": "vinyl",
             "pinyin": "vinil"
-          },
-          {
-            "target": "вводить",
-            "en": "introduce",
-            "pinyin": "vvodit"
           },
           {
             "target": "таксист",
@@ -20358,6 +20388,21 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zolushka"
           },
           {
+            "target": "барабан",
+            "en": "drum",
+            "pinyin": "baraban"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u152",
+        "title": "Common words 3776–3800",
+        "subtitle": "The 3776–3800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
+          {
             "target": "почка",
             "en": "bud",
             "pinyin": "pochka"
@@ -20389,19 +20434,9 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "изредка",
-            "en": "seldom",
+            "en": "occasionally",
             "pinyin": "izryedka"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u152",
-        "title": "Common words 3776–3800",
-        "subtitle": "The 3776–3800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "леденец",
             "en": "lollipop",
@@ -20434,7 +20469,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "помолвка",
-            "en": "betrothal",
+            "en": "engagement",
             "pinyin": "pomolvka"
           },
           {
@@ -20456,6 +20491,11 @@ export const sections: SectionBlueprint[] = [
             "target": "операционная",
             "en": "operating room",
             "pinyin": "opyeratsionnaya"
+          },
+          {
+            "target": "аренда",
+            "en": "lease",
+            "pinyin": "aryenda"
           },
           {
             "target": "подавить",
@@ -20483,9 +20523,29 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "otritsatyelno"
           },
           {
+            "target": "вал",
+            "en": "roller",
+            "pinyin": "val"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u153",
+        "title": "Common words 3801–3825",
+        "subtitle": "The 3801–3825 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "✍️",
+        "vocab": [
+          {
             "target": "мощи",
             "en": "relics",
             "pinyin": "moshchi"
+          },
+          {
+            "target": "попугай",
+            "en": "parrot",
+            "pinyin": "popugay"
           },
           {
             "target": "лазер",
@@ -20494,7 +20554,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "итого",
-            "en": "altogether",
+            "en": "total",
             "pinyin": "itogo"
           },
           {
@@ -20509,7 +20569,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "оттенок",
-            "en": "hue",
+            "en": "shade",
             "pinyin": "ottyenok"
           },
           {
@@ -20526,17 +20586,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Моряков",
             "en": "Moryakov",
             "pinyin": "moryakov"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u153",
-        "title": "Common words 3801–3825",
-        "subtitle": "The 3801–3825 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "фойе",
             "en": "foyer",
@@ -20546,11 +20596,6 @@ export const sections: SectionBlueprint[] = [
             "target": "порция",
             "en": "portion",
             "pinyin": "portsiya"
-          },
-          {
-            "target": "осудить",
-            "en": "condemn",
-            "pinyin": "osudit"
           },
           {
             "target": "нерв",
@@ -20573,11 +20618,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "filye"
           },
           {
-            "target": "молить",
-            "en": "entreat",
-            "pinyin": "molit"
-          },
-          {
             "target": "документальный",
             "en": "documentary",
             "pinyin": "dokumyentalnyy"
@@ -20594,7 +20634,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "рукав",
-            "en": "branch",
+            "en": "arm",
             "pinyin": "rukav"
           },
           {
@@ -20621,7 +20661,17 @@ export const sections: SectionBlueprint[] = [
             "target": "Будда",
             "en": "Buddha",
             "pinyin": "budda"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u154",
+        "title": "Common words 3826–3850",
+        "subtitle": "The 3826–3850 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "персона",
             "en": "person",
@@ -20661,17 +20711,7 @@ export const sections: SectionBlueprint[] = [
             "target": "рейд",
             "en": "raid",
             "pinyin": "ryeyd"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u154",
-        "title": "Common words 3826–3850",
-        "subtitle": "The 3826–3850 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "помоложе",
             "en": "bit younger",
@@ -20703,6 +20743,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "dukhovnyy"
           },
           {
+            "target": "вломиться",
+            "en": "break in",
+            "pinyin": "vlomitsya"
+          },
+          {
             "target": "Гоа",
             "en": "Goa",
             "pinyin": "goa"
@@ -20713,19 +20758,19 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "sovyetskiy"
           },
           {
-            "target": "вкратце",
-            "en": "in brief",
-            "pinyin": "vkrattsye"
-          },
-          {
-            "target": "вынуть",
-            "en": "pull out",
-            "pinyin": "vynut"
-          },
-          {
             "target": "смягчить",
             "en": "soften",
             "pinyin": "smyagchit"
+          },
+          {
+            "target": "Денис",
+            "en": "Dennis",
+            "pinyin": "dyenis"
+          },
+          {
+            "target": "нехватка",
+            "en": "shortage",
+            "pinyin": "nyekhvatka"
           },
           {
             "target": "чеснок",
@@ -20733,19 +20778,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "chyesnok"
           },
           {
-            "target": "тесто",
-            "en": "dough",
-            "pinyin": "tyesto"
-          },
-          {
             "target": "футболист",
             "en": "footballer",
             "pinyin": "futbolist"
-          },
-          {
-            "target": "денежный",
-            "en": "monetary",
-            "pinyin": "dyenyezhnyy"
           },
           {
             "target": "аварийный",
@@ -20761,10 +20796,20 @@ export const sections: SectionBlueprint[] = [
             "target": "лекция",
             "en": "lecture",
             "pinyin": "lyektsiya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u155",
+        "title": "Common words 3851–3875",
+        "subtitle": "The 3851–3875 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "поминки",
-            "en": "funeral feast",
+            "en": "wake",
             "pinyin": "pominki"
           },
           {
@@ -20796,17 +20841,12 @@ export const sections: SectionBlueprint[] = [
             "target": "словарь",
             "en": "dictionary",
             "pinyin": "slovar"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u155",
-        "title": "Common words 3851–3875",
-        "subtitle": "The 3851–3875 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🍽️",
-        "vocab": [
+          },
+          {
+            "target": "живущий",
+            "en": "living",
+            "pinyin": "zhivushchiy"
+          },
           {
             "target": "кимоно",
             "en": "kimono",
@@ -20819,7 +20859,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "съезд",
-            "en": "congress",
+            "en": "exit",
             "pinyin": "syezd"
           },
           {
@@ -20863,6 +20903,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pyedal"
           },
           {
+            "target": "хижина",
+            "en": "hut",
+            "pinyin": "khizhina"
+          },
+          {
             "target": "пике",
             "en": "dive",
             "pinyin": "pikye"
@@ -20886,7 +20931,17 @@ export const sections: SectionBlueprint[] = [
             "target": "персик",
             "en": "peach",
             "pinyin": "pyersik"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u156",
+        "title": "Common words 3876–3900",
+        "subtitle": "The 3876–3900 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "по-детски",
             "en": "childishly",
@@ -20931,17 +20986,7 @@ export const sections: SectionBlueprint[] = [
             "target": "мигрень",
             "en": "migraine",
             "pinyin": "migryen"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u156",
-        "title": "Common words 3876–3900",
-        "subtitle": "The 3876–3900 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "извне",
             "en": "from without",
@@ -20949,13 +20994,18 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "повестка",
-            "en": "call-up papers",
+            "en": "subpoena",
             "pinyin": "povyestka"
           },
           {
             "target": "человечек",
             "en": "little man",
             "pinyin": "chyelovyechyek"
+          },
+          {
+            "target": "дуэт",
+            "en": "duet",
+            "pinyin": "duet"
           },
           {
             "target": "Таро",
@@ -20984,7 +21034,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "свинка",
-            "en": "piggy",
+            "en": "piglet",
             "pinyin": "svinka"
           },
           {
@@ -21016,10 +21066,20 @@ export const sections: SectionBlueprint[] = [
             "target": "Олив",
             "en": "Olive",
             "pinyin": "oliv"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u157",
+        "title": "Common words 3901–3925",
+        "subtitle": "The 3901–3925 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "бездельник",
-            "en": "loafer",
+            "en": "idler",
             "pinyin": "byezdyelnik"
           },
           {
@@ -21036,6 +21096,11 @@ export const sections: SectionBlueprint[] = [
             "target": "греческий",
             "en": "Greek",
             "pinyin": "gryechyeskiy"
+          },
+          {
+            "target": "могучий",
+            "en": "powerful",
+            "pinyin": "moguchiy"
           },
           {
             "target": "комикс",
@@ -21066,17 +21131,7 @@ export const sections: SectionBlueprint[] = [
             "target": "пали",
             "en": "Pali",
             "pinyin": "pali"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u157",
-        "title": "Common words 3901–3925",
-        "subtitle": "The 3901–3925 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "кишечник",
             "en": "intestines",
@@ -21114,7 +21169,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "вступление",
-            "en": "introduction",
+            "en": "preface",
             "pinyin": "vstuplyeniye"
           },
           {
@@ -21133,14 +21188,34 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pryevyshyeniye"
           },
           {
+            "target": "галактика",
+            "en": "galaxy",
+            "pinyin": "galaktika"
+          },
+          {
             "target": "родственница",
-            "en": "kinswoman",
+            "en": "relative",
             "pinyin": "rodstvyennitsa"
           },
           {
             "target": "ладонь",
             "en": "palm",
             "pinyin": "ladon"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u158",
+        "title": "Common words 3926–3950",
+        "subtitle": "The 3926–3950 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "💬",
+        "vocab": [
+          {
+            "target": "филиал",
+            "en": "branch",
+            "pinyin": "filial"
           },
           {
             "target": "гриль",
@@ -21173,11 +21248,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kompromat"
           },
           {
-            "target": "шайка",
-            "en": "band",
-            "pinyin": "shayka"
-          },
-          {
             "target": "чудовищно",
             "en": "enormously",
             "pinyin": "chudovishchno"
@@ -21201,17 +21271,7 @@ export const sections: SectionBlueprint[] = [
             "target": "стащить",
             "en": "filch",
             "pinyin": "stashchit"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u158",
-        "title": "Common words 3926–3950",
-        "subtitle": "The 3926–3950 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "спонсор",
             "en": "sponsor",
@@ -21239,7 +21299,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "повязка",
-            "en": "bandage",
+            "en": "band",
             "pinyin": "povyazka"
           },
           {
@@ -21276,7 +21336,17 @@ export const sections: SectionBlueprint[] = [
             "target": "тау",
             "en": "tau",
             "pinyin": "tau"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u159",
+        "title": "Common words 3951–3975",
+        "subtitle": "The 3951–3975 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "миллионер",
             "en": "millionaire",
@@ -21318,11 +21388,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "otklyuchyeniye"
           },
           {
-            "target": "вершина",
-            "en": "height",
-            "pinyin": "vyershina"
-          },
-          {
             "target": "пугало",
             "en": "bugaboo",
             "pinyin": "pugalo"
@@ -21336,17 +21401,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Бордо",
             "en": "Bordeaux",
             "pinyin": "bordo"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u159",
-        "title": "Common words 3951–3975",
-        "subtitle": "The 3951–3975 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "коврик",
             "en": "rug",
@@ -21373,23 +21428,18 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kalyeka"
           },
           {
-            "target": "премия",
-            "en": "award",
-            "pinyin": "pryemiya"
-          },
-          {
             "target": "блевать",
-            "en": "barf",
+            "en": "puke",
             "pinyin": "blyevat"
           },
           {
             "target": "порок",
-            "en": "defect",
+            "en": "vice",
             "pinyin": "porok"
           },
           {
             "target": "покрытие",
-            "en": "coating",
+            "en": "coverage",
             "pinyin": "pokrytiye"
           },
           {
@@ -21421,7 +21471,17 @@ export const sections: SectionBlueprint[] = [
             "target": "религиозный",
             "en": "religious",
             "pinyin": "ryeligioznyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u160",
+        "title": "Common words 3976–4000",
+        "subtitle": "The 3976–4000 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "бритва",
             "en": "razor",
@@ -21439,7 +21499,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "дерзость",
-            "en": "cheek",
+            "en": "audacity",
             "pinyin": "dyerzost"
           },
           {
@@ -21471,17 +21531,7 @@ export const sections: SectionBlueprint[] = [
             "target": "уборщица",
             "en": "cleaner",
             "pinyin": "uborshchitsa"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u160",
-        "title": "Common words 3976–4000",
-        "subtitle": "The 3976–4000 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "слежка",
             "en": "shadowing",
@@ -21508,6 +21558,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "nrav"
           },
           {
+            "target": "канат",
+            "en": "rope",
+            "pinyin": "kanat"
+          },
+          {
             "target": "самурай",
             "en": "samurai",
             "pinyin": "samuray"
@@ -21524,12 +21579,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "болтун",
-            "en": "babbler",
+            "en": "chatterer",
             "pinyin": "boltun"
           },
           {
             "target": "пачка",
-            "en": "tutu",
+            "en": "packet",
             "pinyin": "pachka"
           },
           {
@@ -21551,7 +21606,17 @@ export const sections: SectionBlueprint[] = [
             "target": "добродетель",
             "en": "virtue",
             "pinyin": "dobrodyetyel"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u161",
+        "title": "Common words 4001–4025",
+        "subtitle": "The 4001–4025 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "ветерок",
             "en": "breeze",
@@ -21574,7 +21639,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "жадный",
-            "en": "avaricious",
+            "en": "greedy",
             "pinyin": "zhadnyy"
           },
           {
@@ -21606,25 +21671,10 @@ export const sections: SectionBlueprint[] = [
             "target": "трясти",
             "en": "jolt",
             "pinyin": "tryasti"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u161",
-        "title": "Common words 4001–4025",
-        "subtitle": "The 4001–4025 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "📚",
-        "vocab": [
-          {
-            "target": "удивлять",
-            "en": "amaze",
-            "pinyin": "udivlyat"
           },
           {
             "target": "надёжный",
-            "en": "dependable",
+            "en": "reliable",
             "pinyin": "nadyozhnyy"
           },
           {
@@ -21634,7 +21684,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "костёр",
-            "en": "campfire",
+            "en": "bonfire",
             "pinyin": "kostyor"
           },
           {
@@ -21691,7 +21741,17 @@ export const sections: SectionBlueprint[] = [
             "target": "хауса",
             "en": "Hausa",
             "pinyin": "khausa"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u162",
+        "title": "Common words 4026–4050",
+        "subtitle": "The 4026–4050 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "издатель",
             "en": "publisher",
@@ -21741,17 +21801,7 @@ export const sections: SectionBlueprint[] = [
             "target": "украсить",
             "en": "decorate",
             "pinyin": "ukrasit"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u162",
-        "title": "Common words 4026–4050",
-        "subtitle": "The 4026–4050 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "перемещение",
             "en": "displacement",
@@ -21774,7 +21824,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "точность",
-            "en": "accuracy",
+            "en": "precision",
             "pinyin": "tochnost"
           },
           {
@@ -21793,11 +21843,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "kabarye"
           },
           {
-            "target": "трос",
-            "en": "rope",
-            "pinyin": "tros"
-          },
-          {
             "target": "коммунист",
             "en": "communist",
             "pinyin": "kommunist"
@@ -21806,6 +21851,11 @@ export const sections: SectionBlueprint[] = [
             "target": "ручей",
             "en": "brook",
             "pinyin": "ruchyey"
+          },
+          {
+            "target": "функция",
+            "en": "function",
+            "pinyin": "funktsiya"
           },
           {
             "target": "любезный",
@@ -21826,10 +21876,20 @@ export const sections: SectionBlueprint[] = [
             "target": "сем",
             "en": "sems",
             "pinyin": "syem"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u163",
+        "title": "Common words 4051–4075",
+        "subtitle": "The 4051–4075 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "вежливость",
-            "en": "courtesy",
+            "en": "politeness",
             "pinyin": "vyezhlivost"
           },
           {
@@ -21876,30 +21936,20 @@ export const sections: SectionBlueprint[] = [
             "target": "Франс",
             "en": "Francis",
             "pinyin": "frans"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u163",
-        "title": "Common words 4051–4075",
-        "subtitle": "The 4051–4075 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "дерзкий",
-            "en": "impudent",
+            "en": "daring",
             "pinyin": "dyerzkiy"
           },
           {
-            "target": "твёрдо",
-            "en": "thoroughly",
-            "pinyin": "tvyordo"
+            "target": "капельку",
+            "en": "little bit",
+            "pinyin": "kapyelku"
           },
           {
             "target": "седан",
-            "en": "saloon",
+            "en": "sedan",
             "pinyin": "syedan"
           },
           {
@@ -21961,7 +22011,17 @@ export const sections: SectionBlueprint[] = [
             "target": "брокколи",
             "en": "broccoli",
             "pinyin": "brokkoli"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u164",
+        "title": "Common words 4076–4100",
+        "subtitle": "The 4076–4100 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "поселиться",
             "en": "settle",
@@ -21979,7 +22039,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "планирование",
-            "en": "design",
+            "en": "planning",
             "pinyin": "planirovaniye"
           },
           {
@@ -21999,7 +22059,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "бревно",
-            "en": "beam",
+            "en": "log",
             "pinyin": "bryevno"
           },
           {
@@ -22011,17 +22071,7 @@ export const sections: SectionBlueprint[] = [
             "target": "капсула",
             "en": "capsule",
             "pinyin": "kapsula"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u164",
-        "title": "Common words 4076–4100",
-        "subtitle": "The 4076–4100 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "Хассан",
             "en": "Khassan",
@@ -22046,6 +22096,11 @@ export const sections: SectionBlueprint[] = [
             "target": "омерзительно",
             "en": "cursedly",
             "pinyin": "omyerzityelno"
+          },
+          {
+            "target": "чрезмерно",
+            "en": "excessively",
+            "pinyin": "chryezmyerno"
           },
           {
             "target": "магнитофон",
@@ -22091,7 +22146,17 @@ export const sections: SectionBlueprint[] = [
             "target": "Грааль",
             "en": "Grail",
             "pinyin": "graal"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u165",
+        "title": "Common words 4101–4125",
+        "subtitle": "The 4101–4125 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "Всевышний",
             "en": "Most High",
@@ -22128,6 +22193,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pokhodka"
           },
           {
+            "target": "плавно",
+            "en": "smoothly",
+            "pinyin": "plavno"
+          },
+          {
             "target": "Сесилия",
             "en": "Cecilia",
             "pinyin": "syesiliya"
@@ -22146,21 +22216,16 @@ export const sections: SectionBlueprint[] = [
             "target": "оставшийся",
             "en": "residual",
             "pinyin": "ostavshiysya"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u165",
-        "title": "Common words 4101–4125",
-        "subtitle": "The 4101–4125 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "вдохнуть",
-            "en": "breathe in",
+            "en": "inhale",
             "pinyin": "vdokhnut"
+          },
+          {
+            "target": "сиять",
+            "en": "shine",
+            "pinyin": "siyat"
           },
           {
             "target": "дуб",
@@ -22171,6 +22236,11 @@ export const sections: SectionBlueprint[] = [
             "target": "горилла",
             "en": "gorilla",
             "pinyin": "gorilla"
+          },
+          {
+            "target": "Наталья",
+            "en": "Natalie",
+            "pinyin": "natalya"
           },
           {
             "target": "вдребезги",
@@ -22208,6 +22278,21 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "upominaniye"
           },
           {
+            "target": "викарий",
+            "en": "vicar",
+            "pinyin": "vikariy"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u166",
+        "title": "Common words 4126–4150",
+        "subtitle": "The 4126–4150 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🏙️",
+        "vocab": [
+          {
             "target": "техник",
             "en": "technician",
             "pinyin": "tyekhnik"
@@ -22229,7 +22314,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "айда",
-            "en": "c'mon",
+            "en": "let's go",
             "pinyin": "ayda"
           },
           {
@@ -22281,17 +22366,7 @@ export const sections: SectionBlueprint[] = [
             "target": "пасти",
             "en": "graze",
             "pinyin": "pasti"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u166",
-        "title": "Common words 4126–4150",
-        "subtitle": "The 4126–4150 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "порознь",
             "en": "apart",
@@ -22306,6 +22381,11 @@ export const sections: SectionBlueprint[] = [
             "target": "ангел-хранитель",
             "en": "guardian angel",
             "pinyin": "angyel-khranityel"
+          },
+          {
+            "target": "мартышка",
+            "en": "marmoset",
+            "pinyin": "martyshka"
           },
           {
             "target": "хребет",
@@ -22333,6 +22413,21 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "takhikardiya"
           },
           {
+            "target": "гном",
+            "en": "gnome",
+            "pinyin": "gnom"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u167",
+        "title": "Common words 4151–4175",
+        "subtitle": "The 4151–4175 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🧭",
+        "vocab": [
+          {
             "target": "сифилис",
             "en": "syphilis",
             "pinyin": "sifilis"
@@ -22348,6 +22443,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "tryevozhit"
           },
           {
+            "target": "вежливый",
+            "en": "polite",
+            "pinyin": "vyezhlivyy"
+          },
+          {
             "target": "полезный",
             "en": "useful",
             "pinyin": "polyeznyy"
@@ -22359,7 +22459,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "заработок",
-            "en": "gain",
+            "en": "wage",
             "pinyin": "zarabotok"
           },
           {
@@ -22369,12 +22469,12 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "неуклюжий",
-            "en": "awkward",
+            "en": "clumsy",
             "pinyin": "nyeuklyuzhiy"
           },
           {
             "target": "тяга",
-            "en": "traction",
+            "en": "rod",
             "pinyin": "tyaga"
           },
           {
@@ -22404,7 +22504,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "сгореть",
-            "en": "burn down",
+            "en": "burn out",
             "pinyin": "sgoryet"
           },
           {
@@ -22416,17 +22516,7 @@ export const sections: SectionBlueprint[] = [
             "target": "бита",
             "en": "bat",
             "pinyin": "bita"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u167",
-        "title": "Common words 4151–4175",
-        "subtitle": "The 4151–4175 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "писк",
             "en": "peep",
@@ -22461,10 +22551,20 @@ export const sections: SectionBlueprint[] = [
             "target": "хреновый",
             "en": "worthless",
             "pinyin": "khryenovyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u168",
+        "title": "Common words 4176–4200",
+        "subtitle": "The 4176–4200 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "ежегодно",
-            "en": "annually",
+            "en": "yearly",
             "pinyin": "yezhyegodno"
           },
           {
@@ -22474,7 +22574,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "санитар",
-            "en": "aidman",
+            "en": "corpsman",
             "pinyin": "sanitar"
           },
           {
@@ -22488,6 +22588,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pravyednyy"
           },
           {
+            "target": "набросок",
+            "en": "draft",
+            "pinyin": "nabrosok"
+          },
+          {
             "target": "грандиозный",
             "en": "grandiose",
             "pinyin": "grandioznyy"
@@ -22496,6 +22601,11 @@ export const sections: SectionBlueprint[] = [
             "target": "реплика",
             "en": "cue",
             "pinyin": "ryeplika"
+          },
+          {
+            "target": "загар",
+            "en": "suntan",
+            "pinyin": "zagar"
           },
           {
             "target": "глотать",
@@ -22551,17 +22661,7 @@ export const sections: SectionBlueprint[] = [
             "target": "Милдред",
             "en": "Mildred",
             "pinyin": "mildryed"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u168",
-        "title": "Common words 4176–4200",
-        "subtitle": "The 4176–4200 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "скетч",
             "en": "sketch",
@@ -22586,7 +22686,17 @@ export const sections: SectionBlueprint[] = [
             "target": "медиа",
             "en": "media",
             "pinyin": "myedia"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u169",
+        "title": "Common words 4201–4225",
+        "subtitle": "The 4201–4225 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "окружить",
             "en": "surround",
@@ -22686,17 +22796,7 @@ export const sections: SectionBlueprint[] = [
             "target": "жилец",
             "en": "lodger",
             "pinyin": "zhilyets"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u169",
-        "title": "Common words 4201–4225",
-        "subtitle": "The 4201–4225 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "ил",
             "en": "silt",
@@ -22718,15 +22818,20 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "galyeryeya"
           },
           {
-            "target": "набирать",
-            "en": "assemble",
-            "pinyin": "nabirat"
-          },
-          {
             "target": "психоз",
             "en": "psychosis",
             "pinyin": "psikhoz"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u170",
+        "title": "Common words 4226–4250",
+        "subtitle": "The 4226–4250 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "муза",
             "en": "Muse",
@@ -22736,6 +22841,11 @@ export const sections: SectionBlueprint[] = [
             "target": "колготки",
             "en": "pantyhose",
             "pinyin": "kolgotki"
+          },
+          {
+            "target": "раздеваться",
+            "en": "undress",
+            "pinyin": "razdyevatsya"
           },
           {
             "target": "климат",
@@ -22776,6 +22886,11 @@ export const sections: SectionBlueprint[] = [
             "target": "метеорит",
             "en": "meteorite",
             "pinyin": "myetyeorit"
+          },
+          {
+            "target": "раскрытие",
+            "en": "disclosure",
+            "pinyin": "raskrytiye"
           },
           {
             "target": "похоть",
@@ -22821,17 +22936,7 @@ export const sections: SectionBlueprint[] = [
             "target": "вражда",
             "en": "hostility",
             "pinyin": "vrazhda"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u170",
-        "title": "Common words 4226–4250",
-        "subtitle": "The 4226–4250 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "ягуар",
             "en": "jaguar",
@@ -22839,7 +22944,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "плотный",
-            "en": "solid",
+            "en": "dense",
             "pinyin": "plotnyy"
           },
           {
@@ -22851,7 +22956,17 @@ export const sections: SectionBlueprint[] = [
             "target": "цыпочки",
             "en": "tiptoe",
             "pinyin": "tsypochki"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u171",
+        "title": "Common words 4251–4275",
+        "subtitle": "The 4251–4275 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "скип",
             "en": "charging ladle",
@@ -22869,7 +22984,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "Ватикан",
-            "en": "Vatican",
+            "en": "Vatican City",
             "pinyin": "vatikan"
           },
           {
@@ -22948,25 +23063,10 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "era"
           },
           {
-            "target": "красить",
-            "en": "colour",
-            "pinyin": "krasit"
-          },
-          {
             "target": "путин",
             "en": "poutine",
             "pinyin": "putin"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u171",
-        "title": "Common words 4251–4275",
-        "subtitle": "The 4251–4275 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "всемирно",
             "en": "globally",
@@ -22991,7 +23091,17 @@ export const sections: SectionBlueprint[] = [
             "target": "фартук",
             "en": "apron",
             "pinyin": "fartuk"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u172",
+        "title": "Common words 4276–4300",
+        "subtitle": "The 4276–4300 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "посторонний",
             "en": "outsider",
@@ -23006,11 +23116,6 @@ export const sections: SectionBlueprint[] = [
             "target": "нарушитель",
             "en": "violator",
             "pinyin": "narushityel"
-          },
-          {
-            "target": "нищий",
-            "en": "beggar",
-            "pinyin": "nishchiy"
           },
           {
             "target": "поселение",
@@ -23091,17 +23196,7 @@ export const sections: SectionBlueprint[] = [
             "target": "предсказание",
             "en": "forecast",
             "pinyin": "pryedskazaniye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u172",
-        "title": "Common words 4276–4300",
-        "subtitle": "The 4276–4300 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "элегантно",
             "en": "elegantly",
@@ -23131,7 +23226,17 @@ export const sections: SectionBlueprint[] = [
             "target": "гипотеза",
             "en": "hypothesis",
             "pinyin": "gipotyeza"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u173",
+        "title": "Common words 4301–4325",
+        "subtitle": "The 4301–4325 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "разбойник",
             "en": "brigand",
@@ -23163,6 +23268,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "bronyezhilyet"
           },
           {
+            "target": "мука",
+            "en": "flour",
+            "pinyin": "muka"
+          },
+          {
             "target": "бистро",
             "en": "bistro",
             "pinyin": "bistro"
@@ -23176,6 +23286,11 @@ export const sections: SectionBlueprint[] = [
             "target": "неподвижно",
             "en": "motionlessly",
             "pinyin": "nyepodvizhno"
+          },
+          {
+            "target": "сердечко",
+            "en": "heart",
+            "pinyin": "syerdyechko"
           },
           {
             "target": "заглядывать",
@@ -23204,7 +23319,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "разделение",
-            "en": "division",
+            "en": "separation",
             "pinyin": "razdyelyeniye"
           },
           {
@@ -23222,21 +23337,6 @@ export const sections: SectionBlueprint[] = [
             "en": "sail",
             "pinyin": "parus"
           },
-          {
-            "target": "связывать",
-            "en": "connect",
-            "pinyin": "svyazyvat"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u173",
-        "title": "Common words 4301–4325",
-        "subtitle": "The 4301–4325 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "✍️",
-        "vocab": [
           {
             "target": "радуга",
             "en": "rainbow",
@@ -23261,7 +23361,17 @@ export const sections: SectionBlueprint[] = [
             "target": "задействовать",
             "en": "involve",
             "pinyin": "zadyeystvovat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u174",
+        "title": "Common words 4326–4350",
+        "subtitle": "The 4326–4350 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "шкатулка",
             "en": "casket",
@@ -23276,6 +23386,11 @@ export const sections: SectionBlueprint[] = [
             "target": "искренность",
             "en": "sincerity",
             "pinyin": "iskryennost"
+          },
+          {
+            "target": "напрочь",
+            "en": "altogether",
+            "pinyin": "naproch"
           },
           {
             "target": "единство",
@@ -23299,7 +23414,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "признательность",
-            "en": "thankfulness",
+            "en": "gratitude",
             "pinyin": "priznatyelnost"
           },
           {
@@ -23323,6 +23438,11 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "konsyervy"
           },
           {
+            "target": "поводок",
+            "en": "leash",
+            "pinyin": "povodok"
+          },
+          {
             "target": "клип",
             "en": "clip",
             "pinyin": "klip"
@@ -23331,6 +23451,11 @@ export const sections: SectionBlueprint[] = [
             "target": "компенсация",
             "en": "compensation",
             "pinyin": "kompyensatsiya"
+          },
+          {
+            "target": "трактор",
+            "en": "tractor",
+            "pinyin": "traktor"
           },
           {
             "target": "бочка",
@@ -23361,17 +23486,7 @@ export const sections: SectionBlueprint[] = [
             "target": "весельчак",
             "en": "gay bird",
             "pinyin": "vyesyelchak"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u174",
-        "title": "Common words 4326–4350",
-        "subtitle": "The 4326–4350 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "творчество",
             "en": "creativity",
@@ -23381,7 +23496,17 @@ export const sections: SectionBlueprint[] = [
             "target": "по-старому",
             "en": "as before",
             "pinyin": "po-staromu"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u175",
+        "title": "Common words 4351–4375",
+        "subtitle": "The 4351–4375 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "МИД",
             "en": "MFA",
@@ -23434,7 +23559,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "хлопоты",
-            "en": "efforts",
+            "en": "trouble",
             "pinyin": "khlopoty"
           },
           {
@@ -23478,11 +23603,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "oktyabr"
           },
           {
-            "target": "душить",
-            "en": "choke",
-            "pinyin": "dushit"
-          },
-          {
             "target": "страстный",
             "en": "passionate",
             "pinyin": "strastnyy"
@@ -23496,17 +23616,7 @@ export const sections: SectionBlueprint[] = [
             "target": "транс",
             "en": "trance",
             "pinyin": "trans"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u175",
-        "title": "Common words 4351–4375",
-        "subtitle": "The 4351–4375 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "ящерица",
             "en": "lizard",
@@ -23521,7 +23631,17 @@ export const sections: SectionBlueprint[] = [
             "target": "сосиска",
             "en": "sausage",
             "pinyin": "sosiska"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u176",
+        "title": "Common words 4376–4400",
+        "subtitle": "The 4376–4400 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "дёшево",
             "en": "cheaply",
@@ -23533,8 +23653,13 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "adolf"
           },
           {
+            "target": "сжигать",
+            "en": "burn down",
+            "pinyin": "szhigat"
+          },
+          {
             "target": "регистрация",
-            "en": "check-in",
+            "en": "registration",
             "pinyin": "ryegistratsiya"
           },
           {
@@ -23599,7 +23724,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "инопланетянин",
-            "en": "alien",
+            "en": "extraterrestrial",
             "pinyin": "inoplanyetyanin"
           },
           {
@@ -23609,18 +23734,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "притворство",
-            "en": "dissembling",
+            "en": "sham",
             "pinyin": "pritvorstvo"
           },
           {
             "target": "подвиг",
             "en": "deed",
             "pinyin": "podvig"
-          },
-          {
-            "target": "светиться",
-            "en": "shine",
-            "pinyin": "svyetitsya"
           },
           {
             "target": "ультиматум",
@@ -23631,17 +23751,7 @@ export const sections: SectionBlueprint[] = [
             "target": "губка",
             "en": "lip",
             "pinyin": "gubka"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u176",
-        "title": "Common words 4376–4400",
-        "subtitle": "The 4376–4400 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "экспедиция",
             "en": "expedition",
@@ -23656,7 +23766,17 @@ export const sections: SectionBlueprint[] = [
             "target": "бомж",
             "en": "bum",
             "pinyin": "bomzh"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u177",
+        "title": "Common words 4401–4425",
+        "subtitle": "The 4401–4425 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "трезвый",
             "en": "sober",
@@ -23673,11 +23793,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "shkolnik"
           },
           {
-            "target": "ознакомиться",
-            "en": "become familiar",
-            "pinyin": "oznakomitsya"
-          },
-          {
             "target": "тире",
             "en": "dash",
             "pinyin": "tirye"
@@ -23689,7 +23804,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "комендант",
-            "en": "super",
+            "en": "superintendent",
             "pinyin": "komyendant"
           },
           {
@@ -23709,7 +23824,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "бабник",
-            "en": "philander",
+            "en": "womanizer",
             "pinyin": "babnik"
           },
           {
@@ -23743,11 +23858,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vytirat"
           },
           {
-            "target": "справочник",
-            "en": "manual",
-            "pinyin": "spravochnik"
-          },
-          {
             "target": "клочок",
             "en": "scrap",
             "pinyin": "klochok"
@@ -23766,17 +23876,7 @@ export const sections: SectionBlueprint[] = [
             "target": "скрип",
             "en": "squeak",
             "pinyin": "skrip"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u177",
-        "title": "Common words 4401–4425",
-        "subtitle": "The 4401–4425 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "блузка",
             "en": "blouse",
@@ -23801,7 +23901,17 @@ export const sections: SectionBlueprint[] = [
             "target": "суровый",
             "en": "severe",
             "pinyin": "surovyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u178",
+        "title": "Common words 4426–4450",
+        "subtitle": "The 4426–4450 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "привкус",
             "en": "smack",
@@ -23864,7 +23974,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "поддельный",
-            "en": "forged",
+            "en": "counterfeit",
             "pinyin": "poddyelnyy"
           },
           {
@@ -23901,21 +24011,6 @@ export const sections: SectionBlueprint[] = [
             "target": "Лебедь",
             "en": "swan",
             "pinyin": "lyebyed"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u178",
-        "title": "Common words 4426–4450",
-        "subtitle": "The 4426–4450 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "💬",
-        "vocab": [
-          {
-            "target": "раздельно",
-            "en": "separately",
-            "pinyin": "razdyelno"
           },
           {
             "target": "мусульманин",
@@ -23933,13 +24028,33 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "garmoniya"
           },
           {
+            "target": "погреб",
+            "en": "cellar",
+            "pinyin": "pogryeb"
+          },
+          {
+            "target": "перемещаться",
+            "en": "shift",
+            "pinyin": "pyeryemyeshchatsya"
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u179",
+        "title": "Common words 4451–4475",
+        "subtitle": "The 4451–4475 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🎓",
+        "vocab": [
+          {
             "target": "выживший",
             "en": "survivor",
             "pinyin": "vyzhivshiy"
           },
           {
             "target": "критик",
-            "en": "anatomist",
+            "en": "critic",
             "pinyin": "kritik"
           },
           {
@@ -23963,19 +24078,24 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ogranichyeniye"
           },
           {
+            "target": "давний",
+            "en": "bygone",
+            "pinyin": "davniy"
+          },
+          {
             "target": "меха",
             "en": "mecha",
             "pinyin": "myekha"
           },
           {
+            "target": "являться",
+            "en": "be",
+            "pinyin": "yavlyatsya"
+          },
+          {
             "target": "шурин",
             "en": "brother-in-law",
             "pinyin": "shurin"
-          },
-          {
-            "target": "замешательство",
-            "en": "embarrassment",
-            "pinyin": "zamyeshatyelstvo"
           },
           {
             "target": "Голдберг",
@@ -24018,13 +24138,8 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "milligramm"
           },
           {
-            "target": "уверенный",
-            "en": "sure",
-            "pinyin": "uvyeryennyy"
-          },
-          {
             "target": "рычание",
-            "en": "roaring",
+            "en": "growl",
             "pinyin": "rychaniye"
           },
           {
@@ -24036,17 +24151,7 @@ export const sections: SectionBlueprint[] = [
             "target": "резерв",
             "en": "reserve",
             "pinyin": "ryezyerv"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u179",
-        "title": "Common words 4451–4475",
-        "subtitle": "The 4451–4475 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "заброшенный",
             "en": "neglected",
@@ -24066,7 +24171,17 @@ export const sections: SectionBlueprint[] = [
             "target": "спонтанно",
             "en": "spontaneously",
             "pinyin": "spontanno"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u180",
+        "title": "Common words 4476–4500",
+        "subtitle": "The 4476–4500 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "трудовой",
             "en": "earned",
@@ -24096,6 +24211,11 @@ export const sections: SectionBlueprint[] = [
             "target": "исцеление",
             "en": "healing",
             "pinyin": "istsyelyeniye"
+          },
+          {
+            "target": "овощ",
+            "en": "vegetable",
+            "pinyin": "ovoshch"
           },
           {
             "target": "зайчик",
@@ -24171,17 +24291,7 @@ export const sections: SectionBlueprint[] = [
             "target": "инвестор",
             "en": "investor",
             "pinyin": "invyestor"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u180",
-        "title": "Common words 4476–4500",
-        "subtitle": "The 4476–4500 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "пирамида",
             "en": "pyramid",
@@ -24189,14 +24299,24 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "потоп",
-            "en": "deluge",
+            "en": "flood",
             "pinyin": "potop"
           },
           {
             "target": "концентрация",
             "en": "concentration",
             "pinyin": "kontsyentratsiya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u181",
+        "title": "Common words 4501–4525",
+        "subtitle": "The 4501–4525 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "одинаковый",
             "en": "identical",
@@ -24213,9 +24333,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "izumityelnyy"
           },
           {
-            "target": "потрясение",
-            "en": "shake",
-            "pinyin": "potryasyeniye"
+            "target": "дефект",
+            "en": "defect",
+            "pinyin": "dyefyekt"
           },
           {
             "target": "воскресение",
@@ -24243,21 +24363,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "lava"
           },
           {
-            "target": "вращаться",
-            "en": "frequent",
-            "pinyin": "vrashchatsya"
-          },
-          {
-            "target": "овладеть",
-            "en": "seize",
-            "pinyin": "ovladyet"
-          },
-          {
-            "target": "карета",
-            "en": "carriage",
-            "pinyin": "karyeta"
-          },
-          {
             "target": "каменный",
             "en": "lifeless",
             "pinyin": "kamyennyy"
@@ -24274,7 +24379,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "навоз",
-            "en": "dung",
+            "en": "manure",
             "pinyin": "navoz"
           },
           {
@@ -24306,26 +24411,16 @@ export const sections: SectionBlueprint[] = [
             "target": "ингредиент",
             "en": "ingredient",
             "pinyin": "ingryediyent"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u181",
-        "title": "Common words 4501–4525",
-        "subtitle": "The 4501–4525 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "астероид",
             "en": "asteroid",
             "pinyin": "astyeroid"
           },
           {
-            "target": "обманщица",
-            "en": "deceiver",
-            "pinyin": "obmanshchitsa"
+            "target": "дорожный",
+            "en": "road",
+            "pinyin": "dorozhnyy"
           },
           {
             "target": "целиться",
@@ -24338,10 +24433,25 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "gyemorroy"
           },
           {
+            "target": "удел",
+            "en": "fortune",
+            "pinyin": "udyel"
+          },
+          {
             "target": "агрессивный",
             "en": "aggressive",
             "pinyin": "agryessivnyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u182",
+        "title": "Common words 4526–4550",
+        "subtitle": "The 4526–4550 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "бабах",
             "en": "kaboom",
@@ -24356,6 +24466,11 @@ export const sections: SectionBlueprint[] = [
             "target": "лотерея",
             "en": "lottery",
             "pinyin": "lotyeryeya"
+          },
+          {
+            "target": "аннулировать",
+            "en": "annul",
+            "pinyin": "annulirovat"
           },
           {
             "target": "кавалерия",
@@ -24376,11 +24491,6 @@ export const sections: SectionBlueprint[] = [
             "target": "Аркадий",
             "en": "Arkadiy",
             "pinyin": "arkadiy"
-          },
-          {
-            "target": "квитанция",
-            "en": "acknowledge character",
-            "pinyin": "kvitantsiya"
           },
           {
             "target": "анализировать",
@@ -24434,37 +24544,27 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "люд",
-            "en": "folk",
+            "en": "people",
             "pinyin": "lyud"
           },
           {
             "target": "ревнивый",
             "en": "jealous",
             "pinyin": "ryevnivyy"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u182",
-        "title": "Common words 4526–4550",
-        "subtitle": "The 4526–4550 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "Филадельфия",
             "en": "Philadelphia",
             "pinyin": "filadyelfiya"
           },
           {
-            "target": "депутат",
-            "en": "deputy",
-            "pinyin": "dyeputat"
+            "target": "Неаполь",
+            "en": "Naples",
+            "pinyin": "nyeapol"
           },
           {
             "target": "пристанище",
-            "en": "refuge",
+            "en": "haven",
             "pinyin": "pristanishchye"
           },
           {
@@ -24476,7 +24576,17 @@ export const sections: SectionBlueprint[] = [
             "target": "июль",
             "en": "July",
             "pinyin": "iyul"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u183",
+        "title": "Common words 4551–4575",
+        "subtitle": "The 4551–4575 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "✍️",
+        "vocab": [
           {
             "target": "роскошно",
             "en": "luxuriously",
@@ -24569,24 +24679,14 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "манёвр",
-            "en": "maneuver",
+            "en": "manoeuvre",
             "pinyin": "manyovr"
           },
           {
             "target": "Медуза",
             "en": "jellyfish",
             "pinyin": "myeduza"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u183",
-        "title": "Common words 4551–4575",
-        "subtitle": "The 4551–4575 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "✍️",
-        "vocab": [
+          },
           {
             "target": "планшет",
             "en": "tablet",
@@ -24611,7 +24711,17 @@ export const sections: SectionBlueprint[] = [
             "target": "нахал",
             "en": "bold face",
             "pinyin": "nakhal"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u184",
+        "title": "Common words 4576–4600",
+        "subtitle": "The 4576–4600 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🌍",
+        "vocab": [
           {
             "target": "сомнительно",
             "en": "doubtfully",
@@ -24648,13 +24758,18 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ar"
           },
           {
+            "target": "Афины",
+            "en": "Athens",
+            "pinyin": "afiny"
+          },
+          {
             "target": "решимость",
-            "en": "decidedness",
+            "en": "determination",
             "pinyin": "ryeshimost"
           },
           {
             "target": "закуска",
-            "en": "appetiser",
+            "en": "snack",
             "pinyin": "zakuska"
           },
           {
@@ -24698,11 +24813,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "srubit"
           },
           {
-            "target": "опрометчиво",
-            "en": "thoughtlessly",
-            "pinyin": "opromyetchivo"
-          },
-          {
             "target": "рассказчик",
             "en": "narrator",
             "pinyin": "rasskazchik"
@@ -24711,17 +24821,7 @@ export const sections: SectionBlueprint[] = [
             "target": "жемчужина",
             "en": "pearl",
             "pinyin": "zhyemchuzhina"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u184",
-        "title": "Common words 4576–4600",
-        "subtitle": "The 4576–4600 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🌍",
-        "vocab": [
+          },
           {
             "target": "февраль",
             "en": "February",
@@ -24746,12 +24846,17 @@ export const sections: SectionBlueprint[] = [
             "target": "непрерывно",
             "en": "continuously",
             "pinyin": "nyepryeryvno"
-          },
-          {
-            "target": "верхушка",
-            "en": "summit",
-            "pinyin": "vyerkhushka"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u185",
+        "title": "Common words 4601–4625",
+        "subtitle": "The 4601–4625 most frequent words",
+        "cefr": "C1",
+        "color": "#58CC02",
+        "icon": "🍽️",
+        "vocab": [
           {
             "target": "перстень",
             "en": "fingerring",
@@ -24771,6 +24876,11 @@ export const sections: SectionBlueprint[] = [
             "target": "Амели",
             "en": "Amelie",
             "pinyin": "amyeli"
+          },
+          {
+            "target": "понюхать",
+            "en": "sniff",
+            "pinyin": "ponyukhat"
           },
           {
             "target": "Бетховен",
@@ -24819,7 +24929,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "значительный",
-            "en": "important",
+            "en": "significant",
             "pinyin": "znachityelnyy"
           },
           {
@@ -24846,17 +24956,7 @@ export const sections: SectionBlueprint[] = [
             "target": "гонг",
             "en": "gong",
             "pinyin": "gong"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u185",
-        "title": "Common words 4601–4625",
-        "subtitle": "The 4601–4625 most frequent words",
-        "cefr": "C1",
-        "color": "#58CC02",
-        "icon": "🍽️",
-        "vocab": [
+          },
           {
             "target": "огорчать",
             "en": "distress",
@@ -24881,7 +24981,17 @@ export const sections: SectionBlueprint[] = [
             "target": "ирис",
             "en": "iris",
             "pinyin": "iris"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u186",
+        "title": "Common words 4626–4650",
+        "subtitle": "The 4626–4650 most frequent words",
+        "cefr": "C1",
+        "color": "#1CB0F6",
+        "icon": "🏙️",
+        "vocab": [
           {
             "target": "брифинг",
             "en": "briefing",
@@ -24909,7 +25019,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "нарцисс",
-            "en": "daffodil",
+            "en": "narcissus",
             "pinyin": "nartsiss"
           },
           {
@@ -24958,9 +25068,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "zig"
           },
           {
-            "target": "сочинять",
-            "en": "invent",
-            "pinyin": "sochinyat"
+            "target": "довод",
+            "en": "argument",
+            "pinyin": "dovod"
           },
           {
             "target": "шумиха",
@@ -24973,25 +25083,10 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "ladit"
           },
           {
-            "target": "банкомат",
-            "en": "cashpoint",
-            "pinyin": "bankomat"
-          },
-          {
             "target": "помилование",
             "en": "amnesty",
             "pinyin": "pomilovaniye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u186",
-        "title": "Common words 4626–4650",
-        "subtitle": "The 4626–4650 most frequent words",
-        "cefr": "C1",
-        "color": "#1CB0F6",
-        "icon": "🏙️",
-        "vocab": [
+          },
           {
             "target": "арбуз",
             "en": "watermelon",
@@ -25021,7 +25116,17 @@ export const sections: SectionBlueprint[] = [
             "target": "наркодилер",
             "en": "drug dealer",
             "pinyin": "narkodilyer"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u187",
+        "title": "Common words 4651–4675",
+        "subtitle": "The 4651–4675 most frequent words",
+        "cefr": "C1",
+        "color": "#CE82FF",
+        "icon": "🧭",
+        "vocab": [
           {
             "target": "единорог",
             "en": "unicorn",
@@ -25059,8 +25164,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "радостный",
-            "en": "joyous",
+            "en": "glad",
             "pinyin": "radostnyy"
+          },
+          {
+            "target": "издавать",
+            "en": "issue",
+            "pinyin": "izdavat"
           },
           {
             "target": "грешник",
@@ -25076,11 +25186,6 @@ export const sections: SectionBlueprint[] = [
             "target": "школьница",
             "en": "schoolgirl",
             "pinyin": "shkolnitsa"
-          },
-          {
-            "target": "навык",
-            "en": "skill",
-            "pinyin": "navyk"
           },
           {
             "target": "фоторобот",
@@ -25116,17 +25221,7 @@ export const sections: SectionBlueprint[] = [
             "target": "интерфейс",
             "en": "interface",
             "pinyin": "intyerfyeys"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u187",
-        "title": "Common words 4651–4675",
-        "subtitle": "The 4651–4675 most frequent words",
-        "cefr": "C1",
-        "color": "#CE82FF",
-        "icon": "🧭",
-        "vocab": [
+          },
           {
             "target": "рывок",
             "en": "jerk",
@@ -25134,7 +25229,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "одержимый",
-            "en": "possessed",
+            "en": "obsessed",
             "pinyin": "odyerzhimyy"
           },
           {
@@ -25154,9 +25249,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "разрушитель",
-            "en": "depredator",
+            "en": "destroyer",
             "pinyin": "razrushityel"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u188",
+        "title": "Common words 4676–4700",
+        "subtitle": "The 4676–4700 most frequent words",
+        "cefr": "C1",
+        "color": "#FF9600",
+        "icon": "💬",
+        "vocab": [
           {
             "target": "тошнить",
             "en": "feel nauseous",
@@ -25169,7 +25274,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "комбинезон",
-            "en": "coverall",
+            "en": "overalls",
             "pinyin": "kombinyezon"
           },
           {
@@ -25184,18 +25289,13 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "уговаривать",
-            "en": "induce to",
+            "en": "talk into",
             "pinyin": "ugovarivat"
           },
           {
             "target": "соперничество",
             "en": "rivalry",
             "pinyin": "sopyernichyestvo"
-          },
-          {
-            "target": "раковина",
-            "en": "sink",
-            "pinyin": "rakovina"
           },
           {
             "target": "неприязнь",
@@ -25209,7 +25309,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "кинозвезда",
-            "en": "film star",
+            "en": "movie star",
             "pinyin": "kinozvyezda"
           },
           {
@@ -25251,17 +25351,7 @@ export const sections: SectionBlueprint[] = [
             "target": "научно",
             "en": "scientifically",
             "pinyin": "nauchno"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u188",
-        "title": "Common words 4676–4700",
-        "subtitle": "The 4676–4700 most frequent words",
-        "cefr": "C1",
-        "color": "#FF9600",
-        "icon": "💬",
-        "vocab": [
+          },
           {
             "target": "пенсия",
             "en": "pension",
@@ -25271,11 +25361,6 @@ export const sections: SectionBlueprint[] = [
             "target": "водяной",
             "en": "aquatic",
             "pinyin": "vodyanoy"
-          },
-          {
-            "target": "ругать",
-            "en": "swear",
-            "pinyin": "rugat"
           },
           {
             "target": "химик",
@@ -25301,7 +25386,17 @@ export const sections: SectionBlueprint[] = [
             "target": "артиллерия",
             "en": "artillery",
             "pinyin": "artillyeriya"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u189",
+        "title": "Common words 4701–4725",
+        "subtitle": "The 4701–4725 most frequent words",
+        "cefr": "C1",
+        "color": "#FF4B4B",
+        "icon": "🎓",
+        "vocab": [
           {
             "target": "агрессия",
             "en": "aggression",
@@ -25358,11 +25453,6 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "syera"
           },
           {
-            "target": "пахать",
-            "en": "toil",
-            "pinyin": "pakhat"
-          },
-          {
             "target": "изоляция",
             "en": "isolation",
             "pinyin": "izolyatsiya"
@@ -25386,26 +25476,11 @@ export const sections: SectionBlueprint[] = [
             "target": "равенство",
             "en": "equality",
             "pinyin": "ravyenstvo"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u189",
-        "title": "Common words 4701–4725",
-        "subtitle": "The 4701–4725 most frequent words",
-        "cefr": "C1",
-        "color": "#FF4B4B",
-        "icon": "🎓",
-        "vocab": [
+          },
           {
             "target": "невольно",
             "en": "involuntarily",
             "pinyin": "nyevolno"
-          },
-          {
-            "target": "карцер",
-            "en": "black hole",
-            "pinyin": "kartsyer"
           },
           {
             "target": "аудио",
@@ -25429,7 +25504,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "действительность",
-            "en": "validity",
+            "en": "reality",
             "pinyin": "dyeystvityelnost"
           },
           {
@@ -25446,7 +25521,17 @@ export const sections: SectionBlueprint[] = [
             "target": "вмешивать",
             "en": "implicate",
             "pinyin": "vmyeshivat"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u190",
+        "title": "Common words 4726–4750",
+        "subtitle": "The 4726–4750 most frequent words",
+        "cefr": "C1",
+        "color": "#2B70C9",
+        "icon": "⭐",
+        "vocab": [
           {
             "target": "булочка",
             "en": "bun",
@@ -25469,7 +25554,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "шашки",
-            "en": "checkers",
+            "en": "draughts",
             "pinyin": "shashki"
           },
           {
@@ -25478,14 +25563,14 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "assistirovat"
           },
           {
+            "target": "проинформировать",
+            "en": "inform",
+            "pinyin": "proinformirovat"
+          },
+          {
             "target": "пробудить",
             "en": "arouse",
             "pinyin": "probudit"
-          },
-          {
-            "target": "тщеславие",
-            "en": "vainglory",
-            "pinyin": "tshchyeslaviye"
           },
           {
             "target": "девятьсот",
@@ -25499,7 +25584,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "ничтожный",
-            "en": "tiny",
+            "en": "shabby",
             "pinyin": "nichtozhnyy"
           },
           {
@@ -25521,17 +25606,7 @@ export const sections: SectionBlueprint[] = [
             "target": "редактирование",
             "en": "editing",
             "pinyin": "ryedaktirovaniye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u190",
-        "title": "Common words 4726–4750",
-        "subtitle": "The 4726–4750 most frequent words",
-        "cefr": "C1",
-        "color": "#2B70C9",
-        "icon": "⭐",
-        "vocab": [
+          },
           {
             "target": "тыл",
             "en": "rear",
@@ -25554,7 +25629,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "отчаянный",
-            "en": "awful",
+            "en": "desperate",
             "pinyin": "otchayannyy"
           },
           {
@@ -25579,9 +25654,19 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "нелепый",
-            "en": "absurd",
+            "en": "ridiculous",
             "pinyin": "nyelyepyy"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u191",
+        "title": "Common words 4751–4775",
+        "subtitle": "The 4751–4775 most frequent words",
+        "cefr": "C1",
+        "color": "#FFC800",
+        "icon": "📚",
+        "vocab": [
           {
             "target": "умножить",
             "en": "multiply",
@@ -25649,24 +25734,14 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "оплошность",
-            "en": "blunder",
+            "en": "faux pas",
             "pinyin": "oploshnost"
           },
           {
             "target": "отступление",
             "en": "retreat",
             "pinyin": "otstuplyeniye"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u191",
-        "title": "Common words 4751–4775",
-        "subtitle": "The 4751–4775 most frequent words",
-        "cefr": "C1",
-        "color": "#FFC800",
-        "icon": "📚",
-        "vocab": [
+          },
           {
             "target": "пресс-релиз",
             "en": "press release",
@@ -25708,29 +25783,34 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "brokyer"
           },
           {
-            "target": "дрожать",
-            "en": "tremble",
-            "pinyin": "drozhat"
-          },
-          {
             "target": "учёба",
-            "en": "studies",
+            "en": "learning",
             "pinyin": "uchyoba"
           },
           {
             "target": "шалава",
             "en": "slut",
             "pinyin": "shalava"
-          },
+          }
+        ]
+      },
+      {
+        "id": "ru-gen-u192",
+        "title": "Common words 4776–4800",
+        "subtitle": "The 4776–4800 most frequent words",
+        "cefr": "C1",
+        "color": "#00CD9C",
+        "icon": "🗣️",
+        "vocab": [
           {
             "target": "Годзилла",
             "en": "Godzilla",
             "pinyin": "godzilla"
           },
           {
-            "target": "подмога",
-            "en": "assistance",
-            "pinyin": "podmoga"
+            "target": "плёнка",
+            "en": "film",
+            "pinyin": "plyonka"
           },
           {
             "target": "фен",
@@ -25743,9 +25823,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "vyeto"
           },
           {
-            "target": "въезд",
-            "en": "entry",
-            "pinyin": "vyezd"
+            "target": "саммит",
+            "en": "summit",
+            "pinyin": "sammit"
           },
           {
             "target": "арабский",
@@ -25783,25 +25863,20 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "pogibshiy"
           },
           {
-            "target": "станок",
-            "en": "machine",
-            "pinyin": "stanok"
+            "target": "трястись",
+            "en": "tremble",
+            "pinyin": "tryastis"
+          },
+          {
+            "target": "зелень",
+            "en": "greens",
+            "pinyin": "zyelyen"
           },
           {
             "target": "архиепископ",
             "en": "archbishop",
             "pinyin": "arkhiyepiskop"
-          }
-        ]
-      },
-      {
-        "id": "ru-gen-u192",
-        "title": "Common words 4776–4800",
-        "subtitle": "The 4776–4800 most frequent words",
-        "cefr": "C1",
-        "color": "#00CD9C",
-        "icon": "🗣️",
-        "vocab": [
+          },
           {
             "target": "неполный",
             "en": "incomplete",
@@ -25809,7 +25884,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "бальзам",
-            "en": "balm",
+            "en": "balsam",
             "pinyin": "balzam"
           },
           {
@@ -25834,7 +25909,7 @@ export const sections: SectionBlueprint[] = [
           },
           {
             "target": "кошачий",
-            "en": "catlike",
+            "en": "feline",
             "pinyin": "koshachiy"
           },
           {
@@ -25848,84 +25923,9 @@ export const sections: SectionBlueprint[] = [
             "pinyin": "tis"
           },
           {
-            "target": "Уинни",
-            "en": "Winnie",
-            "pinyin": "uinni"
-          },
-          {
-            "target": "тупость",
-            "en": "dullness",
-            "pinyin": "tupost"
-          },
-          {
-            "target": "родительский",
-            "en": "parental",
-            "pinyin": "rodityelskiy"
-          },
-          {
-            "target": "выходка",
-            "en": "prank",
-            "pinyin": "vykhodka"
-          },
-          {
-            "target": "ложно",
-            "en": "falsely",
-            "pinyin": "lozhno"
-          },
-          {
-            "target": "анонимность",
-            "en": "anonymity",
-            "pinyin": "anonimnost"
-          },
-          {
-            "target": "лакей",
-            "en": "lackey",
-            "pinyin": "lakyey"
-          },
-          {
-            "target": "дипломатический",
-            "en": "diplomatic",
-            "pinyin": "diplomatichyeskiy"
-          },
-          {
-            "target": "южнее",
-            "en": "south of",
-            "pinyin": "yuzhnyeye"
-          },
-          {
-            "target": "барабанщик",
-            "en": "drummer",
-            "pinyin": "barabanshchik"
-          },
-          {
-            "target": "голограмма",
-            "en": "hologram",
-            "pinyin": "gologramma"
-          },
-          {
-            "target": "трансляция",
-            "en": "transmission",
-            "pinyin": "translyatsiya"
-          },
-          {
-            "target": "ислам",
-            "en": "Islam",
-            "pinyin": "islam"
-          },
-          {
-            "target": "хам",
-            "en": "cad",
-            "pinyin": "kham"
-          },
-          {
-            "target": "глазеть",
-            "en": "gape",
-            "pinyin": "glazyet"
-          },
-          {
-            "target": "бульвар",
-            "en": "boulevard",
-            "pinyin": "bulvar"
+            "target": "исследовательский",
+            "en": "research",
+            "pinyin": "isslyedovatyelskiy"
           }
         ]
       }
